@@ -1,0 +1,5 @@
+Signloom.html -text -diff
+QuickStart.txt -text
+Signloom.ico binary
+README.md text eol=lf
+LICENSE text eol=lf
