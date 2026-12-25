@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Signloom · 手语工作室</title>
-    <meta name="description" content="输入中文或英文句子，用无脸人形逐词演示手语，遇到未收录的词自动指拼。" />
+    <title>Signloom · Signing Studio (Offline)</title>
+    <meta name="description" content="Practice signs and fingerspelling offline. Enter English or Chinese text and follow the animated figure." />
     <meta name="theme-color" content="#f7f8f3" />
     <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjQ2IiBoZWlnaHQ9IjQ2IiByeD0iMTQiIGZpbGw9IiMxOTNmMzIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNlMmYxYjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyLjMiPjxwYXRoIGQ9Ik0xMCAyOGM2IDAgMTAtNCAxMC0xMHYtNG0tNiAxOWM3IDAgMTUtNiAxNS0xNXYtNm0tOSAyNWMxMC0xIDE2LTEwIDE2LTIxIi8+PHBhdGggZD0iTTEwIDIyYzMtMSA0LTMgNC02Ii8+PC9nPjwvc3ZnPgo=" />
     <style>
@@ -1493,7 +1493,7 @@ footer > div {
           ><a href="#guide" data-nav="guide" data-t="guide"></a>
         </nav>
         <button class="language" id="uiLang" aria-label="Switch interface language">
-          <i data-i="globe"></i><span>English</span>
+          <i data-i="globe"></i><span lang="zh-CN">中文</span>
         </button>
       </div>
     </header>
@@ -1530,9 +1530,9 @@ footer > div {
           </div>
           <div class="controls">
             <div class="playerRow">
-              <button id="play" class="round primary" aria-label="播放"></button
-              ><button class="iconBtn" id="prev" aria-label="上一项"><i data-i="prev"></i></button
-              ><button class="iconBtn" id="next" aria-label="下一项"><i data-i="next"></i></button>
+              <button id="play" class="round primary" aria-label="Play"></button
+              ><button class="iconBtn" id="prev" aria-label="Previous unit"><i data-i="prev"></i></button
+              ><button class="iconBtn" id="next" aria-label="Next unit"><i data-i="next"></i></button>
               <div class="current" id="counter"></div>
               <div class="rightControls">
                 <label class="speed"
@@ -1547,7 +1547,7 @@ footer > div {
                 ><button class="iconBtn" id="loop" aria-pressed="false"><i data-i="repeat"></i></button>
               </div>
             </div>
-            <input type="range" id="scrub" min="0" max="1000" step="1" value="0" aria-label="播放进度" />
+            <input type="range" id="scrub" min="0" max="1000" step="1" value="0" aria-label="Sequence position" />
           </div>
         </section>
         <section class="editor panel">
@@ -11758,7 +11758,7 @@ window.LOCAL_EXAMPLES=[
   const icon = (k) => '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24">' + (icons[k] || '') + '</svg>';
   document.querySelectorAll('[data-i]').forEach((e) => (e.innerHTML = icon(e.dataset.i)));
   const query = new URLSearchParams(location.search);
-  let ui = query.get('ui') === 'en' ? 'en' : 'zh',
+  let ui = query.get('ui') === 'zh' ? 'zh' : 'en',
     target = ['asl', 'csl', 'bsl'].includes(query.get('lang')) ? query.get('lang') : 'asl',
     mode = 'auto';
   let plan,
@@ -11847,6 +11847,9 @@ window.LOCAL_EXAMPLES=[
     document.title = 'Signloom · ' + T('手语工作室（离线版）', 'Signing Studio (Offline)');
     document.querySelectorAll('[data-t]').forEach((e) => (e.textContent = T(...copy[e.dataset.t])));
     $('uiLang').lastElementChild.textContent = T('English', '中文');
+    $('uiLang').lastElementChild.lang = T('en', 'zh-CN');
+    label('uiLang', T('切换到英文 (English)', 'Switch to Chinese (中文)'));
+    document.querySelector('header nav').setAttribute('aria-label', T('主导航', 'Navigation'));
     $('target').innerHTML = Object.entries(languages)
       .map(([k, v]) => '<option value="' + k + '">' + T(...v) + '</option>')
       .join('');

@@ -1,20 +1,36 @@
-# Signloom 手语工作室 · 离线试用版 2.0
+# Signloom · Offline Signing Studio 2.0
 
-输入中文或英文，查看中国手语（CSL）、美国手语（ASL）或英国手语（BSL）的逐词动作演示。播放素材已内嵌，可离线使用。
+**English** · [简体中文](README.zh-CN.md) · [Download Signloom.html](https://github.com/Neutralizer-0618/Signloom-Offline/raw/refs/heads/main/Signloom.html)
 
-## 下载和使用
+Type a sentence in English or Chinese and follow an animated figure one sign at a time. Practice American Sign Language (ASL), British Sign Language (BSL), or Chinese Sign Language (CSL). Slow down a movement, mirror the figure, or jump back to a sign you want to repeat.
 
-1. 在 GitHub 选择 **Code → Download ZIP**，解压后用 Chrome 或 Edge 打开 `Signloom.html`。无需安装或启动服务器。
-2. 在目标手语菜单中选择 **中国手语 (CSL)**。直接打开原始 HTML 时默认选择美国手语。
-3. 输入「我明天想去学校学习手语。」并点击 **转换并播放整句**。
-4. 点击词块可以从该动作开始播放。把速度调到 **0.5×** 可以慢看手形。
+![Signloom showing the ASL practice sentence “I want to learn sign language.”](docs/preview.png)
 
-若希望打开时默认选择中国手语，可在浏览器中的本地文件地址末尾加上 `?lang=csl`，再保存为书签。
+## Try a sentence
 
-未收录的词会尽量用指拼表示。人形演示无法完整呈现表情、口型和语境，适合辅助练习。
+1. [Download the single HTML file](https://github.com/Neutralizer-0618/Signloom-Offline/raw/refs/heads/main/Signloom.html) and open it in Chrome or Edge. If you choose **Code → Download ZIP** instead, extract the ZIP first.
+2. Choose a **Sign language**. The default is American Sign Language.
+3. Enter **I want to learn sign language.** and select **Convert & play**.
+4. Click any word in **Sequence** to replay from that point. Choose **0.5×** to study hand shapes or **Mirror** to flip the view.
 
-## 文件和许可
+## Display language and signing language
 
-- [Signloom.html](Signloom.html) 和 [QuickStart.txt](QuickStart.txt) 来自原始离线包，内容未改动。
-- [Signloom.ico](Signloom.ico) 由网页内嵌图标转换，供 Windows 快捷方式使用。
-- [LICENSE](LICENSE) 摘自网页内嵌的原软件许可。第三方图片、视频、字体等素材有各自的许可和署名，详见网页页脚的资料来源与许可说明。
+The interface opens in English. Select **中文** at the top right to switch to Simplified Chinese, then **English** to switch back. Your text and signing language stay the same. Use the **Sign language** menu to switch between ASL, BSL, and CSL.
+
+To bookmark a particular setup, append one of these options to the local file address.
+
+| Option | Display | Signing language |
+| --- | --- | --- |
+| `?ui=en&lang=csl` | English | Chinese |
+| `?ui=zh&lang=csl` | Simplified Chinese | Chinese |
+| `?ui=en&lang=bsl` | English | British |
+
+## What to expect
+
+This offline trial includes an animated vocabulary, fingerspelling diagrams, and sample recordings. All playback assets are embedded. You can practice without a server, an account, or a network connection. Text stays in your browser. External references require a connection.
+
+For unfamiliar words, Signloom tries to fingerspell a gloss, spelling, or transliteration. Some symbols may remain unchanged. The 2D figure approximates hand orientation and movement and omits facial grammar and mouth movements. Generated sequences are practice aids and may contain errors. For accurate communication, consult a fluent signer or qualified interpreter.
+
+## Credits
+
+This edition uses the original offline package with an English-first interface and updated instructions. `Signloom.ico` is derived from the embedded application icon. See [QuickStart.txt](QuickStart.txt) for bilingual instructions and [LICENSE](LICENSE) for the original software license. Third-party recordings, diagrams, fonts, and other materials retain their own licenses. Open the credits and license links in the app footer for attribution.
