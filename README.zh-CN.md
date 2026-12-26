@@ -1,15 +1,15 @@
 # Signloom 手语工作室 · 离线试用版 2.0
 
-[English](README.md) · **简体中文** · [下载 Signloom.html](https://github.com/Neutralizer-0618/Signloom-Offline/raw/refs/heads/main/Signloom.html) · [私密反馈](https://docs.google.com/forms/d/e/1FAIpQLSdrw2TUuxfJl4pZ7hjx17J7G0UuLERHxyn4YRcWcM23tD3BMw/viewform?usp=pp_url&entry.116500054=Signloom&hl=en)
+**[在线体验](https://neutralizer-0618.github.io/Signloom-Offline/)** · [下载 Signloom.html](https://github.com/Neutralizer-0618/Signloom-Offline/raw/refs/heads/main/Signloom.html) · [English](README.md) · [私密反馈](https://docs.google.com/forms/d/e/1FAIpQLSdrw2TUuxfJl4pZ7hjx17J7G0UuLERHxyn4YRcWcM23tD3BMw/viewform?usp=pp_url&entry.116500054=Signloom&hl=en)
 
 输入中文或英文句子，跟着动画逐个练习手语动作。支持美国手语（ASL）、英国手语（BSL）和中国手语（CSL）。可以放慢速度、镜像画面，或从任意词块开始重播。
 
-![Signloom 用美国手语演示“I want to learn sign language.”](docs/preview.png)
+[![Signloom 用美国手语演示“I want to learn sign language.”](docs/preview.png)](https://neutralizer-0618.github.io/Signloom-Offline/)
 
 ## 试一句话
 
-1. [下载单文件版](https://github.com/Neutralizer-0618/Signloom-Offline/raw/refs/heads/main/Signloom.html)，用 Chrome 或 Edge 打开。如使用 **Code → Download ZIP**，先解压，再打开 `Signloom.html`。
-2. 界面默认显示英文。点击右上角的 **中文**，再从「目标手语」选择 **中国手语 (CSL)**。
+1. [在浏览器中打开 Signloom](https://neutralizer-0618.github.io/Signloom-Offline/)，无需下载或注册。
+2. 界面默认显示英文。点击右上角的 **中文**，再从「目标手语」选择 **中国手语 (CSL)**。也可以[直接打开中文界面和中国手语](https://neutralizer-0618.github.io/Signloom-Offline/?ui=zh&lang=csl)。
 3. 输入「我明天想去学校学习手语。」并点击 **转换并播放整句**。
 4. 点击「动作顺序」里的词块，从对应的动作开始播放。把速度调到 **0.5×** 观察手形，也可以点击「镜像」翻转画面。
 
@@ -17,17 +17,17 @@
 
 点 **English** 可切回英文。切换界面会保留输入内容和已选的手语。默认目标手语是美国手语。
 
-如需固定启动方式，在浏览器中的本地文件地址末尾加上相应参数，再将地址存为书签。
+点击下表中的链接即可打开或分享对应设置。离线使用时，可将相同参数加到本地文件地址末尾。
 
 | 参数 | 界面 | 目标手语 |
 | --- | --- | --- |
-| `?ui=en&lang=csl` | 英文 | 中国手语 |
-| `?ui=zh&lang=csl` | 简体中文 | 中国手语 |
-| `?ui=en&lang=bsl` | 英文 | 英国手语 |
+| [`?ui=en&lang=csl`](https://neutralizer-0618.github.io/Signloom-Offline/?ui=en&lang=csl) | 英文 | 中国手语 |
+| [`?ui=zh&lang=csl`](https://neutralizer-0618.github.io/Signloom-Offline/?ui=zh&lang=csl) | 简体中文 | 中国手语 |
+| [`?ui=en&lang=bsl`](https://neutralizer-0618.github.io/Signloom-Offline/?ui=en&lang=bsl) | 英文 | 英国手语 |
 
-## 适用范围
+## 离线练习
 
-词库动画、指拼图示与示例录像均已内嵌，无需启动服务器或登录。输入内容仅在浏览器内处理，播放可离线进行。
+[下载 Signloom.html](https://github.com/Neutralizer-0618/Signloom-Offline/raw/refs/heads/main/Signloom.html)，用 Chrome 或 Edge 打开。如果下载了 ZIP，请先解压。文件内含词库动画、指拼图示与示例录像，断网也能练习。在线版和离线版都只在浏览器内处理输入的文字。
 
 查看外部参考资料或点击「意见反馈」需要联网。反馈入口会在新标签页打开 Google 表单，练习文字不会自动传到表单。表单为英文，可以用中文填写。其他访客看不到你的反馈。
 

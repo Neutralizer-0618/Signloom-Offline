@@ -1,4 +1,6 @@
+# When updating Signloom.html, copy it byte for byte to the Pages entry point index.html.
 Signloom.html -text -diff
+index.html -text -diff
 QuickStart.txt -text
 Signloom.ico binary
 README.md text eol=lf
