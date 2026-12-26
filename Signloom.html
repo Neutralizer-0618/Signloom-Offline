@@ -190,6 +190,27 @@ nav a.active {
   background: #77945f;
   border-radius: 2px;
 }
+.introMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 10px;
+}
+#feedback {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--green);
+  font-size: 0.86rem;
+  font-weight: 550;
+  min-height: 32px;
+  text-underline-offset: 3px;
+  text-decoration-color: #aac1ae;
+}
+#feedback:hover {
+  text-decoration-color: currentColor;
+}
 .intro h1 {
   margin: 8px 0 6px;
   font-size: clamp(2.2rem, 3.25vw, 3.1rem);
@@ -1499,7 +1520,12 @@ footer > div {
     </header>
     <main class="wrap" id="studio">
       <div class="intro">
-        <div class="eyebrow"><span class="dash"></span> SIGNLOOM  /  OFFLINE</div>
+        <div class="introMeta">
+          <div class="eyebrow"><span class="dash"></span> SIGNLOOM  /  OFFLINE</div>
+          <a id="feedback" href="https://docs.google.com/forms/d/e/1FAIpQLSdrw2TUuxfJl4pZ7hjx17J7G0UuLERHxyn4YRcWcM23tD3BMw/viewform?usp=pp_url&amp;entry.116500054=Signloom&amp;hl=en" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
+            <span data-t="feedback">Feedback</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
         <h1 data-t="title"></h1>
         <p data-t="intro"></p>
         <button id="trySentence" class="trySentence">
@@ -11781,6 +11807,7 @@ window.LOCAL_EXAMPLES=[
     studio: ['工作室', 'Studio'],
     library: ['动作词库', 'Library'],
     guide: ['说明', 'Guide'],
+    feedback: ['意见反馈', 'Feedback'],
     title: ['文字转手语', 'Text to sign language'],
     intro: [
       '输入中文或英文句子，跟着人形看动作。未收录的词会尽量用指拼显示。',
@@ -11849,6 +11876,7 @@ window.LOCAL_EXAMPLES=[
     $('uiLang').lastElementChild.textContent = T('English', '中文');
     $('uiLang').lastElementChild.lang = T('en', 'zh-CN');
     label('uiLang', T('切换到英文 (English)', 'Switch to Chinese (中文)'));
+    label('feedback', T('私密反馈（联网打开英文 Google 表单，可用中文填写）', 'Private feedback (opens Google Forms in a new tab, requires internet)'));
     document.querySelector('header nav').setAttribute('aria-label', T('主导航', 'Navigation'));
     $('target').innerHTML = Object.entries(languages)
       .map(([k, v]) => '<option value="' + k + '">' + T(...v) + '</option>')

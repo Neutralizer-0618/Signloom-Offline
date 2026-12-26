@@ -1,6 +1,6 @@
 # Signloom 手语工作室 · 离线试用版 2.0
 
-[English](README.md) · **简体中文** · [下载 Signloom.html](https://github.com/Neutralizer-0618/Signloom-Offline/raw/refs/heads/main/Signloom.html)
+[English](README.md) · **简体中文** · [下载 Signloom.html](https://github.com/Neutralizer-0618/Signloom-Offline/raw/refs/heads/main/Signloom.html) · [私密反馈](https://docs.google.com/forms/d/e/1FAIpQLSdrw2TUuxfJl4pZ7hjx17J7G0UuLERHxyn4YRcWcM23tD3BMw/viewform?usp=pp_url&entry.116500054=Signloom&hl=en)
 
 输入中文或英文句子，跟着动画逐个练习手语动作。支持美国手语（ASL）、英国手语（BSL）和中国手语（CSL）。可以放慢速度、镜像画面，或从任意词块开始重播。
 
@@ -27,7 +27,9 @@
 
 ## 适用范围
 
-词库动画、指拼图示与示例录像均已内嵌，无需启动服务器或登录。输入内容仅在浏览器内处理，播放可离线进行。访问外部参考资料时需要联网。
+词库动画、指拼图示与示例录像均已内嵌，无需启动服务器或登录。输入内容仅在浏览器内处理，播放可离线进行。
+
+查看外部参考资料或点击「意见反馈」需要联网。反馈入口会在新标签页打开 Google 表单，练习文字不会自动传到表单。表单为英文，可以用中文填写。其他访客看不到你的反馈。
 
 未收录的词会尽量按释义、拼写或转写结果进行指拼，无法转写的符号可能保留原样。二维人形只能近似表现手掌朝向和空间关系，无法完整表达面部语法和口型。组合结果可能有误，仅供辅助练习。需要准确传意时请咨询熟练的手语使用者或专业译员。
 
