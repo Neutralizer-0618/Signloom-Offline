@@ -4,6 +4,8 @@
 
 Type a sentence in English or Chinese and follow an animated figure one sign at a time. Practice American Sign Language (ASL), British Sign Language (BSL), or Chinese Sign Language (CSL). Slow down a movement, mirror the figure, or jump back to a sign you want to repeat.
 
+[Open 3D hand practice](https://neutralizer-0618.github.io/Signloom-Offline/hands/Signloom-Hands.html) · [Guide and offline download](hands/README.md). For ASL and CSL, follow the hands from your own perspective or compare both views. This practice tool shows hand movements only. Facial expressions and body position also carry meaning.
+
 [![Signloom showing the ASL practice sentence “I want to learn sign language.”](docs/preview.png)](https://neutralizer-0618.github.io/Signloom-Offline/)
 
 ## Try a sentence
@@ -15,7 +17,7 @@ Type a sentence in English or Chinese and follow an animated figure one sign at 
 
 ## Display language and signing language
 
-The interface opens in English. Select **中文** at the top right to switch to Simplified Chinese, then **English** to switch back. Your text and signing language stay the same. Use the **Sign language** menu to switch between ASL, BSL, and CSL.
+The interface opens in English on your first visit. Your browser remembers your choice when storage is available. Select **中文** at the top right to switch to Simplified Chinese, then **English** to switch back. Your text and signing language stay the same. Use the **Sign language** menu to switch between ASL, BSL, and CSL.
 
 Open or share a preset below. For offline use, append the same query to the local file address.
 

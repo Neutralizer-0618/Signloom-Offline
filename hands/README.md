@@ -1,18 +1,20 @@
-# Signloom Hands · 双手跟练试用版
+# Signloom Hands · 3D 双手跟练
 
-**[打开双手跟练 · Try it online](https://raw.githack.com/Neutralizer-0618/Signloom-Offline/630244519da015b8594a00d493fc2a5435a6d12b/hands/Signloom-Hands.html)**　·　[离线下载 ZIP · Offline ZIP](https://github.com/Neutralizer-0618/Signloom-Offline/archive/refs/heads/chrisnocaps/hands-preview.zip)　·　[试用反馈 · Feedback](https://github.com/Neutralizer-0618/Signloom-Offline/pull/1)
+**[Open 3D hand practice](https://neutralizer-0618.github.io/Signloom-Offline/hands/Signloom-Hands.html)** · [中文界面与中国手语](https://neutralizer-0618.github.io/Signloom-Offline/hands/Signloom-Hands.html?ui=zh#csl) · [Download HTML / 离线下载](https://github.com/Neutralizer-0618/Signloom-Offline/raw/refs/heads/main/hands/Signloom-Hands.html) · [Studio / 原版工作室](https://neutralizer-0618.github.io/Signloom-Offline/)
 
-在线入口通过第三方 Raw.githack 预览本仓库的固定版本 [`6302445`](https://github.com/Neutralizer-0618/Signloom-Offline/commit/630244519da015b8594a00d493fc2a5435a6d12b)。首次如见 **One more step**，点 **Open the page**。进入后会看到「放松双手」，默认使用美国手语、整句演示和第一视角。输入「我想喝水」，点「开始学习」即可试用。
+The first visit opens in English with ASL, Sentence and First person selected. Type **I want to drink water** and select **Start**. Choose **Compare** to see both views. Choose **New phrase** to start over, or type in **Library** and press Enter.
+
+Select **中文** or **English** to change the interface without changing the selected sign language, text or practice progress. Your browser remembers this preference when storage is available. A link with `?ui=en` or `?ui=zh` overrides the display preference for that visit. Choose **ASL** or **CSL** separately. For BSL, use the original studio.
+
+首次打开默认使用英文界面、美国手语、整句演示和第一视角。点右上角的 **中文** 可切换界面，再选 **中国手语** 即可练习 CSL。输入「我想喝水」，点「开始学习」。切换界面语言不会改变所选手语、输入文字或练习进度。浏览器允许存储时会记住语言偏好。
 
 **切换句子**　点「换一句」回到空白输入框，或直接改写原句并回车。也可在「词库」输入「我想学手语」，按回车或点「学习这句」。缺少动作时会标出未收录的词。
 
-Open the online preview and select **Open the page** if prompted. Choose **English** for the English interface. Type **I want to drink water**, then compare the two views. Select **New phrase** to start over, or type in **Library** and press Enter. This preview is served by Raw.githack from a fixed GitHub commit.
+[![双手跟练中文界面，放松双手，第一视角。Signloom Hands in Chinese.](preview.png)](https://neutralizer-0618.github.io/Signloom-Offline/hands/Signloom-Hands.html?ui=zh)
 
-[![双手跟练首页，放松双手，第一视角。Signloom Hands opening view.](preview.png)](https://raw.githack.com/Neutralizer-0618/Signloom-Offline/630244519da015b8594a00d493fc2a5435a6d12b/hands/Signloom-Hands.html)
+**Offline**　Open the downloaded `Signloom-Hands.html` in a WebGL 2 browser such as Chrome or Safari. The file contains the model and practice materials. If you downloaded the repository ZIP, extract it and look in the `hands` folder.
 
-**离线使用**　解压 ZIP，进入 `hands` 文件夹，用 Chrome 或 Safari 打开 `Signloom-Hands.html`。根目录里的 `index.html` 和 `Signloom.html` 仍是原版工作室。浏览器需支持 WebGL 2。GitHub 的 Raw 页面会显示源码，请用上方试用入口。
-
-**Offline**　Unzip the download and open `hands/Signloom-Hands.html` in Chrome or Safari with WebGL 2 enabled. The files in the repository root open the original studio.
+**离线使用**　在支持 WebGL 2 的 Chrome 或 Safari 中打开下载的 `Signloom-Hands.html`。如下载的是整个项目的 ZIP，请先解压，再打开 `hands` 文件夹里的网页。根目录的 `index.html` 和 `Signloom.html` 仍是原版工作室。
 
 ## 两分钟试用 · Quick review
 
@@ -24,9 +26,9 @@ Open the online preview and select **Open the page** if prompted. Choose **Engli
 
 Try a sentence, pause on a sign, and compare the first-person and face-to-face views. Try a transition at half speed. Switch to CSL and repeat with a phrase you use every day.
 
-请在这次试用的 PR 下留言。可按「手语种类 · 输入原句 · 视角 · 词或秒数 · 看到了什么 · 希望怎样改」描述。画面问题请附设备、浏览器及裁到练习区的截图。评论是公开的，请勿包含个人信息。
+可在 [PR #1](https://github.com/Neutralizer-0618/Signloom-Offline/pull/1) 下反馈。可按「手语种类 · 输入原句 · 视角 · 词或秒数 · 看到了什么 · 希望怎样改」描述。画面问题请附设备、浏览器及裁到练习区的截图。评论是公开的，请勿包含个人信息。
 
-Leave feedback on the preview PR. Include the language, phrase, view, sign or timestamp, what happened and what you expected. For visual issues, add your device and browser.
+Leave feedback on [PR #1](https://github.com/Neutralizer-0618/Signloom-Offline/pull/1). Include the language, phrase, view, sign or timestamp, what happened and what you expected. For visual issues, add your device and browser.
 
 ## 贡献与范围 · Credits and scope
 
@@ -34,7 +36,3 @@ Leave feedback on the preview PR. Include the language, phrase, view, sign or ti
 - 基于 [Signloom Offline](../README.md) 的词库与文本处理。保留原项目及素材作者的署名。手模基于 [WillItBlender 的 3D Human Hand Model](https://willitblender.dev/assets/1fda09d0-bcdd-4696-a555-aff3022443ea)（CC0 1.0），网页使用 Three.js。词库参考与许可可在练习页的说明中查看。
 - 本页只演示 ASL 和 CSL 的手部动作。部分词会使用指拼。整句由词库动作串联，可能缺少自然手语的语法、表情和身体定位，仍需使用者与老师校核。
 - This hands-only prototype links practice signs. It does not capture all grammar, facial expressions or body cues. The original studio and its support for BSL remain available separately.
-
-## 版本隔离 · Isolation
-
-本次试用的新增文件都在 `hands/` 下，原版入口和线上站点保持原样。未合并时可以关闭试用 PR 并删除试用分支。若之后合并，可回退引入该目录的提交。

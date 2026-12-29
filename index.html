@@ -197,6 +197,26 @@ nav a.active {
   justify-content: space-between;
   gap: 4px 10px;
 }
+#handsLink:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  margin-right: 6px;
+  background: var(--green);
+  color: white;
+  padding: 5px 12px;
+  min-height: 34px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+}
+#handsLink:hover { background: #264f39 }
+@media (max-width: 560px) {
+  .introMeta:has(#handsLink:not([hidden])) .eyebrow { display: none }
+  #handsLink:not([hidden]) { margin-left: 0 }
+}
 #feedback {
   display: inline-flex;
   align-items: center;
@@ -1522,6 +1542,9 @@ footer > div {
       <div class="intro">
         <div class="introMeta">
           <div class="eyebrow"><span class="dash"></span> SIGNLOOM  /  OFFLINE</div>
+          <a id="handsLink" href="hands/Signloom-Hands.html" hidden>
+            <span data-t="hands">3D hand practice</span><span aria-hidden="true">→</span>
+          </a>
           <a id="feedback" href="https://docs.google.com/forms/d/e/1FAIpQLSdrw2TUuxfJl4pZ7hjx17J7G0UuLERHxyn4YRcWcM23tD3BMw/viewform?usp=pp_url&amp;entry.116500054=Signloom&amp;hl=en" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
             <span data-t="feedback">Feedback</span><span aria-hidden="true">↗</span>
           </a>
@@ -11784,7 +11807,13 @@ window.LOCAL_EXAMPLES=[
   const icon = (k) => '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24">' + (icons[k] || '') + '</svg>';
   document.querySelectorAll('[data-i]').forEach((e) => (e.innerHTML = icon(e.dataset.i)));
   const query = new URLSearchParams(location.search);
-  let ui = query.get('ui') === 'zh' ? 'zh' : 'en',
+  // Share the display preference with Hands. An explicit URL preset takes priority.
+  const uiKey = 'signloom.ui';
+  let preference = query.get('ui');
+  if (preference !== 'en' && preference !== 'zh') {
+    try { preference = localStorage.getItem(uiKey); } catch {}
+  }
+  let ui = preference === 'zh' ? 'zh' : 'en',
     target = ['asl', 'csl', 'bsl'].includes(query.get('lang')) ? query.get('lang') : 'asl',
     mode = 'auto';
   let plan,
@@ -11807,6 +11836,7 @@ window.LOCAL_EXAMPLES=[
     studio: ['工作室', 'Studio'],
     library: ['动作词库', 'Library'],
     guide: ['说明', 'Guide'],
+    hands: ['3D 双手跟练', '3D hand practice'],
     feedback: ['意见反馈', 'Feedback'],
     title: ['文字转手语', 'Text to sign language'],
     intro: [
@@ -11883,6 +11913,10 @@ window.LOCAL_EXAMPLES=[
       .join('');
     $('target').value = target;
     $('targetSmall').textContent = target.toUpperCase();
+    // The offline studio is a standalone download. Hands is a separate file and supports ASL and CSL.
+    const handsLink = $('handsLink');
+    handsLink.hidden = location.protocol === 'file:' || target === 'bsl';
+    handsLink.href = 'hands/Signloom-Hands.html?ui=' + ui + (target === 'csl' ? '#csl' : '');
     label('loop', T('循环整句', 'Repeat sentence'));
     label('prev', T('上一个动作', 'Previous unit'));
     label('next', T('下一个动作', 'Next unit'));
@@ -12329,6 +12363,7 @@ window.LOCAL_EXAMPLES=[
   };
   $('uiLang').onclick = () => {
     ui = ui === 'zh' ? 'en' : 'zh';
+    try { localStorage.setItem(uiKey, ui); } catch {}
     uiCopy();
     sequence();
     draw();

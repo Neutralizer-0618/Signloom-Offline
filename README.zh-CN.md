@@ -4,12 +4,14 @@
 
 输入中文或英文句子，跟着动画逐个练习手语动作。支持美国手语（ASL）、英国手语（BSL）和中国手语（CSL）。可以放慢速度、镜像画面，或从任意词块开始重播。
 
+[打开 3D 双手跟练](https://neutralizer-0618.github.io/Signloom-Offline/hands/Signloom-Hands.html?ui=zh#csl) · [使用说明与离线下载](hands/README.md)。美国手语和中国手语可用第一视角跟做，也可同步对照面对面视角。这里的动画只演示手部动作，完整表达还需要结合面部表情和身体位置。
+
 [![Signloom 用美国手语演示“I want to learn sign language.”](docs/preview.png)](https://neutralizer-0618.github.io/Signloom-Offline/)
 
 ## 试一句话
 
 1. [在浏览器中打开 Signloom](https://neutralizer-0618.github.io/Signloom-Offline/)，无需下载或注册。
-2. 界面默认显示英文。点击右上角的 **中文**，再从「目标手语」选择 **中国手语 (CSL)**。也可以[直接打开中文界面和中国手语](https://neutralizer-0618.github.io/Signloom-Offline/?ui=zh&lang=csl)。
+2. 首次打开默认显示英文。浏览器允许存储时会记住你的选择。点击右上角的 **中文**，再从「目标手语」选择 **中国手语 (CSL)**。也可以[直接打开中文界面和中国手语](https://neutralizer-0618.github.io/Signloom-Offline/?ui=zh&lang=csl)。
 3. 输入「我明天想去学校学习手语。」并点击 **转换并播放整句**。
 4. 点击「动作顺序」里的词块，从对应的动作开始播放。把速度调到 **0.5×** 观察手形，也可以点击「镜像」翻转画面。
 
