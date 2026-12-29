@@ -1,12 +1,16 @@
 # Signloom Hands · 双手跟练试用版
 
-**[下载离线练习页 · Download HTML (14 MB)](https://github.com/Neutralizer-0618/Signloom-Offline/raw/refs/heads/chrisnocaps/hands-preview/hands/Signloom-Hands.html)**
+**[打开双手跟练 · Try it online](https://raw.githack.com/Neutralizer-0618/Signloom-Offline/c6864a2f59a7665789ac2f81ff28796b2c56cb0b/hands/Signloom-Hands.html)**　·　[离线下载 ZIP · Offline ZIP](https://github.com/Neutralizer-0618/Signloom-Offline/archive/refs/heads/chrisnocaps/hands-preview.zip)　·　[试用反馈 · Feedback](https://github.com/Neutralizer-0618/Signloom-Offline/pull/1)
 
-保存 `Signloom-Hands.html` 后，用支持 WebGL 2 的 Chrome 或 Safari 打开即可。若进入 GitHub 文件页，点 **Download raw file**。模型、词库和播放器都在这一个文件里，无需安装软件或启动服务器。
+在线入口通过第三方 Raw.githack 预览本仓库的固定版本 [`c6864a2`](https://github.com/Neutralizer-0618/Signloom-Offline/commit/c6864a2f59a7665789ac2f81ff28796b2c56cb0b)。首次如见 **One more step**，点 **Open the page**。进入后会看到「放松双手」，默认使用美国手语、整句演示和第一视角。输入「我想喝水」，点「开始学习」即可试用。
 
-Save [Signloom-Hands.html](Signloom-Hands.html) and open it locally in Chrome or Safari with WebGL 2 enabled. Select **English** to change the interface. Select **ASL** or **CSL** separately to change the signing language.
+Open the online preview and select **Open the page** if prompted. Choose **English** for the English interface. Type **I want to drink water**, then compare the two views. This preview is served by Raw.githack from a fixed GitHub commit.
 
-![同一个「水」手形，左边是第一视角，右边是面对面视角。Two synchronized views of ASL WATER.](preview.png)
+[![双手跟练首页，放松双手，第一视角。Signloom Hands opening view.](preview.png)](https://raw.githack.com/Neutralizer-0618/Signloom-Offline/c6864a2f59a7665789ac2f81ff28796b2c56cb0b/hands/Signloom-Hands.html)
+
+**离线使用**　解压 ZIP，进入 `hands` 文件夹，用 Chrome 或 Safari 打开 `Signloom-Hands.html`。根目录里的 `index.html` 和 `Signloom.html` 仍是原版工作室。浏览器需支持 WebGL 2。GitHub 的 Raw 页面会显示源码，请用上方试用入口。
+
+**Offline**　Unzip the download and open `hands/Signloom-Hands.html` in Chrome or Safari with WebGL 2 enabled. The files in the repository root open the original studio.
 
 ## 两分钟试用 · Quick review
 
