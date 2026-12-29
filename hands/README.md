@@ -1,12 +1,14 @@
 # Signloom Hands · 双手跟练试用版
 
-**[打开双手跟练 · Try it online](https://raw.githack.com/Neutralizer-0618/Signloom-Offline/c6864a2f59a7665789ac2f81ff28796b2c56cb0b/hands/Signloom-Hands.html)**　·　[离线下载 ZIP · Offline ZIP](https://github.com/Neutralizer-0618/Signloom-Offline/archive/refs/heads/chrisnocaps/hands-preview.zip)　·　[试用反馈 · Feedback](https://github.com/Neutralizer-0618/Signloom-Offline/pull/1)
+**[打开双手跟练 · Try it online](https://raw.githack.com/Neutralizer-0618/Signloom-Offline/630244519da015b8594a00d493fc2a5435a6d12b/hands/Signloom-Hands.html)**　·　[离线下载 ZIP · Offline ZIP](https://github.com/Neutralizer-0618/Signloom-Offline/archive/refs/heads/chrisnocaps/hands-preview.zip)　·　[试用反馈 · Feedback](https://github.com/Neutralizer-0618/Signloom-Offline/pull/1)
 
-在线入口通过第三方 Raw.githack 预览本仓库的固定版本 [`c6864a2`](https://github.com/Neutralizer-0618/Signloom-Offline/commit/c6864a2f59a7665789ac2f81ff28796b2c56cb0b)。首次如见 **One more step**，点 **Open the page**。进入后会看到「放松双手」，默认使用美国手语、整句演示和第一视角。输入「我想喝水」，点「开始学习」即可试用。
+在线入口通过第三方 Raw.githack 预览本仓库的固定版本 [`6302445`](https://github.com/Neutralizer-0618/Signloom-Offline/commit/630244519da015b8594a00d493fc2a5435a6d12b)。首次如见 **One more step**，点 **Open the page**。进入后会看到「放松双手」，默认使用美国手语、整句演示和第一视角。输入「我想喝水」，点「开始学习」即可试用。
 
-Open the online preview and select **Open the page** if prompted. Choose **English** for the English interface. Type **I want to drink water**, then compare the two views. This preview is served by Raw.githack from a fixed GitHub commit.
+**切换句子**　点「换一句」回到空白输入框，或直接改写原句并回车。也可在「词库」输入「我想学手语」，按回车或点「学习这句」。缺少动作时会标出未收录的词。
 
-[![双手跟练首页，放松双手，第一视角。Signloom Hands opening view.](preview.png)](https://raw.githack.com/Neutralizer-0618/Signloom-Offline/c6864a2f59a7665789ac2f81ff28796b2c56cb0b/hands/Signloom-Hands.html)
+Open the online preview and select **Open the page** if prompted. Choose **English** for the English interface. Type **I want to drink water**, then compare the two views. Select **New phrase** to start over, or type in **Library** and press Enter. This preview is served by Raw.githack from a fixed GitHub commit.
+
+[![双手跟练首页，放松双手，第一视角。Signloom Hands opening view.](preview.png)](https://raw.githack.com/Neutralizer-0618/Signloom-Offline/630244519da015b8594a00d493fc2a5435a6d12b/hands/Signloom-Hands.html)
 
 **离线使用**　解压 ZIP，进入 `hands` 文件夹，用 Chrome 或 Safari 打开 `Signloom-Hands.html`。根目录里的 `index.html` 和 `Signloom.html` 仍是原版工作室。浏览器需支持 WebGL 2。GitHub 的 Raw 页面会显示源码，请用上方试用入口。
 
