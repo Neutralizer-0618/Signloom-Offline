@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try Signloom · American Sign Language practice</title>
+<meta name="description" content="Compare a statement with a question in ASL. Watch the hands and facial cues together, slow down the signs, or try your own phrase. No sign-in needed.">
+<link rel="canonical" href="https://neutralizer-0618.github.io/Signloom-Offline/try/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Signloom">
+<meta property="og:title" content="Try Signloom · American Sign Language practice">
+<meta property="og:description" content="Compare a statement with a question in ASL. Watch the hands and facial cues together, slow down the signs, or try your own phrase. No sign-in needed.">
+<meta property="og:url" content="https://neutralizer-0618.github.io/Signloom-Offline/try/">
+<meta property="og:image" content="https://neutralizer-0618.github.io/Signloom-Offline/docs/face-cues.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signloom showing the sign for water and a raised-brow cue for an ASL yes/no question.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+body{margin:0;background:#f5f7ef;color:#173f36;font:17px/1.5 system-ui,sans-serif}
+main{width:min(88%,38rem);margin:18vh auto}
+h1{font:600 2rem Georgia,serif;margin:0}
+a{color:#225f4c;font-weight:600;text-underline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Signloom</h1>
+  <p>Opening American Sign Language practice…</p>
+  <p><a href="../?ui=en&amp;lang=asl">Open the 2D studio</a> · <a href="../hands/Signloom-Hands.html?ui=en&amp;lang=asl&amp;from=try">Try 3D hands</a></p>
+  <noscript>Enable JavaScript for the interactive lessons.</noscript>
+</main>
+<script>
+// Only test rendering support. No sign-in, fingerprint data or practice text is needed.
+let hands = false;
+try {
+  const gl = document.createElement("canvas").getContext("webgl2");
+  hands = !!gl;
+  gl?.getExtension("WEBGL_lose_context")?.loseContext();
+} catch {}
+location.replace(hands ? "../hands/Signloom-Hands.html?ui=en&lang=asl&from=try" : "../?ui=en&lang=asl");
+</script>
+</body>
+</html>

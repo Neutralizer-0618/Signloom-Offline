@@ -1,0 +1,59 @@
+<aside id="faceCoach" hidden aria-label="Face cues">
+  <div class="fc-top">
+    <strong id="fcLabel"></strong>
+    <button type="button" id="fcAbout" aria-label="About face cues"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55"><circle cx="10" cy="10" r="8"/><path d="M10 9v5m0-9v2"/></svg></button>
+  </div>
+  <div id="fcPortrait" aria-hidden="true">
+    <svg id="fcArt" viewBox="0 0 200 180" fill="none">
+      <defs>
+        <clipPath id="fcCrop"><circle cx="100" cy="92" r="86"/></clipPath>
+        <linearGradient id="fcSkin" gradientUnits="userSpaceOnUse" x1="74" y1="47" x2="123" y2="137">
+          <stop stop-color="#ffdbb9"/><stop offset="1" stop-color="#f1ae88"/>
+        </linearGradient>
+        <linearGradient id="fcHair" x1="50" y1="12" x2="103" y2="94" gradientUnits="userSpaceOnUse"><stop stop-color="#364b49"/><stop offset="1" stop-color="#162f30"/></linearGradient>
+      </defs>
+      <g clip-path="url(#fcCrop)">
+        <circle cx="100" cy="92" r="86" fill="#d3e8d0"/>
+        <path d="M12 184Q21 153 59 147L100 134 143 147Q178 152 188 184" fill="#256355"/>
+        <path d="M70 144Q100 169 130 144M40 183l8-18m111 18-7-18" stroke="#4e8772" stroke-width="2.5"/>
+        <path d="M80 119L78 144Q100 163 122 144L120 119" fill="#e99e75"/>
+        <path d="M80 122Q99 132 121 121L121 138Q98 151 79 135Z" fill="#c77557"/>
+        <g id="fcHead">
+          <path d="M55 98Q43 85 46 63Q34 54 47 41Q45 23 63 23Q68 7 86 13Q97 1 112 10Q136 3 141 26Q160 24 157 46Q170 60 153 74L143 98Z" fill="url(#fcHair)"/>
+          <path d="M56 83Q38 73 45 95Q49 105 60 105M144 83Q162 73 155 95Q151 105 140 105" fill="#eda77c"/>
+          <path d="M49 88q5-3 7 8m95-8q-5-3-7 8" stroke="#bd755c" stroke-width="2.3" stroke-linecap="round"/>
+          <path d="M52 71Q51 26 98 26Q146 22 147 71L143 102Q141 118 121 132Q111 140 100 140Q88 140 77 131Q58 116 57 102Z" fill="url(#fcSkin)"/>
+          <path d="M53 65Q57 48 74 49Q92 56 108 43Q128 54 139 48L147 68Q148 25 116 23Q69 10 53 43" fill="#dd936f" opacity=".5"/>
+          <path d="M54 82Q51 70 57 62Q61 56 60 45Q81 51 95 40Q109 45 119 37Q128 48 138 46L140 62Q146 70 145 81L152 59L147 32Q125 7 88 18L65 24L46 51Z" fill="url(#fcHair)"/>
+          <path d="M65 31Q74 21 83 23M91 29Q100 18 112 21M125 19L133 25" stroke="#557269" stroke-opacity=".67" stroke-width="3.5" stroke-linecap="round"/>
+          <g id="fcFeatures">
+            <g stroke="#3c322f" stroke-linecap="round" fill="none" stroke-width="5.6">
+              <path id="fcBrowL" d="M66 72Q75 67 88 71"/>
+              <path id="fcBrowR" d="M112 71Q125 67 134 72"/>
+            </g>
+            <g id="fcEyes" fill="#fff7eb">
+              <path d="M65 86Q75 76 88 85Q77 94 65 86M112 85Q125 76 135 86Q123 94 112 85Z"/>
+              <g fill="#253734"><ellipse cx="77" cy="85.4" rx="4.7" ry="5.1"/><ellipse cx="123" cy="85.4" rx="4.7" ry="5.1"/></g>
+              <g fill="#fff"><circle cx="78.3" cy="83.7" r="1.45"/><circle cx="124.3" cy="83.7" r="1.45"/></g>
+              <path d="M65 86Q75 76 88 85M112 85Q125 76 135 86" stroke="#493937" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+            <g fill="#ed8e70" opacity=".5"><ellipse cx="70" cy="99" rx="8" ry="4"/><ellipse cx="130" cy="99" rx="8" ry="4"/></g>
+            <path d="M99 87L96 100Q99 103 104 101" stroke="#bc755a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path id="fcMouth" d="M88 114Q100 119 112 114" stroke="#884f41" stroke-width="2.9" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g id="fcMarks" stroke="#16634c" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+        <path id="fcUp" d="M30 77V53m-7 7 7-7 7 7M170 77V53m-7 7 7-7 7 7"/>
+        <path id="fcIn" d="M19 57l18 14-10 1m10-1-1-10m145-4-18 14 10 1m-10-1 1-10"/>
+        <path id="fcShake" d="M36 101H9l7-7m-7 7 7 7m148-7h27l-7-7m7 7-7 7"/>
+      </g>
+    </svg>
+  </div>
+  <div id="fcWords" aria-live="polite" aria-atomic="true">
+    <div id="fcWhen"></div>
+    <strong id="fcTitle"></strong>
+    <p id="fcNote"></p>
+  </div>
+  <div id="fcOptions" role="group"></div>
+</aside>
