@@ -6,6 +6,10 @@ const assert=require('node:assert/strict');
 const letters=s=>[...s].map(c=>'@'+c).join(' ');
 const reserve=letters('RESERVE'),flight=letters('FLIGHT');
 const examples=[
+  ['我想订一张桌子。','me want '+reserve+' digit1 table'],
+  ['我想預訂一張餐桌','me want '+reserve+' digit1 table'],
+  ['我不想订两张桌子。','me not want '+reserve+' digit2 table'],
+  ['This is drinking water.','this water'],
   ['I am drinking water.','me drink water'],
   ["I'm drinking water now.",'now me drink water'],
   ["She's not drinking water.",'third not drink water'],
