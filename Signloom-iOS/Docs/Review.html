@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Signloom · iPhone 试用手册</title>
+<link rel="icon" href="Evidence/AppIcon.png">
+<style>
+:root{--pine:#145943;--ink:#123931;--muted:#51675e;--leaf:#d6efab;--line:#d5ded2;--paper:#f6f7f1;--wash:#e6efe2;--amber:#8a4218}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding:16px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--pine);text-underline-offset:4px;text-decoration-thickness:1px}
+button,input,select,textarea{color:inherit;font:inherit}
+:focus-visible{outline:3px solid #cf762a;outline-offset:4px}
+#try{row-gap:24px}
+.field-notes{grid-column:1/-1;background:var(--wash);padding:16px clamp(16px,3vw,25px);border-radius:21px}
+.field-notes>.topline{margin:0;gap:12px}
+.field-notes p{margin-top:4px;color:var(--muted);font-size:14px}
+.noteGrid{display:grid;gap:14px 18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,232px),1fr));margin:18px 0}
+.noteGrid label{display:flex;flex-direction:column;font-size:14px;font-weight:600;gap:4px}
+.noteGrid .full{grid-column:1/-1}
+.noteGrid :is(input,select,textarea){min-height:44px;border-radius:10px;font-size:16px;font-weight:400;width:100%;background:white;border:1px solid #9cb4a7;padding:8px 10px}
+.noteGrid textarea{resize:vertical;min-height:94px}
+.noteActions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.noteActions output{font-size:14px}
+.noteActions button{background:var(--pine);color:white}
+button,summary{cursor:pointer}
+button,.cta{border:0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 17px;border-radius:14px;font-weight:600;color:var(--pine);background:white;box-shadow:0 0 0 1px var(--line);line-height:1.45}
+button:hover,.cta:hover{background:#eef6e9}
+button[aria-pressed=true],.cta{background:var(--pine);color:white;box-shadow:none}
+.cta{gap:20px;text-decoration:none;min-height:49px}
+.cta:hover,button[aria-pressed=true]:hover{background:var(--ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #cf762a;outline-offset:4px}
+h1,h2,h3,p,figure,ul{margin:0}
+h1,h2,h3{line-height:1.28;text-wrap:balance}
+h1{font-size:clamp(38px,4.2vw,57px);letter-spacing:-.04em;font-weight:750;margin:10px 0 17px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.03em}
+h3{font-size:20px}
+.wrap{width:min(1080px,91%);margin:auto}
+header,header nav,.brand,.topline,.actions,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{min-height:92px;border-bottom:1px solid var(--line)}
+header nav{gap:clamp(16px,3.4vw,38px)}
+nav a,.brand{color:inherit;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+.brand{font:bold 30px/1 Georgia,serif;letter-spacing:-1px;gap:10px}
+.brand img{width:39px;height:39px;border-radius:11px}
+.eyebrow{display:block;font-size:12px;letter-spacing:2px;font-weight:700;color:var(--pine);margin-bottom:12px}
+.hero{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(310px,1fr);align-items:center;gap:clamp(34px,6vw,82px);padding:44px 0 50px}
+.lead{font-size:17px;color:var(--muted);max-width:32em}
+.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:24px 0 21px}
+.choice{font-size:15px;padding-inline:8px}
+.guide{min-height:124px;background:var(--wash);padding:19px 22px;border-radius:20px}
+.guide p{font-size:15px;margin-top:6px;color:#325446}
+.actions{justify-content:flex-start;margin-top:25px;flex-wrap:wrap;gap:20px}
+.device{display:grid;justify-items:center;position:relative;gap:15px;padding:18px;isolation:isolate}
+.device:before{content:'';z-index:-1;position:absolute;inset:0;border-radius:42px;background:radial-gradient(ellipse at 93% 8%,#396b59,transparent 72%),var(--ink)}
+.device a{width:min(257px,100%);margin-top:10px}
+.device img{display:block;width:100%;aspect-ratio:0.46;object-fit:contain;background:var(--paper);box-shadow:0 0 0 6px #11201f,0 20px 38px #081d1870;border-radius:36px}
+.device figcaption{color:#e5f2dc;font-size:13px;letter-spacing:.04em;margin-top:3px}
+section+section{border-top:1px solid var(--line);padding:54px 0}
+.split{display:grid;gap:26px;grid-template-columns:1.15fr 1fr}
+.title p{color:var(--muted);margin-top:10px;max-width:37em}
+ul{padding:0;list-style:none}
+.numbers{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:25px}
+.stat{display:flex;flex-direction:column;background:white;border:1px solid var(--line);border-radius:21px;padding:16px 19px}
+.stat strong{font:600 36px/1.3 Georgia,serif;color:var(--pine);font-variant-numeric:tabular-nums}
+.stat small{color:var(--muted);font-size:14px}
+.panel{background:var(--ink);color:white;padding:clamp(20px,3.2vw,32px);border-radius:26px}
+.panel .eyebrow,.panel a,.panel b{color:var(--leaf)}
+.panel li{display:flex;gap:12px;border-bottom:1px solid #ffffff30;padding:14px 0;justify-content:space-between;align-items:center}
+.panel li b{white-space:nowrap}
+.panel small{color:#daeadb}
+.panel p{font-size:14px;margin:18px 0 0;color:#e3efea}
+.panel .actions{font-size:15px}
+.topline{flex-wrap:wrap;margin-bottom:24px}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:19px;background:white;max-height:470px}
+table{width:100%;border-spacing:0;text-align:left;line-height:1.5;font-size:15px}
+td,th{border-bottom:1px solid var(--line);padding:13px 18px}
+tr:last-child td{border:0}
+th{position:sticky;top:0;font-size:14px;background:var(--wash)}
+td:first-child,summary span{font:italic 19px/1.4 Georgia;color:var(--pine)}
+td:nth-child(2){font-weight:620}
+td:nth-child(n+3),th:nth-child(n+3){white-space:nowrap}
+td small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.spelling{color:var(--amber);font-weight:620}
+#themes{margin-top:36px;padding-top:26px;border-top:1px dashed #a2b9a9}
+#themes>.topline{margin-bottom:16px}
+#themes .title p{font-size:15px;max-width:45em}
+#themes article{border-radius:18px;background:white;border:1px solid var(--line);padding:15px 18px;break-inside:avoid}
+#themes h3{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;font-size:17px}
+#themes h3 small{color:var(--muted);font-weight:500;font-size:13px}
+#themes article div{font-size:14px;margin:6px 0 8px;color:var(--muted)}
+#themes article b{color:var(--pine)}
+#themes article p{padding:9px 12px;background:var(--paper);border-radius:11px;font-size:15px}
+#topicList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:12px}
+#topicList article:last-child:nth-child(3n+1){grid-column:auto/-1}
+@media (min-width:967px){#topicList article:last-child:nth-child(3n+1){grid-column:1/-1}}
+.hint{color:var(--muted);font-size:14px;margin-top:15px}
+details{border-top:1px solid var(--line)}
+details[open]{padding-bottom:18px}
+summary{display:flex;align-items:baseline;gap:18px;font-weight:640;line-height:1.45;list-style:none;padding:18px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";margin-left:auto;align-self:center;font-weight:400;font-size:23px;line-height:1}
+details[open] summary:after{content:"−"}
+details>div{display:grid;gap:10px;overflow-wrap:anywhere;max-width:880px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 24px;line-height:1.8;color:#395449}
+details b{color:var(--ink);margin-right:7px}
+#q{width:min(260px,100%);min-height:44px;padding:10px 15px;border-radius:13px;border:1px solid #a9bbaa;outline-offset:0}
+.checklist{margin:15px 0 8px}
+.checklist label{display:flex;align-items:flex-start;cursor:pointer;gap:13px;padding:13px 0;line-height:1.55;border-bottom:1px solid var(--line);color:#3b594e}
+.checklist strong{display:block;color:var(--ink);margin-bottom:2px}
+.checklist input{margin:2px 0 0;width:21px;height:21px;accent-color:var(--pine);flex-shrink:0}
+.checklist input:checked+span strong{color:var(--pine)}
+.groupbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px;padding-top:7px}
+.groupbar output{color:var(--pine);font-weight:640}
+.groupbar button{font-size:14px;padding:6px 15px}
+input::placeholder{color:#63746a}
+.steps{padding-left:1.4em}
+.steps li{padding:8px 0}
+.steps strong{display:block}
+footer{padding:22px 0 35px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;flex-wrap:wrap}
+@media(max-width:830px){
+ .hero{gap:24px;grid-template-columns:minmax(0,1fr) minmax(240px,.84fr)}
+ .split{grid-template-columns:1fr}
+ .lead{font-size:16px}
+ .choice{font-size:14px;padding-inline:6px}
+ .guide{min-height:unset}
+ .actions{gap:14px}
+ h1{font-size:38px}
+}
+@media(max-width:665px){
+ header{flex-wrap:wrap;min-height:0;gap:14px;padding:19px 0 13px}
+ header nav{width:100%;font-size:14px;gap:10px}
+ .brand{font-size:26px}
+ .brand img{width:32px;height:32px}
+ .hero{display:flex;flex-direction:column;align-items:stretch;padding:30px 0}
+ h1{font-size:clamp(31px,8.3vw,44px)}
+ .choices{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:22px 0 16px}
+ .choice{font-size:14px;padding:7px 2px}
+ .actions{font-size:14px}
+ .guide{padding:16px 17px}
+ .device:before{border-radius:28px}
+ .hero>div{display:contents}
+ .hero{gap:0}
+ .device{margin-top:7px}
+ .guide,.hero .actions{order:2;margin-top:16px}
+ section+section{padding:35px 0}
+ .topline{gap:15px}
+ .stat{padding:14px}
+ .stat strong{font-size:31px}
+ table,td small,th{font-size:13px}
+ td,th{padding:10px 6px}
+ th:first-child,td:first-child{display:none}
+ .panel{padding:20px}
+ .panel b{font-size:14px}
+ details>div{padding:16px}
+ summary{font-size:15px;gap:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header id="home">
+  <a class="brand" href="#home"><img alt="" src="Evidence/AppIcon.png">Signloom</a>
+  <nav aria-label="手册"><a href="#try">真机试用</a><a href="#check">测试结果</a><a href="#daily">日常对话</a><a href="#history">迭代记录</a></nav>
+</header>
+<main>
+<section class="hero" aria-label="iPhone 画面预览">
+  <div>
+    <span class="eyebrow">SIGNLOOM &nbsp; / &nbsp; IPHONE 试用手册</span>
+    <h1>约朋友喝咖啡，<br>怎么聊近况？</h1>
+    <p class="lead">用三个短语练一整句。切换前两张模拟器截图，看「下午」「一起喝咖啡」「聊最近的事」分别从哪里开始。</p>
+    <div class="choices" aria-label="选择场景"><button class="choice" data-shot="v52-coffeeLesson" data-caption="下午喝咖啡，顺便聊近况" data-body="在练习页输入 “Let’s grab a coffee in the afternoon to talk about what happened recently.”，点箭头。让动作连起来播放，看看三个短语怎样跟随手势高亮。" aria-pressed="true">喝杯咖啡</button>
+<button class="choice" data-shot="v52-coffeeTopic" data-caption="点第三段，回到「聊天」" data-body="点英文短语 talk about what happened recently，观察「聊天」「最近」「发生」。CSL 用「聊近况」做近义练习。输入原文始终保留。" aria-pressed="false">跳到话题</button>
+<button class="choice" data-shot="v51-outingTogether" data-caption="什么时候可以出去转一转？" data-body="问朋友哪天一起出门，先选「一起出去玩」。看动作末尾怎样问时间。没有说和谁出门时，这是一种可能的理解。" aria-pressed="false">一起出去玩</button>
+<button class="choice" data-shot="v51-outingWalk" data-caption="同一句也可以是在问散步" data-body="点「出去走走」。保留输入原文，观察「走路」和上一种练法的区别。想回头练时，可以把两种意思分别收藏。" aria-pressed="false">出去走走</button>
+<button class="choice" data-shot="r24-handAndFace" data-caption="看同一拍里的手势和眉眼" data-body="在首屏点「整句」，从头看一遍。再点放大镜左边的人像框，让手和表情并排。点头像能单看表情。点「定位」可以停在提示对应的动作。" aria-pressed="false">手与脸</button>
+<button class="choice" data-shot="v50-downPerson" data-caption="我希望你可以不停地下来" data-body="输入原句，比较「向下」「来」「继续」的顺序。点「改练」切换为下雨的意思。" aria-pressed="false">人下来</button>
+<button class="choice" data-shot="v50-downRain" data-caption="我希望雨可以不停地下" data-body="下雨是一件事。试试在同一处改回人物，再比较「下来」和「下去」。" aria-pressed="false">雨一直下</button>
+<button class="choice" data-shot="v50-wordCheck" data-caption="小林想吃麻辣烫" data-body="小林按拼音指拼。展开其余词语，核对释义或修改原句。指拼只练字母，不能代替整个手语词。" aria-pressed="false">核对新词</button>
+<button class="choice" data-shot="v46-SpanishPreferences" data-caption="同一段表情，两种示范形象" data-body="右上角打开设置，选择界面语言和示范形象。请保留「显示表情提示」。示范形象独立于手语语种。" aria-pressed="false">切换形象</button>
+<button class="choice" data-shot="v46-Spanish" data-caption="¿Quieres tomar agua?" data-body="La expresión sigue el movimiento de las manos. Elige ASL o CSL por separado. Pulsa el rostro para verlo de cerca." aria-pressed="false">Español</button>
+<button class="choice" data-shot="v46-Traditional" data-caption="從「你想喝水嗎？」開始" data-body="在設定中選擇繁體中文。試試「我想學手語」，再點選面對面或同步對照。" aria-pressed="false">繁體中文</button>
+<button class="choice" data-shot="v46-SpanishRain" data-caption="雨继续下，还是停下来？" data-body="试着输入「我希望雨不停的下」，在西语界面输入 Espero que siga lloviendo。对照「我希望雨停下来」，观察最后的手势。" aria-pressed="false">句意对照</button>
+<button class="choice" data-shot="guidePair" data-caption="我怎么打，对方怎么看？" data-body="选择「同步对照」，上下两幅画面共用一条时间轴。按暂停，再拖动时间轴，比较掌心和手指朝向。" aria-pressed="false">双向对照</button>
+<button class="choice" data-shot="guideCSL" data-caption="同一句话，换一种手语" data-body="把 ASL 改为 CSL。这个问句给出的示范手势和眉眼时点都会变化。界面文字与手语语种可以独立切换。" aria-pressed="false">切换语种</button>
+<button class="choice" data-shot="guideEnd" data-caption="手势不变，意思变了吗？" data-body="打开「复习」里的「看眉眼，辨语气」。先看对方，选完再比较陈述和提问，没把握时可以查看答案。" aria-pressed="false">辨认语气</button>
+<button class="choice" data-shot="r13-routes" data-caption="先读懂对方，再练习回答" data-body="进入「探索」的「日常对话」。选一段约饭或聊天，先从面对面看问题，再从自己的角度练回答。" aria-pressed="false">日常对话</button>
+<button class="choice" data-shot="r32-searchWhen" data-caption="找出想练的那一句" data-body="点练习页的输入框，用中文、英文或西语搜索。点候选句直接学，也能按右箭头学习自己输入的话。像 ASL 的「什么时候」，同名结果可能有不同的表情提示。" aria-pressed="false">搜索换句</button>
+<button class="choice" data-shot="r35-recallReveal" data-caption="先看手势，再揭晓原句" data-body="在复习页选「看手猜意思」，先从对方的角度观察动作，心里有答案再揭晓。自评没记住的卡片可以单独再练。" aria-pressed="false">双向回忆</button>
+<button class="choice" data-shot="r35-recallEnd" data-caption="用刚才的句子练表达" data-body="完成一轮后，点另一方向，先看句子自己打。再和示范比较手形、朝向和表情。同一天再次答对同一张卡，复习计划只前进一级。" aria-pressed="false">换方向</button>
+<button class="choice" data-shot="r25-friendReply" data-caption="给朋友看清原话" data-body="遇到姓名、时间或没有覆盖的句子，可在输入时点大字按钮，显示完整原文。把手机递给对方，直接换人回复。" aria-pressed="false">轮流打字</button></div>
+    <div class="guide" aria-live="polite"><h3 id="caption">下午喝咖啡，顺便聊近况</h3><p id="body">在练习页输入 “Let’s grab a coffee in the afternoon to talk about what happened recently.”，点箭头。让动作连起来播放，看看三个短语怎样跟随手势高亮。</p></div>
+    <div class="actions"><a class="cta" href="#try">在 iPhone 上试用 <span aria-hidden="true">↓</span></a><a href="#history">看全部 52 轮更新</a></div>
+  </div>
+  <figure class="device">
+    <a target="_blank" id="enlarge" href="Evidence/v52-coffeeLesson.png" rel="noopener"><img id="preview" src="Evidence/v52-coffeeLesson.png" alt="下午喝咖啡，顺便聊近况"></a>
+    <figcaption>模拟器截图 · 点图查看大图</figcaption>
+  </figure>
+</section>
+<section class="split" id="try">
+  <div class="title">
+    <span class="eyebrow">01 &nbsp; / &nbsp; 安装</span>
+    <h2>在 Xcode 里运行</h2>
+    <p>解压工程，打开 <strong>Signloom.xcodeproj</strong>，选 Signloom。使用 iPhone 模拟器时，选择机型后按 ⌘R 即可。</p>
+    <ol class="steps">
+      <li>真机试用时，在 Xcode 的 Apple Accounts 中添加自己的 Apple 账户。</li>
+      <li>选择 Signloom 应用目标，在 Signing &amp; Capabilities 中开启自动签名，选择自己的 Team。标识冲突时再改 Bundle Identifier。</li>
+      <li>连接并解锁 iPhone，按系统提示配对、信任电脑并启用开发者模式。选中手机，按 ⌘R。</li>
+    </ol>
+    <a href="https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices" target="_blank" rel="noopener">Apple 真机运行说明 ↗</a>
+  </div>
+  <div>
+    <span class="eyebrow">02 &nbsp; / &nbsp; 十分钟试用</span>
+    <h2>先试这五件事</h2>
+    <ul class="checklist">
+      <li><label><input type="checkbox"><span><strong>切换意思再换句</strong>输入「什么时候可以出去转一转」，先选「一起出去玩」，再点「出去走走」。换成「我想喝水」，检查是否保留了上句的提示。</span></label></li>
+      <li><label><input type="checkbox"><span><strong>换个角度看「水」</strong>切到逐词练习，点最后一个词，再选同步对照。调至半速，在两个视角核对同一帧。</span></label></li>
+      <li><label><input type="checkbox"><span><strong>回答朋友的问题</strong>从探索里选双人对话，再去复习辨认语气。试着只看眉眼，答完以后对比同一刻的陈述与提问。</span></label></li>
+      <li><label><input type="checkbox"><span><strong>把同一组换个方向再练</strong>从「复习」进入双向回忆。看手势猜意思，揭晓后自评。完成一轮后选另一方向，读句子，自己打。</span></label></li>
+      <li><label><input type="checkbox"><span><strong>临时给朋友看</strong>打出 “Gate B12 at 4:30?”，点大字按钮，请朋友回复。结束后清空对话。用飞行模式再试一次。</span></label></li>
+    </ul>
+    <div class="groupbar"><output id="count" aria-live="polite">已试 0 / 5 项</output><button type="button" id="reset">取消勾选</button></div>
+  </div>
+  <div class="field-notes">
+    <div class="topline">
+      <div><h3>试用时哪里不顺手？</h3><p>在电脑上边试边记，勾选和文字都只留在本页。关闭前可自行导出文本。</p></div>
+      <button type="button" id="addNotes" aria-controls="notes" aria-expanded="false">记录试用反馈</button>
+    </div>
+    <form id="notes" hidden autocomplete="off">
+      <div class="noteGrid">
+        <label>机型与系统<input id="model" placeholder="例如 iPhone 17e · iOS 26.5" maxlength="80"></label>
+        <label>手语<select id="dialect"><option>美国手语 ASL</option><option>中国手语 CSL</option><option>两种手语</option><option>与手语语种无关</option></select></label>
+        <label>试用环节<select id="part"><option>搜词换句</option><option>手势与视角</option><option>表情与时机</option><option>双人对话</option><option>辨认与复习</option><option>大字交流</option><option>安装与运行</option><option>其他</option></select></label>
+        <label class="full">当时怎么操作的？<input id="reproduce" maxlength="450" placeholder="例如「你想喝水吗？」→ 同步对照 → 0.5× → 水"></label>
+        <label class="full">看到了什么？希望怎样改？<textarea id="note" rows="3" placeholder="可以记录手势、朝向或表情变化的时间点。请使用示例句，避开真实姓名、聊天、地址和联系方式。"></textarea></label>
+      </div>
+      <div class="noteActions"><button type="submit">导出本地文本</button><output id="noteSaved" aria-live="polite">不会自动上传或发送。</output></div>
+    </form>
+  </div>
+</section>
+<section class="split" id="check">
+  <div class="title">
+    <span class="eyebrow">03 &nbsp; / &nbsp; 质量核对</span>
+    <h2>哪些已经验证？</h2>
+    <p>本轮复测 37 句小聚邀约和 15 句容易误解的说法。37 句中，ASL 有 31 句不含指拼，CSL 有 20 句。画面抽样检查了动作是否可见、词条和步骤是否正确。手形、语法、表情是否自然，还需要聋人教师和熟练使用者评估。</p>
+    <div class="numbers">
+      <a class="stat" href="Evidence/catalogue.json"><strong>4,168</strong><small>离线课程加载</small></a>
+      <a class="stat" href="Evidence/Sweep.csv"><strong>4,104</strong><small>手势关键帧</small></a>
+      <a class="stat" href="Evidence/contrasts.json"><strong>31 + 10</strong><small>ASL 与 CSL 语气对照组</small></a>
+      <a class="stat" href="Evidence/everyday.json"><strong>120</strong><small>日常例句加载</small></a>
+    </div>
+  </div>
+  <aside class="panel">
+    <span class="eyebrow">XCODE &nbsp; / &nbsp; 自动化测试</span>
+    <ul><li><span>iPhone 17 Pro 模拟器<br><small>iOS 26.5 · 第 52 轮</small></span><b>73 项通过</b></li></ul>
+    <p>本轮的离线练习检查涵盖 291 次查询。点「练习说明」查看哪些表达还需要指拼。</p>
+    <div class="actions"><a href="Coffee.md">练习说明</a><a href="Evidence/CoffeeChecks.json">分句检查</a></div>
+    <div class="actions"><a href="Evidence/Run52.json">逐项结果</a><a href="Verification.md">验证说明</a></div>
+  </aside>
+</section>
+<section id="daily">
+  <div class="topline">
+    <div class="title"><span class="eyebrow">04 &nbsp; / &nbsp; 衣食住行</span><h2>30 句日常交流</h2>
+      <p>从约饭、购物、出行和朋友聊天中选取的测试样本。ASL 有 28 句无需指拼，中国手语有 26 句。可以单独查看需要拆成字母练习的内容。</p></div>
+    <button type="button" aria-pressed="false" id="filter">只看含指拼的句子</button>
+  </div>
+  <div tabindex="0" aria-label="可滚动的日常例句表" class="tablewrap">
+    <table>
+      <thead><tr><th scope="col">序号</th><th scope="col">中英文原句</th><th scope="col">ASL</th><th scope="col">中国手语</th></tr></thead>
+      <tbody><tr data-spell="0"><td>01</td><td>你好<small>Hello</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>02</td><td>早上好<small>Good morning</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>03</td><td>你好吗<small>How are you?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>04</td><td>谢谢你<small>Thank you</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>05</td><td>你叫什么名字<small>What is your name?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>06</td><td>我想学手语<small>I want to learn sign language</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>07</td><td>我不懂<small>I do not understand</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>08</td><td>请再说一遍<small>Please say it again</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>09</td><td>洗手间在哪里<small>Where is the bathroom?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>10</td><td>我想喝水<small>I want to drink water</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>11</td><td>你想用手语交流吗？<small>Would you like to sign?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="1"><td>12</td><td>你可以打字吗？<small>Can you type?</small></td><td>无需指拼</td><td><span class="spelling">含指拼</span></td></tr>
+<tr data-spell="0"><td>13</td><td>你看懂了吗？<small>Did you understand that?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>14</td><td>我没看懂，请再打一次。<small>I didn&#x27;t catch that. Please sign it again.</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>15</td><td>请慢一点，可以吗？<small>Could you slow down a bit?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>16</td><td>你能教我手语吗？<small>Can you teach me sign language?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>17</td><td>你今天开心吗？<small>Are you happy today?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>18</td><td>今天晚上一起吃饭吗？<small>Shall we have dinner together tonight?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>19</td><td>我们在哪里见？<small>Where should we meet?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>20</td><td>你想喝奶茶吗？<small>Want some milk tea?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="1"><td>21</td><td>要不要一起吃火锅？<small>Want to have hot pot together?</small></td><td><span class="spelling">含指拼</span></td><td><span class="spelling">含指拼</span></td></tr>
+<tr data-spell="0"><td>22</td><td>你能吃辣吗？<small>Can you eat spicy food?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>23</td><td>奶茶要加糖吗？<small>Would you like sugar in your milk tea?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>24</td><td>多少钱？<small>How much is it?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="1"><td>25</td><td>地铁站在哪里？<small>Where is the subway station?</small></td><td><span class="spelling">含指拼</span></td><td>无需指拼</td></tr>
+<tr data-spell="0"><td>26</td><td>到家给我发个消息，好吗？<small>Will you text me when you get home?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="1"><td>27</td><td>周末一起去买菜吗？<small>Shall we shop for groceries this weekend?</small></td><td>无需指拼</td><td><span class="spelling">含指拼</span></td></tr>
+<tr data-spell="0"><td>28</td><td>你喜欢这件衣服吗？<small>Do you like this piece of clothing?</small></td><td>无需指拼</td><td>无需指拼</td></tr>
+<tr data-spell="1"><td>29</td><td>我的钥匙在哪里？<small>Where are my keys?</small></td><td>无需指拼</td><td><span class="spelling">含指拼</span></td></tr>
+<tr data-spell="0"><td>30</td><td>你吃早饭了吗？<small>Have you had breakfast?</small></td><td>无需指拼</td><td>无需指拼</td></tr></tbody>
+    </table>
+  </div>
+  <p class="hint"><span id="rowCount" aria-live="polite">显示 30 句</span> · 组合动作也计入「无需指拼」。<a href="Everyday.md">查看自由输入与缺词情况</a></p>
+  <div id="themes">
+    <div class="topline">
+      <div class="title"><h2>一问一答，先从哪里练？</h2><p>在「探索 → 日常对话」里可练 100 组问答。问题和回答都无需指拼的，ASL 有 83 组，CSL 有 74 组，其中 65 组两边都满足。下方每个场景各挑了一个两边都可以直接试的例子。</p></div>
+      <button type="button" id="expandTopics" aria-expanded="false" aria-controls="topicList">查看 10 个场景</button>
+    </div>
+    <div id="topicList" hidden><article><h3>认识朋友<small>共 8 组</small></h3><div>ASL 7 组 · CSL 6 组 · <b>共同 6 组</b></div><p>你是学生吗？<br>对，我是学生。</p></article><article><h3>沟通偏好<small>共 8 组</small></h3><div>ASL 8 组 · CSL 5 组 · <b>共同 5 组</b></div><p>你想用手语交流吗？<br>好，我们用手语聊。</p></article><article><h3>聊聊近况<small>共 17 组</small></h3><div>ASL 17 组 · CSL 15 组 · <b>共同 15 组</b></div><p>你在干嘛？<br>我在家看书。</p></article><article><h3>约饭见面<small>共 8 组</small></h3><div>ASL 7 组 · CSL 7 组 · <b>共同 6 组</b></div><p>明天中午有空吗？<br>有空，一起吃午饭吧。</p></article><article><h3>点餐口味<small>共 15 组</small></h3><div>ASL 7 组 · CSL 8 组 · <b>共同 4 组</b></div><p>你能吃辣吗？<br>我只能吃一点辣。</p></article><article><h3>出门坐车<small>共 12 组</small></h3><div>ASL 8 组 · CSL 8 组 · <b>共同 6 组</b></div><p>你怎么去上班？<br>我坐地铁上班。</p></article><article><h3>买菜购物<small>共 6 组</small></h3><div>ASL 4 组 · CSL 4 组 · <b>共同 3 组</b></div><p>要买什么水果？<br>买三个苹果吧。</p></article><article><h3>买衣服<small>共 7 组</small></h3><div>ASL 6 组 · CSL 7 组 · <b>共同 6 组</b></div><p>你想买什么？<br>我想买一件外套。</p></article><article><h3>在家生活<small>共 12 组</small></h3><div>ASL 12 组 · CSL 8 组 · <b>共同 8 组</b></div><p>你看到我的手机了吗？<br>在包里。</p></article><article><h3>周末休闲<small>共 7 组</small></h3><div>ASL 7 组 · CSL 6 组 · <b>共同 6 组</b></div><p>周末你想做什么？<br>我想和朋友看电影。</p></article></div>
+    <p class="hint"><a href="Evidence/Conversations.csv" download>下载 100 组中英文问答与核对表</a> · 每个问句和答句分别标明是否含指拼，留有手形、表情与语义的复核栏。</p>
+  </div>
+</section>
+<section id="history">
+  <div class="topline">
+    <div class="title"><span class="eyebrow">05 &nbsp; / &nbsp; 从初版开始</span><h2>52 轮发现、改动和复测</h2><p>从最近的改动往回看，也可以按关键词查找。<a href="Evidence/00-base.png" target="_blank" rel="noopener">查看初版截图</a></p></div>
+    <input id="q" type="search" placeholder="查找表情、语速、指拼…" aria-label="查找迭代记录">
+  </div>
+  <p hidden id="nothing">没有找到对应记录，试试缩短关键词。</p>
+  <div id="entries"><details id="round-52"><summary><span>52</span>从喝杯咖啡到聊近况</summary><div><p><b>发现</b>　“Let&#x27;s grab a coffee”单独能识别，加入下午和聊天目的后却退回拼字。修正后又查出其他歧义，例如把人名 Joe 当成咖啡、把 catch up on work 当成叙旧、把事情发生的时间当成邀约时间。</p><p><b>改动</b>　分开处理邀约、活动、时间和话题。加了 20 条中英西语例句、一个 ASL「发生」动作、<a href="Evidence/v52-coffeeLesson.png" target="_blank" rel="noopener">可以点的短语</a>以及<a href="Evidence/v52-coffeeTopic.png" target="_blank" rel="noopener">话题定位</a>。增加否定、取物、未知词和嵌入式问句的对照。修正直接点餐问句被加上「一起」的问题。保留原句查询模式。</p><p><b>复测</b>　<a href="Evidence/CoffeeChecks.json" target="_blank" rel="noopener">原句和扩展用例</a>覆盖 291 次离线查询，另做 4,572 项组合检查。练习词库复测还发现一条旧午饭例句被拆开，现已恢复。第一轮模拟器测试发现西语动作说明总数检查仍是旧数值，逐个核对 717 个演示的 4,302 项说明后更新为 3,511 个不同文本。详见<a href="Coffee.md" target="_blank" rel="noopener">学习说明与限制</a>及<a href="Verification.md" target="_blank" rel="noopener">本轮验证</a>。</p></div></details>
+<details id="round-51"><summary><span>51</span>约朋友出去还是散步</summary><div><p><b>发现</b>　「什么时候可以出去转一转」被拆成零散拼读和数字 1，英文 hang out 也被拆开。首轮单独准备的 48 条测试中有 8 条理解不完整，包括语气、时间后置、中英混输和西语。</p><p><b>改动</b>　先识别一起出门、见面、散步、邀约和拒绝，再选择两种手语各自的练习动作。新增 24 条例句。用户可以在<a href="Evidence/v51-outingTogether.png" target="_blank" rel="noopener">邀约</a>与<a href="Evidence/v51-outingWalk.png" target="_blank" rel="noopener">散步</a>之间切换，两种意思可以分别收藏。手腕、杯子等实物转动不会作为邀约练习。</p><p><b>复测</b>　<a href="Evidence/OutingChecks.json" target="_blank" rel="noopener">播放器 326 次</a>核对原句、近义选择、相关问句和对照输入。另做 856 次句型组合检查。真机两轮共 <a href="Evidence/iPhone-51.json" target="_blank" rel="noopener">8 段完整播放和 48 次快速切换</a>。<a href="Outings.md" target="_blank" rel="noopener">使用说明</a>列出仍需指拼的情形和语义限制。</p></div></details>
+<details id="round-50"><summary><span>50</span>手机实测与交付核对</summary><div><p><b>发现</b>　浏览器能给出动作仍需核对手机播放。首轮候选测试发现「妳」在两种手语下均未命中，修正后复测。一次 17e 模拟器复跑在应用启动前被系统以 Busy 拒绝，另两台模拟器用于最终核对。</p><p><b>改动</b>　诊断副本用临时学习档案核对来去、雨和人的区别、新词替换、旧结果清理和完整绘制。结束后覆盖安装同标识的普通开发版，检查正常启动。便携副本移除个人签名配置。</p><p><b>复测</b>　<a href="Evidence/iPhone-50.json" target="_blank" rel="noopener">两轮 iPhone 17 Pro Max</a>共 116 次检索及顺序断言、48 次快速换句、8 次完整播放。绘制频率 59.9 至 60 帧每秒。无 WebGL 错误。<a href="Evidence/Run50.json" target="_blank" rel="noopener">模拟器核对</a>按测试名去重。<a href="Evidence/Release-50.json" target="_blank" rel="noopener">Release 校验</a>覆盖代码段、图标与 20 个离线资源。详见<a href="Continuity.md" target="_blank" rel="noopener">范围与局限</a>。</p></div></details>
+<details id="round-49"><summary><span>49</span>从输入、词库和工作室进入同一堂课</summary><div><p><b>发现</b>　有些未命中候选的句子实际可以学习。输入框却会推荐无关示例。完整 3D 工作室也曾沿用旧版检索。部分字母能播放，却没有单词循环可选。</p><p><b>改动</b>　增加「练习我输入的原句」与「核对用词」。用户可在<a href="Evidence/v50-downPerson.png" target="_blank" rel="noopener">人物</a>和<a href="Evidence/v50-downRain.png" target="_blank" rel="noopener">天气</a>间主动切换，也可在<a href="Evidence/v50-wordCheck.png" target="_blank" rel="noopener">核对卡</a>改写。保留其他已识别分句，补齐字母片段时间范围。原生练习与完整 3D 工作室共用检索代码，独立 2D 工作室保留原版。</p><p><b>复测</b>　<a href="Evidence/Typed50.json" target="_blank" rel="noopener">同题不同入口</a>的 216 次结果一致。另有 870 次模板与自由输入和 22 项顺序检查通过。日常样本中 2,004 个拼写区间均能定位并半速循环。西语标题 3,487 条，716 组示范的 4,296 处步骤均有对应文案。</p></div></details>
+<details id="round-48"><summary><span>48</span>查词到生词拼读</summary><div><p><b>发现</b>　<a href="Evidence/Baseline50.json" target="_blank" rel="noopener">第一组与保留组</a>共 816 次日常查询，旧版有 222 次出现空动作或查询不可用。第一次接入大词典时，一部分简体字被当成异体字，「过」还被错误拼成 GV。「肉包」也可能被拆成肉和包袋。</p><p><b>改动</b>　增加 427 组日常词义，按需查阅离线读音和释义。修复拼音元音转换与多字词边界，保留已匹配的动作。姓名标注拼音，英文释义标出建议拼法，原文可改写。时间和少量日常图符可单独识别，无法判定的符号明确保留文字。</p><p><b>复测</b>　<a href="Evidence/Continuity.json" target="_blank" rel="noopener">新样本结果</a>里 816 次都可以连续播放。其中 44 次无需字母，763 次混合指拼，9 次全用指拼。另检查了 56 个对照输入和 4 个播放流程。这是针对生词密集的难例检查，不能作为自然手语覆盖率。</p></div></details>
+<details id="round-47"><summary><span>47</span>区分来、去和下雨</summary><div><p><b>发现</b>　原来的「我希望雨不停的下」可以播放，加上「可以」却可能剩下一个空的「下」。换成「你」时也会把「不停」拆成否定和停止。初次补入方向动作又影响了「等我一下」。</p><p><b>改动</b>　区分愿望、第二个人、能力、否定范围和持续，按分句组织动作。增加 ASL 和 CSL 各自的向下动作，避免把「下」当作任意词中的方向。把「来」与「去」分别保留。增加 27 组可直接选择的日常练习。改进「我希望妳可以不停地下來」等繁体输入和搜索候选的一致性。</p><p><b>复测</b>　原句两种手语均按 7 个动作练习。2,670 项结构断言通过。<a href="Evidence/LessonChecks.json" target="_blank" rel="noopener">旧题对照</a>中 892 次均可播，其中 3 个英文天气句调整了时间的位置。扩展动作在三视角、三阶段共检查 <a href="Evidence/HandCheck50.json" target="_blank" rel="noopener">288 帧</a>。</p></div></details>
+<details id="round-46"><summary><span>46</span>真机复测和可移植工程</summary><div><p><b>发现</b>　浏览器能播放仍无法保证手机里有图像。模拟器也不能反映手机连续切换的真实帧间隔。个人签名不应随工程一起分享。</p><p><b>改动</b>　临时诊断副本增加 Swift 西语与繁体查询、头像切换、语法和实际 WebGL 绘制测量。保留原应用标识。单独生成不含个人签名的便携工程，按字节核对原版网页和全部离线资源。</p><p><b>复测</b>　<a href="Evidence/iPhone-46.json" target="_blank" rel="noopener">两轮真机记录</a>覆盖 8 段完整播放，32 次句意检查和 48 次快速换句，均通过。再覆盖安装普通开发版并确认课程就绪。模拟器通过 51 项集成和单元测试，16 项不同的界面流程通过，手脸并排另复测一次。<a href="Evidence/Run46.json" target="_blank" rel="noopener">逐项结果</a>记录每次用时。<a href="Evidence/Release-46.json" target="_blank" rel="noopener">Release 校验</a>通过。未卸载原 App，未上传代码或个人资料。</p></div></details>
+<details id="round-45"><summary><span>45</span>繁体中文、西班牙语和跨语言换句</summary><div><p><b>发现</b>　原始播放器只接受两条文字轨。直接传入西语标题可能触发不相关的拼写。西语长标题在窄屏被截断。首次四语对照发现“要喝水”的问句在英文和西语对照中漏掉“喝”，共 4 个差异。</p><p><b>改动</b>　分离显示文字、用户原文和播放器查询。添加系统简繁转换、部分港台日常表达、西语词条、常用句型、动作步骤和语法提示。保留“要水”和“要喝水”的区别，修正英文对照句和西语映射。播放器使用短标题，西语词条仍可查看完整标题。</p><p><b>复测</b>　96 次跨文字输入的动作顺序一致，旧学习档案可读。逐项检查 3,458 个标题和 714 组动作的 4,284 处步骤文案，未发现空缺。见<a href="Evidence/v46-SpanishRain.png" target="_blank" rel="noopener">西语换句</a>和<a href="Evidence/v46-Traditional.png" target="_blank" rel="noopener">繁体界面</a>。</p></div></details>
+<details id="round-44"><summary><span>44</span>让两种示范形象共用表情时机</summary><div><p><b>发现</b>　原版只有一种形象。替换整张脸可能丢失眉眼节点，导致暂停或慢放时表情漂移。</p><p><b>改动</b>　只替换头像外观，保留眉、眼、嘴与头部运动节点。设置可切换形象并记住选择，旧档案缺少新字段时保留原有形象。</p><p><b>复测</b>　测试头像缩略、手脸并排和单看表情三种布局，覆盖两种手语、平静、扬眉、收眉与否定。48 次离线形象切换通过。真机两轮共切换 6 次。<a href="Evidence/v46-SpanishPreferences.png" target="_blank" rel="noopener">西语设置截图</a></p></div></details>
+<details id="round-43"><summary><span>43</span>扩展日常口语并保留指拼提示</summary><div><p><b>发现</b>　另外抽取的 32 组新输入里，ASL 中文仍有 24 句缺词。补第一批说法后仍有 12 句。英文缩略语和「这家店的面」「打得太快」仍会误拆。</p><p><b>改动</b>　增加带上下文的交通、天气、朋友聊天、点餐和请求重复的说法。优先保留已有动作。缺少专门手势的地方，用标明的指拼补充。</p><p><b>复测</b>　再次跑 223 组输入，每组含中英文和两种手语。892 次都能生成练习。348 次仍含指拼，其中最后 32 组的指拼比例较高。<a href="Evidence/LessonChecks46.json" target="_blank" rel="noopener">逐项结果</a>属于调整后的回归结果。</p></div></details>
+<details id="round-42"><summary><span>42</span>从句意安排练习</summary><div><p><b>发现</b>　相同的“想”在「我想你了」「我想喝水」「我想你明天来」含义不同。时间和疑问词也需要结合语境处理。</p><p><b>改动</b>　用句式解析人物、动作、时间、地点、意愿、疑问和否定范围。ASL 和 CSL 分开生成练习顺序，手势按所选词库核验。为可能的误解加入“我觉得”选择，原有问答及眉眼练习优先保留。</p><p><b>复测</b>　2,158 项生成式检查验证顺序、角色、词库归属和跳过条件。原库 4,168 条播放检查无回归。研究依据见<a href="CSL.md" target="_blank" rel="noopener">中国手语语序和问句资料</a>。</p></div></details>
+<details id="round-41"><summary><span>41</span>说法不同，保留同一个意思</summary><div><p><b>发现</b>　第一次补充的 48 组生活用语里，中文输入到 ASL 还漏了 24 组。机械拆词也可能改变姓名、品牌、否定和数量。</p><p><b>改动</b>　完整例句优先，其次考虑词组及上下文。增加 61 条词句练习和 2,151 个去重的别名。匹配后保留输入原文，允许切回原分词。对同名词条优先按选中的标识播放。</p><p><b>复测</b>　连续切换句子后检查姓名“May”和品牌“Apple”，检查否定词仍在。<a href="Evidence/BoundaryCases.json" target="_blank" rel="noopener">易错句</a>与<a href="Evidence/NewCases.json" target="_blank" rel="noopener">新增生活用语</a>都纳入自动检查。</p></div></details>
+<details id="round-40"><summary><span>40</span>统计能搜索到的词和能直接演示的词</summary><div><p><b>发现</b>　同义词、拼写词和真正的手势混在一起，会高估可直接教学的词数。“鸟”和“鸡肉”也需要区分。</p><p><b>改动</b>　独立存放词义、指拼词库、手势和整句。补充亲属、动物、时间和人际关系等动作。与第 39 轮累计增加 27 个 ASL 和 3 个 CSL 词条动作。保留原站动作文件并在手机加载时应用差异。</p><p><b>复测</b>　核对 ASL University 的 100 个指定入门义项和 VOA 的 1,544 个英文词形。1,962 个指拼词条单列。确认 606 次新增词句查询和 3,579 次分语种的指拼选择。30 个新动作按三个步骤和三种视角抽查 <a href="Evidence/AddedHands.json" target="_blank" rel="noopener">270 帧</a>。</p></div></details>
+<details id="round-39"><summary><span>39</span>把「希望」和「雨不停地下」连起来</summary><div><p><b>发现</b>　输入「我希望雨不停的下」缺少“希望”，还可能把“不停”分析成否定和停止。用“想要”替换“希望”会改变说话人的意思。</p><p><b>改动</b>　ASL 加入希望和继续，CSL 加入希望、继续、停止。为不同语种分别制作手形和轨迹。把持续、停止、否定下雨和否定愿望分开处理。</p><p><b>复测</b>　对照「我希望雨停下来」「我希望雨不要停」「我不希望明天下雨」「我希望明天不下雨」。两种手语的练习顺序通过断言。手机也实测了用户给出的原句。<a href="Evidence/iPhone-46.json" target="_blank" rel="noopener">播放记录</a></p></div></details>
+<details id="round-38"><summary><span>38</span>直接检查屏幕里有没有手</summary><div><p><b>发现</b> 连续运行 iOS 27.3 模拟器的界面测试时，练习页的原生按钮和词条都已显示，手部画面却是空的。网页进程的采样停在系统无障碍组件的锁上，测试进程同时在等待界面快照。主动结束卡住的那次模拟器测试后，指拼菜单的断言失败。</p><p><b>改动</b> 增加 testVisibleHandsOnScreen，用应用实际显示的练习区截图判断手部区域是否为空，避开头像和控件。原有 WebGL 像素检查继续保留。这一轮只改测试与记录，手机上的应用逻辑没有变化。</p><p><b>复测</b> 新检查能检出<a href="Evidence/r37-blank.png" target="_blank" rel="noopener">空白样本</a>。iOS 26.5 模拟器上<a href="Evidence/r37-view.png" target="_blank" rel="noopener">第一视角</a>、<a href="Evidence/r37-face.png" target="_blank" rel="noopener">面对面</a>、<a href="Evidence/r37-pair.png" target="_blank" rel="noopener">同步对照</a>的画面均有手。连续搜索、首课、咖喱猪排饭的指拼循环、切回前台及手脸并排流程也都通过。详见<a href="DeviceCheck.md" target="_blank" rel="noopener">测量方法</a>和<a href="Evidence/Cases.csv" target="_blank" rel="noopener">逐次测试记录</a>。</p></div></details>
+<details id="round-37"><summary><span>37</span>修复 iPhone 无法打开手部模型的问题</summary><div><p><b>发现</b> 首屏提示「三维模型暂时不可用」。两次真机启动都确认，网页请求与应用内文件的原始路径相同。旧逻辑仅标准化请求路径，导致 <code>/var/…</code> 与 <code>/private/var/…</code> 比对失败，播放器拒绝了自己的页面。</p><p><b>改动</b> 练习页和原版工作室共用本地文件判断，对两边解析别名并标准化，只放行指定的文件。按失败原因显示八类中英文提示，首次正常导航遭拦截时及时反馈。重试会清掉上次错误。新增两项文件路径测试，并检查渲染进程中断后重试能清除错误、恢复进度和视角。</p><p><b>复测</b> <a href="DeviceCheck.md" target="_blank" rel="noopener">iPhone 17 Pro Max 实测</a>的两次启动均收到可用的词条与眉眼提示。8 段整句覆盖两种手语和三种视角，每秒绘制 59.9 至 60 帧，最长间隔 27 毫秒。24 次快速切换全部成功。用不含计时脚本的普通开发版再次覆盖安装，确认能打开本地课程。另有<a href="Evidence/iPhone-37.json" target="_blank" rel="noopener">逐段绘制记录</a>和<a href="Evidence/Release-38.json" target="_blank" rel="noopener">无签名 Release 资源校验</a>。短测未覆盖旧机型和长时间发热。</p></div></details>
+<details id="round-36"><summary><span>36</span>换一个目录解压再构建</summary><div><p><b>发现</b> ZIP 解压到新目录后，两个 Release 目标都编译成功，iPhone 模拟器也能显示<a href="Evidence/release-preview.png" target="_blank" rel="noopener">手势和眉眼</a>。原校验程序却把整个应用的总字节数当作复现条件。第一次换目录后可执行文件小了 136 字节。差异位于链接信息，里面有长度随构建位置变化的路径。系统资源目录的编译时间也会变化。</p><p><b>改动</b> 交付工具保留字节总数作为参考，改为逐一核对工程内容、36 个有文件数据的 arm64 分区、资源目录中的图标和颜色、应用配置、隐私清单及 9 个离线文件。排除资源目录记录的构建时间。程序不检查签名有效性，验证对象是相同编译器与设置构建的未签名 Release。更新试用手册，加入五步勾选、本地反馈导出与 100 组问答核对表。这轮没有改变应用程序或 XCTest 用例。</p><p><b>复测</b> 两次编译的<a href="Evidence/Release-36.json" target="_blank" rel="noopener">校验项</a>均一致。另在内存中分别模拟资源目录、配置清单、程序分区、离线资源、工程指纹五类错误，五项均被检出。浏览器在断网条件下测试四种宽度，检查了场景折叠、勾选、笔记下载、日常句子筛选和迭代搜索。</p></div></details>
+<details id="round-35"><summary><span>35</span>把同一组换个方向再练一遍</summary><div><p><b>发现</b> 自评会更新到期列表。练完「看手猜意思」回到复习页，再点「看句子打手语」时，刚练过的内容可能被其他词替换。部分自由输入包含指拼，揭晓时也应该让学习者知道。</p><p><b>改动</b> <a href="Evidence/r35-recallEnd.png" target="_blank" rel="noopener">本轮完成</a>后可直接切换方向，按原顺序保留已自评的卡片，跳过不完整的句子。新方向沿用同一份复习进度。区分部分、全程指拼，隐藏答案时不显示提示。微调揭晓后的画面高度，让<a href="Evidence/r35-recallReveal.png" target="_blank" rel="noopener">短句的手势、原句与自评</a>同时可见。</p><p><b>复测</b> 两台模拟器上 testFlipSameCardsWithoutExtraReviewCredit 都通过。以咖喱猪排饭、含未识别符号的句子和汉堡组成一组，反向后保留两张卡片。两次答对只升一级。testTwoWayRecall 从<a href="Evidence/r35-recallStart.png" target="_blank" rel="noopener">复习入口</a>到<a href="Evidence/r35-recallMask.png" target="_blank" rel="noopener">遮住词义</a>、撤销自评、<a href="Evidence/r35-recallMyTurn.png" target="_blank" rel="noopener">自己打手语</a>和再次反向，全流程通过。当前示范短句无需向上滑动即可自评。</p></div></details>
+<details id="round-34"><summary><span>34</span>刚启动就进入练习，回来后仍对准表情</summary><div><p><b>发现</b> 极早进入回忆练习并返回时，偶发等不到之前的示范。记录最早收到的画面发现，播放器初始化状态和第一课共用编号 0。即使手势恰好都是「水」，初始化画面也没有标记为开场示范。测试环境直接更改界面偏好后，初始输入也可能仍是另一种语言。</p><p><b>改动</b> 正式示范使用独立请求编号和当前语言的课文。通用辨认题和双向回忆进入前，只记录已加载完成、编号对应的画面。若启动时还没有画面，退出练习就直接请求正确的示范。将排队中的示范与普通选课一同处理。</p><p><b>复测</b> 两台模拟器各有 5 个相关测试通过。testInitialSetupNeverBecomesTheActiveLesson 在修复前捕获了错误首帧，修复后确认了输入、动作序列和第四个动作。testImmediateRecallDuringColdStart 在网页加载完成前进入、退出回忆，仍回到暂停的「水」。另三项验证缺词不评分、打断恢复后保持隐藏答案、退出后返回原来的位置与循环片段。</p></div></details>
+<details id="round-33"><summary><span>33</span>双向回忆，用自己刚练过的内容</summary><div><p><b>发现</b> 点到期卡会显示原句，辨认题则从公共题库抽取。刚学过一句想和朋友说的话，缺少先遮住答案、自己试一次的机会。</p><p><b>改动</b> 在<a href="Evidence/r33-recallStart.png" target="_blank" rel="noopener">复习页</a>增加「双向回忆」。<a href="Evidence/r33-recallMask.png" target="_blank" rel="noopener">看手猜意思</a>先看对方，隐藏词义。<a href="Evidence/r33-recallMyTurn.png" target="_blank" rel="noopener">看句子打手语</a>先自己打，再从第一视角核对。优先取当前手语的到期内容、收藏和允许保留的最近练习，每轮最多五张。无记录时提供三个入门词。允许跳过不完整的句子、撤销上一张、<a href="Evidence/r33-recallEnd.png" target="_blank" rel="noopener">只重练没记住的</a>。按使用者的自评安排复习，未调用相机。</p><p><b>复测</b> 两台模拟器均通过 testTwoWayRecall，包括揭晓、重练、撤销、换方向和返回原示范。testRecallPlanAndPrivateHistory 通过语种、数量、别名和关闭历史测试，testRecallNoImplicitGradeAndRestore 确认未揭晓时不能评分，连按不会评到下一张。另一次从初始化后立即进入的测试未恢复首屏状态，见第 34 轮。</p></div></details>
+<details id="round-32"><summary><span>32</span>搜索去重，保留会影响表情的区别</summary><div><p><b>发现</b> 在探索输入 “burger”，<a href="Evidence/r32-before.png" target="_blank" rel="noopener">列表里出现两个一模一样的 Hamburger</a>。初次逐项比较 220 组同名结果，手动动作编号都一致，但<a href="Evidence/r32-differences.json" target="_blank" rel="noopener">中英两个界面各有 3 组表情提示不同</a>。例如 ASL 的“什么时候”在生活用词中有疑问提示，词库里只示范手势。</p><p><b>改动</b> 比较中英、ASL 和中国手语下同名独立词的动作编号、表情类型和起止点。两种界面都一致才将搜索结果合并到对应词条，保留别名、分类、对话角色和收藏入口。ASL 合并 146 组，中国手语合并 71 组。ASL 的“什么时候”“指拼”和中国手语的“告诉”保留不同用法。给每条建议标注来源。</p><p><b>复测</b> testDistinctSearchOptions 修改前在重复结果断言失败，修改后可从探索搜 <a href="Evidence/r32-searchBurger.png" target="_blank" rel="noopener">burger</a> 切到练习页搜 <a href="Evidence/r32-searchWhen.png" target="_blank" rel="noopener">when</a>，再打开带<a href="Evidence/r32-searchCue.png" target="_blank" rel="noopener">疑问表情</a>的生活用词。两个新增词库测试逐条检查 217 组映射及中英文检索、语种和别名，确认原分类和问答仍在。<a href="Evidence/catalogue.json" target="_blank" rel="noopener">播放器复核</a>重跑 4,168 次加载，确认所有映射与实际手势、表情一致。</p></div></details>
+<details id="round-31"><summary><span>31</span>比较两种语气时同时看见手和脸</summary><div><p><b>发现</b> 最大辅助字号下虽然能完成测试，<a href="Evidence/r31-before-readButtons.png" target="_blank" rel="noopener">复习页</a>里的长单词被拆成几段，<a href="Evidence/r31-before-readComparison.png" target="_blank" rel="noopener">语气切换</a>与<a href="Evidence/r31-before-readActions.png" target="_blank" rel="noopener">下一题</a>也在词中间换行。刚点完「查看答案」时，比较按钮和手势相隔好几屏，来回找很费力。</p><p><b>改动</b> 辅助字号下使用短标题与整行按钮，先让学习者在同一屏比较手形和眉眼，再往下阅读解释。揭晓表情题或选择不同语气时定位回播放器，保留对齐的关键时刻。普通字号保留双列按钮。</p><p><b>复测</b> 新增 testReadQuizControls，先录下旧界面，再检查按钮高度，按顺序操作<a href="Evidence/r31-readButtons.png" target="_blank" rel="noopener">选择题型</a>、<a href="Evidence/r31-readQuestion.png" target="_blank" rel="noopener">看题</a>、查看答案、<a href="Evidence/r31-readComparison.png" target="_blank" rel="noopener">切换陈述和提问</a>、<a href="Evidence/r31-readActions.png" target="_blank" rel="noopener">下一题</a>和返回复习。iPhone 17e 深色模式和最大辅助字号通过。</p></div></details>
+<details id="round-30"><summary><span>30</span>横屏时给对话列表留出位置</summary><div><p><b>发现</b> iPhone 17e 模拟器切到最大辅助字号后，<a href="Evidence/r30-beforePortrait.png" target="_blank" rel="noopener">竖屏</a>的英文练习标题被进度数字挤到单词中间断行。转为<a href="Evidence/r30-beforeWide.png" target="_blank" rel="noopener">横屏</a>时，大标题和筛选占据绝大部分高度，第一张对话卡落在导航栏下方。此前的检查只验证了搜索框存在。</p><p><b>改动</b> 横屏把搜索、语种和设置放在一行。横屏及辅助字号下，分类和筛选可以随正文向上滚走。大字对话卡把标题与进度分行，进度数字保持完整。保留普通竖屏时的分类栏。</p><p><b>复测</b> 新增 testExploreAdaptation，检查横屏搜索框和可见列表高度，避开悬浮导航栏滚动，再点击对话卡的可见区域进入播放器。第一次拖动时落点位于系统导航栏，已改用导航栏上沿计算可操作区域。iPhone 17e 的最大辅助字号与深色模式下通过，附<a href="Evidence/r30-portrait.png" target="_blank" rel="noopener">竖屏</a>与<a href="Evidence/r30-wide.png" target="_blank" rel="noopener">横屏滚动后</a>。</p></div></details>
+<details id="round-29"><summary><span>29</span>选词时暂停，确认后才循环</summary><div><p><b>发现</b> 输入 “pork katsu curry rice”，<a href="Evidence/r29-playing.png" target="_blank" rel="noopener">旧菜单</a>盖住了播放器的一部分，背后的动画仍在走。一次 iOS 27.3 测试点中 CURRY 后，没有等到「退出片段」。同一测试在 iOS 26.5 上单跑通过，故障并非每次发生。</p><p><b>改动</b> 点「选词」或「专练词间衔接」先暂停，打开可滚动的<a href="Evidence/r29-spellOptions.png" target="_blank" rel="noopener">指拼列表</a>或<a href="Evidence/r29-joinPicker.png" target="_blank" rel="noopener">衔接列表</a>。选定后等窗口关闭，再从当前课的指定位置开始半速循环。切换课程后旧选择不会串到新课。取消时停在原位置。</p><p><b>复测</b> 在 iPhone 17e 模拟器上，testFoodLoop 和 testPauseAndChooseClip 都通过。测试覆盖取消、分别选择 CURRY 与 CUTLET、<a href="Evidence/r29-spellLoop.png" target="_blank" rel="noopener">半速循环</a>、恢复 1×、换成另一句、再选「喝 → 水」和同步对照。</p><p>补充复测　iPhone 18 Pro 上同一流程通过，取消、半速和切词后的状态都按预期生效。</p></div></details>
+<details id="round-28"><summary><span>28</span>连续回归时隔离上一个应用进程</summary><div><p><b>发现</b> 在 iOS 27.3 上长时间连续执行界面测试时，点击和滑动偶尔会在查询窗口阶段停约 60 秒。低层日志记录了 kAXErrorIPCTimeout。停顿期间应用主线程在等待事件，自动化进程在等待窗口快照。单独重跑确认清空记录的用例通过。单次重启模拟器后，整段连续运行仍能复现。</p><p><b>改动</b> 每项 UI 测试结束时显式关闭这一次启动的应用并确认退出。继续观察时另一次长跑在旋转环节仍有超时，因此增加 Tools/run-suite.py，支持按独立测试会话执行同一套测试。Tools/report-tests.py 将结果与源码中的全部方法名核对。若测试缺失、重复、失败或被跳过就拒绝出具汇总。</p><p><b>复测</b> 原先在第三个界面用例停住的流程，iOS 27.3 上用时 29.8 秒通过，随后可继续搜索。iOS 26.5 上同一流程用时 31.9 秒通过。长跑超时与应用内功能故障分别记录，完整覆盖结果见<a href="Verification.md" target="_blank" rel="noopener">最终验证说明</a>。</p></div></details>
+<details id="round-27"><summary><span>27</span>中英文说的是同一句话，眉眼也要对上</summary><div><p><b>发现</b> 首轮日常场景核对中，输入「你想喝奶茶吗？」会提示 ASL 句尾扬眉，换成 “Want some milk tea?” 却只提示核对。全量检查找到 <a href="Evidence/r27-before.json" target="_blank" rel="noopener">26 组例句、47 处语种内的差异</a>。这些例句的动作顺序原本就一致，差异来自各自的措辞与标点。</p><p><b>改动</b> 为这批例句按整条提示匹配意图，保留使用者输入的原文和标点。只把已有例句的问法交给表情规则，ASL 与中国手语仍分别判断。复杂请求和附带确认语气的例子保留核对或分句提示。加入所有双语例句的表情类别与起止检查。</p><p><b>复测</b> <a href="Evidence/catalogue.json" target="_blank" rel="noopener">4,168 次课程加载</a>通过。中英文对应的动作、表情类别、起止序号均未再出现差异。30 组日常场景共 120 次加载和 10 次自由输入通过。模拟器的 testMatchedIntentsDoNotChangeOriginalInput 测试了保留原文、去掉问号、嵌入其他句子等情况。testEveryContrastOnDeviceEngine 和 testGreetingExceptionAndAmbiguousPrompts 也通过。以上结果验证两种输入方式的一致性，表情教学仍需熟练使用者核对。</p></div></details>
+<details id="round-26"><summary><span>26</span>从辨认练习回到原来的那一拍</summary><div><p><b>发现</b> 用户在例句预览里进入答题，退出后虽停在“水”，播放却从句尾开始。半速指拼、指定衔接和普通循环也容易在切换课程后混淆。</p><p><b>改动</b> 保存切换前的例句预览标记、视角、选中词、进度、普通循环与片段类型。答题期间不沿用课程的循环设置，返回后分别恢复。处理时间轴边界的舍入，避免被误判为拖出片段。退出答题或恢复渲染器后默认暂停，不自动完成评分。</p><p><b>复测</b> testReturnFromQuizKeepsFirstPlayAndExcerpt 先出现首播标记丢失和无法从头播放两处失败，修复后通过。testActiveBoundarySurvivesInterruption 在第三个衔接点切到猜词，返回后检查了片段边界、双视角、时间和原循环。先前的逐词、进程终止与辨认恢复用例一并复测。另用 testGuidedLesson 走了一遍 ASL、CSL 和表情辨认，录制了 40 秒的无声模拟器演示。</p></div></details>
+<details id="round-25"><summary><span>25</span>输入内容直接给朋友看</summary><div><p><b>发现</b> 练习和大字交流原来分开。遇到地址、编号或词库没有的表达时，用户要复制或重打。换人时还可能让上一位没写完的草稿混到回复框里。</p><p><b>改动</b> 输入时点大小文字图标可跳过搜索，已学过的内容也能在步骤前选“大字给朋友看”。用本机大字卡显示原文，点“写回复”切到交流页，两人的输入草稿分开保留。主动结束后清空本轮两份草稿和临时对话。练习页和交流页失去前台时覆盖内容。</p><p><b>复测</b> testHandoffFromLesson 核对<a href="Evidence/r25-fromSearch.png" target="_blank" rel="noopener">登机口编号与时间</a>逐字保留，<a href="Evidence/r25-friendReply.png" target="_blank" rel="noopener">朋友的回复栏</a>为空，回复后回到原课程和原草稿。对话记录上限、切换草稿、结束会话、撤销复习和移除书签也通过。</p></div></details>
+<details id="round-24"><summary><span>24</span>同一时刻看清手和脸</summary><div><p><b>发现</b> 单看手适合练手形，小头像难以观察眉眼。直接放大头像时又看不到手，学习者很难判断“什么时候开始抬眉”。</p><p><b>改动</b> 练习区下沿加入人像按钮。在<a href="Evidence/r24-handAndFace.png" target="_blank" rel="noopener">第一视角</a>或<a href="Evidence/r24-watchFriend.png" target="_blank" rel="noopener">面对面</a>中将手和表情并排，仍可点头像<a href="Evidence/r24-cueDetail.png" target="_blank" rel="noopener">单看细节</a>。切到双视角同步对照时自动腾出空间，切回单视角恢复。猜题时保持隐藏引导箭头的独立布局。</p><p><b>复测</b> 8 组尺寸、6 种状态共 <a href="Evidence/r24-layout.json" target="_blank" rel="noopener">48 张画面</a>检查头像和手部是否重叠、画布是否有内容。testStudyHandsAndFaceTogether、testRotationAndFocus 和 testQuizRemovesVisualClues 均通过。</p></div></details>
+<details id="round-23"><summary><span>23</span>跟练等待适配句长和速度</summary><div><p><b>发现</b> 原版每遍后<a href="Evidence/r23-before.png" target="_blank" rel="noopener">只给 4 秒</a>，7.8 秒的例句尚未比完就开始下一轮。第一次改为实际秒数向上取整后，四分之一速时又发现显示时长和内部时长的舍入差导致少一秒。</p><p><b>改动</b> 按本遍实际时长和屏幕显示时长的较大值除以倍速，向上取整，至少 4 秒。练完可按勾提前继续。补丁只在校验过的原生练习页内存中生效。为明确用途，将相机与节奏调整统一命名为 PracticePage 和 PracticeAdjustments。</p><p><b>复测</b> testLongPhraseLeavesTimeToSign 从 4 秒失败变为<a href="Evidence/r23-longWait.png" target="_blank" rel="noopener">8 秒</a>，提前完成进入第 2 遍，可随时停止。testCompleteThreeTurns 通过。Tools/timer-test.cjs 按真实时间跑三种速度，例句 1×、0.5×、0.25× 分别留出 8、16、32 秒，<a href="Evidence/timers.json" target="_blank" rel="noopener">实测明细</a>中演示耗时包含预备倒计时。</p></div></details>
+<details id="round-22"><summary><span>22</span>把表情对照从一组变成练习题库</summary><div><p><b>发现</b> 每次只用“你想喝水”，学员容易记住顺序。初筛 32 组候选，ASL 中“你是学生”两句的手势顺序不同。部分中国手语句子无明确扬眉时段，还有指拼或中英文词序不同的情况。</p><p><b>改动</b> 每个手语语种独立筛选。只保留中英文输入对应的手势完全一致、没有指拼、陈述和问句能对齐到同一帧、能看到不同眉眼的组合。没有扩写原版表情规则。新增 60 条练习，合计 ASL 31 组、CSL 10 组。每次进入和下一题轮换，正确答案随机。比较时定位最后一词，支持不同词数。可在探索页按主题找表情示例。</p><p><b>复测</b> 离线播放器验证 <a href="Evidence/contrasts.json" target="_blank" rel="noopener">164 个对照样本</a>。模拟器测试最初误把选择的选项当成正确项，改为先断言显示真实答案，再逐个选择陈述和问句。testEveryContrastOnDeviceEngine 实测全部 41 组，手势标识、扬眉时机和时间进度相符。更新后的 1,405 条索引中，每种界面可用 ASL 1,104 条、CSL 980 条，<a href="Evidence/catalogue.json" target="_blank" rel="noopener">4,168 个播放组合</a>无漏词、跨语种手势或中英文映射差异。索引条数包含短句、对照和词条，不能解读为独立手语动作数。</p></div></details>
+<details id="round-21"><summary><span>21</span>版本升级时保护学习记录</summary><div><p><b>发现</b> 用临时文件模拟旧档缺字段、不完整的 JSON、来自更高版本的记录和错误类型，旧实现共触发 8 个失败断言。无法读取时悄悄使用默认值，下一次收藏就可能覆盖旧档。新版系统的浮动菜单还隐藏了取消按钮。</p><p><b>改动</b> 增加格式版本和兼容解码，保留能读出的历史、去重并校正非法倍速和肤色。无法确定格式时保护原文件，提示本次练习暂存。设置里可选择清空两种手语的收藏、最近练习、复习计划和对话进度，保留界面及播放偏好。这项操作需要在<a href="Evidence/r21-clearPrompt.png" target="_blank" rel="noopener">明确显示取消按钮的弹窗</a>确认。</p><p><b>复测</b> 9 项 ProgressTests 通过，检查损坏或不支持的原文件逐字节保持不变，历史可迁移，在测试目录清空练习后重读偏好。界面测试 testConfirmBeforeClearingPractice 在临时档案中先取消，再明确确认，检查返回后的词名。</p></div></details>
+<details id="round-20"><summary><span>20</span>双手忙时的三轮跟练</summary><div><p><b>发现</b> 短测只验证倒计时能否开始、取消。完整实跑发现，“已完成 3 次跟练”在播放器停止后仍盖住原生词名。原因是网页 2.4 秒后才隐藏提示，此时原生端已停止刷新。长句慢放时还可能撞上系统自动锁屏。</p><p><b>改动</b> 用 MutationObserver 监听提示条消失和缩放边界变化，暂停时无需持续轮询。只在前台可见的练习播放中临时关闭自动锁屏，离开或暂停时恢复。真机省电和系统策略仍需在手机上观察。</p><p><b>复测</b> testCompleteThreeTurns 先稳定复现“未消失”，修好后 35 秒走完一次<a href="Evidence/r20-timerReady.png" target="_blank" rel="noopener">准备</a>、3 次示范与<a href="Evidence/r20-yourTurn.png" target="_blank" rel="noopener">轮到你</a>、<a href="Evidence/r20-threeDone.png" target="_blank" rel="noopener">完成</a>和<a href="Evidence/r20-timerReset.png" target="_blank" rel="noopener">恢复词名</a>。同时通过前后台切换、暂停、衔接、退出倒计时和切页测试。</p></div></details>
+<details id="round-19"><summary><span>19</span>选完动作就回到双手</summary><div><p><b>发现</b> 从下方“拆解动作”选第 3 步时，播放器顶端仍在屏幕上方 648 点，选对了动作却看不到。初始例句展示表情关键帧，首次播放会从头开始，仅有图标容易误以为从当前时间继续。双指缩放也没有提示。</p><p><b>改动</b> 竖屏手动选择词、步骤、语气定位、衔接或指拼片段时让双手回到可视区。自动播放切词不抢滚动位置。增加<a href="Evidence/r19-zoomOptions.png" target="_blank" rel="noopener">放大、缩小和还原菜单</a>，保留双指缩放和拖动旋转。初始<a href="Evidence/r19-home.png" target="_blank" rel="noopener">整句播放</a>标明作用。</p><p><b>复测</b> testInspectActionFromSteps 先失败，确认<a href="Evidence/r19-before.png" target="_blank" rel="noopener">原画面</a>只有文字，修改后检查<a href="Evidence/r19-returnToHands.png" target="_blank" rel="noopener">选中后的实际位置</a>和播放键可用，点放大再还原。系统菜单项由显示名称查找。中英文预览、表情定位和切换视角也通过。</p></div></details>
+<details id="round-18"><summary><span>18</span>缩小取景范围，让活跃的手回到画面中央</summary><div><p><b>发现</b> 在全部非空的画面中，按手部像素从少到多排序，发现中国手语“聊天、短信、白色、教、可乐、医院、回家”有一只停在下方的手仍参与构图，导致主要手势过小。</p><p><b>改动</b> 原生练习只在这 7 个动作下排除移到画外的左手对相机范围的影响，保留双手轨迹与原版网页。CameraFit 检查原版 SHA-256 及每处替换的唯一性，版本不匹配时使用原网页。可对比“聊天”<a href="Evidence/r18-before.png" target="_blank" rel="noopener">之前</a>与<a href="Evidence/r18-after.png" target="_blank" rel="noopener">之后</a>，以及“短信”<a href="Evidence/r18-text-before.png" target="_blank" rel="noopener">之前</a>与<a href="Evidence/r18-text-after.png" target="_blank" rel="noopener">之后</a>。</p><p><b>复测</b> 重新跑完 <a href="Evidence/Sweep.csv" target="_blank" rel="noopener">4,104 帧</a>，没有空白或词条、视角、步骤错配。7 个词的 <a href="Evidence/framing.csv" target="_blank" rel="noopener">42 帧对比</a>中可见像素面积中位数为原来的 6.95 倍。离线 Chromium 分别在第一视角、面对面、同步对照对 7 词与 4 句采样，<a href="Evidence/motion.json" target="_blank" rel="noopener">1,257 个时刻</a>均通过非空及面积下限检查。iPhone 模拟器的 WebKit 测试 testCSLActiveHandFramingInWebKit 也通过。以上检验的是取景，手语准确度仍需熟练使用者审阅。</p></div></details>
+<details id="round-17"><summary><span>17</span>安装包与离线画面检查</summary><div><p><b>发现</b> 初版工程缺少手机桌面图标和隐私清单。首次批量检查在画布更新尺寸前就分配缓冲区，18 帧全部误报。有些小手势也会被简单的非空判断放过。</p><p><b>改动</b> 用项目原有的线条重新绘制全幅 RGB <a href="Evidence/AppIcon.png" target="_blank" rel="noopener">图标</a>，添加无跟踪、无收集项的隐私清单和打包检查。对 684 项分别读取第一视角、面对面三个动作分解点。待读取尺寸稳定再取样。记录实际动作 ID、相机、分解序号、非透明像素和碰边情况。</p><p><b>复测</b> 两个 PackageTests 与 testMainTabs 通过，1024 × 1024 无透明通道。首次真机目标 Release 编译成功，arm64、iOS 17 起、约 31 MB，未签名。Tools/hand-sweep.cjs 实跑 4,104 帧，全部有画面并且词、视角、分解步骤相符。<a href="Evidence/r17-late.png" target="_blank" rel="noopener">迟到</a>等画面的手腕自然越过边缘。手部最小的样本引出了第 18 轮取景问题。</p></div></details>
+<details id="round-16"><summary><span>16</span>带着同一个词进入原版工作室</summary><div><p><b>发现</b> 在英文词库选择 A，两个原版工作室收到的是英文标题 Spell A，ASL 播了 Spell，CSL 甚至从 S 开始拼。半速和关闭自动播放也没跟过去。初次测试 15 条断言失败。</p><p><b>改动</b> 3D 使用精确词条标识、所选肤色和视角。2D 将字母和数字还原为原文。两边接收语言、查询、可用倍速和自动播放偏好。2D 最低为 0.5×，原生 0.25× 在 2D 中用 0.5×，退出后不改原偏好。增加超时、重试和切到 2D 的入口，外部网页链接需要用户确认。</p><p><b>复测</b> StudioTests 在 iOS WebKit 中加载 6 次原版内容，分别测试 ASL、CSL 字母 A 和中文句子。testBothStudios 从设置页连续进入<a href="Evidence/r16-original3D.png" target="_blank" rel="noopener">原版 3D</a>、<a href="Evidence/r16-original2D.png" target="_blank" rel="noopener">原版 2D</a>，确认 CSL 与“水”，再返回原生页。工作室沿用网站各自的素材，不能据此断定两个库的每一个打法人为核对过。</p></div></details>
+<details id="round-15"><summary><span>15</span>播放中断、切后台与快速搜索</summary><div><p><b>发现</b> 载入中连切 35 次，原队列装满后丢了最后一次输入。注入 WebKit 终止回调后，同步对照的 55% 进度归零，辨认题显示做题前的 coffee，旧网页的迟到回调也能让新页面失败。初测三个用例均失败。</p><p><b>改动</b> 载入中只保留最后一次学习请求及界面偏好。重建时恢复原来的练习、选词、进度、镜头和试题遮罩，不重复加历史或评分。忽略过期页面的回调。离开练习时停止倒计时，不自动重启训练。原先的衔接循环和倒计时有意不续播。</p><p><b>复测</b> iOS 27.3 的 13 个播放器用例通过，另测 testKeepSelectedSignAcrossQuizAndRetry，退出猜词或重建 WebKit 后仍是第三个词“喝”的 73% 位置。testForegroundAndPlayback 实际按模拟器主屏键再返回，<a href="Evidence/r15-backToLesson.png" target="_blank" rel="noopener">播放器已暂停</a>。进程故障采用测试调用系统代理回调来模拟，未在实体机上制造内存压力。</p></div></details>
+<details id="round-14"><summary><span>14</span>在一台手机上轮流写话</summary><div><p><b>发现</b> 最早的大字板只能转文字，朋友坐在对面时按钮是倒的。点击写回复会清掉唯一一句话。交流过程中也不能把临时消息默认变成日后的学习记录。</p><p><b>改动</b> 文字和所有操作整体转向对方。可用常用短句，点“写回复”切换说话人，递过手机后正常使用系统键盘。较长的消息从开头显示。交流页只在内存中保留最近 12 句，可确认结束清空。离开前台时用标志遮住交流页。主动进入练习的句子跳过历史，用户仍可主动收藏、自评。</p><p><b>复测</b> iOS 27.3 的 testConversation 从<a href="Evidence/r14-messageBoard.png" target="_blank" rel="noopener">展示短句</a>到<a href="Evidence/r14-rotated.png" target="_blank" rel="noopener">旋转整页</a>、写英文回复、<a href="Evidence/r14-replyHistory.png" target="_blank" rel="noopener">保留双方内容</a>和清空全部通过。testTemporaryConversation 验证空白、双方轮流、20 条截留最近 12 条和结束。testPrivatePracticeStaysOutOfHistory 在真实 WebKit 里核对前后档案，临时消息和关闭历史后的查询都没有被记录。</p></div></details>
+<details id="round-13"><summary><span>13</span>两个角色的一问一答</summary><div><p><b>发现</b> 初版入口把提问和回答分成两条，切回后找不到自己练到哪一组。切换过滤条件时也可能落在空分类。首编译时两个 Swift 文件同名，已分开命名。</p><p><b>改动</b> 增加<a href="Evidence/r13-routes.png" target="_blank" rel="noopener">双人对话练习</a>，第一组先确认交流偏好。面对面观察提问，第一视角练自己回答，学完可标记或撤销，优先接上同一主题未练的下一组。只记录语种和练过的组号。筛选整组时核对问答两边。搜索时收起固定标题和筛选项，避免输入法挤掉结果。</p><p><b>复测</b> 数据测试分别走完 100 组 ASL 和 100 组 CSL，对话不重复，完成后能撤销。无需指拼的整组分别有 83 和 74 组。iOS 27.3 的 testTwoRoles 实测<a href="Evidence/r13-theirTurn.png" target="_blank" rel="noopener">看提问</a>、<a href="Evidence/r13-myReply.png" target="_blank" rel="noopener">练回复</a>、下一组、进度 1 / 100 切到另一语种 0 / 100。testDictionaryInCSL 和 5 个 ProgressTests 通过。</p></div></details>
+<details id="round-12"><summary><span>12</span>收藏、掌握程度与错题分开记录</summary><div><p><b>发现</b> 测试连续 8 次点“我学会了”，初版升到第 5 级，把明天的复习推迟至 30 天后。仅收藏也计为到期，取消收藏可能抹掉计划。首轮两个数据用例有 9 条断言失败。</p><p><b>改动</b> 到期前重复答对不会推迟日期，未掌握回到待练，主动评分可以撤销。个人收藏、复习计划和历史分开操作，列表移除时确认。展示下次练习日期，练完可以继续下一条。缺词的句子不提供整句自评。</p><p><b>复测</b> ProgressTests 四例通过，包括第 1、3、7、14、30 天间隔、取消和撤销、ASL / CSL 隔离、实际读写临时档案和排除云备份。界面测试发现系统浮动栏和移除动画会影响瞬时判断，改成滚到能点的位置并等待行消失。testReviewChoices 通过，<a href="Evidence/r12-unsave.png" target="_blank" rel="noopener">确认取消收藏</a>后，<a href="Evidence/r12-afterUnsave.png" target="_blank" rel="noopener">收藏为空</a>，<a href="Evidence/r12-scheduled.png" target="_blank" rel="noopener">复习中仍有原句</a>。</p></div></details>
+<details id="round-11"><summary><span>11</span>系统大字号、深色模式与手势控制</summary><div><p><b>发现</b> 启动参数没有真正改变系统字号。换成模拟器的辅助大字号后，<a href="Evidence/r11-before.png" target="_blank" rel="noopener">原来的视角名称</a>换行破碎，播放键落在屏外，设置里的手语名称被截断。</p><p><b>改动</b> 增加大字专用的练习顺序，让播放紧随手势。视角和跟练按钮在窄位保留图标、辅助功能全名和长按大标签。输入区可换行，设置显示语种缩写，探索列表给标题留宽度。</p><p><b>复测</b> iOS 26.5 的 testLargeType 在深色模式、辅助大字号与<a href="Evidence/r11-largeType.png" target="_blank" rel="noopener">最大辅助字号</a>分别通过，核对实拍和可点按断言，检查<a href="Evidence/r11-largeSettings.png" target="_blank" rel="noopener">设置</a>。每次测试结束自动还原模拟器原来的浅色及标准字号。系统最大字号下长词会换行，需要向下滚动查看更多内容。</p></div></details>
+<details id="round-10"><summary><span>10</span>横屏可以直接暂停与换视角</summary><div><p><b>发现</b> 在 iOS 26.5 上从全屏转到横屏再退出，播放键需要滚动才可见。首次改版把倍速菜单从尚未挂载的视图取出，进入全屏时触发了崩溃。检查模拟器崩溃报告后定位到 RateMenu 的环境读取。</p><p><b>改动</b> 横屏改为左侧固定动作，右侧放输入、播放和分解项。全屏底部保留进度、倍速和视角，倍速菜单独立管理环境。每次 UI 测试从竖屏启动，避免上一轮影响下一轮。</p><p><b>复测</b> iPhone 17e 的 testRotationAndFocus 连续两次通过。<a href="Evidence/r10-faceOnly.png" target="_blank" rel="noopener">放大表情</a> → 旋转 → <a href="Evidence/r10-widePair.png" target="_blank" rel="noopener">全屏同步</a> → <a href="Evidence/r10-wideRegular.png" target="_blank" rel="noopener">退出全屏</a>，两次都检查播放键能直接点击。</p></div></details>
+<details id="round-09"><summary><span>09</span>给脸、手和控制留出独立空间</summary><div><p><b>发现</b> 双手展开时右上角头像会覆盖指尖，辨语气时的小头像也不易看清。</p><p><b>改动</b> 把普通练习的头像、字幕和操作放到<a href="Evidence/r09-cueHome.png" target="_blank" rel="noopener">画面下沿</a>。在<a href="Evidence/r09-quizPrompt.png" target="_blank" rel="noopener">表情题</a>中给头像独立区域，两边共用一个时间轴，不让控件叠在手上。保留<a href="Evidence/r09-pair.png" target="_blank" rel="noopener">双视角</a>。</p><p><b>复测</b> Tools/layout-test.cjs 对 8 种尺寸、5 种状态合计 40 处采样。读取实际 WebGL 像素，均画出手，双视角有对应的手部像素，头像矩形与手势区域交叠面积为零。iOS 27.3 的 testFaceTiming、testFirstLesson、testRecognition 全部通过。<a href="Evidence/r09-raised.png" target="_blank" rel="noopener">揭晓后的问句</a>。</p></div></details>
+<details id="round-08"><summary><span>08</span>从跟着做，走到看懂对方</summary><div><p><b>发现</b> 能模仿不代表能在面对面时认出意思。初版需要进完整网页才有猜词。做出表情测试后又观察到绿圈和箭头会泄露答案。</p><p><b>改动</b> 在复习中增加看手猜词、猜句和<a href="Evidence/r08-quizPrompt.png" target="_blank" rel="noopener">只看眉眼分辨语气</a>。答题前隐藏答案、颜色暗示和方向箭头。答错或揭晓会加入复习。揭晓后可以在<a href="Evidence/r08-flat.png" target="_blank" rel="noopener">陈述</a>和<a href="Evidence/r08-raised.png" target="_blank" rel="noopener">问句</a>间切换，看同一动作的眉毛变化。参考 <a href="https://www.lingvano.com/asl/" target="_blank" rel="noopener">Lingvano 的对话与辨认练习</a> 和 <a href="https://blog.duolingo.com/guide-to-duolingo-practice-hub/" target="_blank" rel="noopener">Duolingo 的错题回看</a>。</p><p><b>复测</b> testSameSignsDifferentCues 在两套手语分别确认四个动作 ID 相同、进度误差小于等于 0.001。testQuizRemovesVisualClues 检查答题时没有箭头。testRecognition 从界面跑完三类题、下一题、退出和跟练。</p></div></details>
+<details id="round-07"><summary><span>07</span>区分问候和真正的疑问</summary><div><p><b>发现</b> 用 ASL 练 How are you? 时，通用判定在 HOW 上给出收眉姿态。相同意思的中文输入则要求核对。英文问候这个例外在 <a href="https://www.lifeprint.com/asl101/topics/wh-questions-in-asl.htm" target="_blank" rel="noopener">ASL University 的 WH 教学</a> 中有专门说明。</p><p><b>改动</b> 仅在精确匹配常用问候及 YOU HOW 动作时显示语境说明，不指定未确认的时点，停止显示通用的收眉图。在原生表情提示中可点开教学资料。中国手语继续按各自的问句和否定规则处理。<a href="https://www.benjamins.com/catalog/sll.19001.lin" target="_blank" rel="noopener">Lin 的问句语料研究</a>与 <a href="https://benjamins.com/catalog/sll.5.2.05yan" target="_blank" rel="noopener">Yang 和 Fischer 的否定研究</a>作为参考，未向现有词库移植 ASL 规则。</p><p><b>复测</b> 原先失败的 8 条问候相关断言均通过。testGreetingExceptionAndAmbiguousPrompts 和 testBothLanguagesAndAllFaceTypes 同时覆盖四种问候写法、问地点、指拼、多个分句，还有两种界面与两种手语的四类现成教学例句。适用范围是原生练习页。独立工作室保留原网站行为。</p></div></details>
+<details id="round-06"><summary><span>06</span>难词单练与手型分解</summary><div><p><b>发现</b> 初版把句子全部字母挤成一行。像咖喱猪排饭这样的长组合，很难只重复 CURRY。只查一个词也占用了无法点击的整句选择器。</p><p><b>改动</b> 读取原播放器的指拼片段，支持<a href="Evidence/r06-spellOptions.png" target="_blank" rel="noopener">选词</a>与<a href="Evidence/r06-spellLoop.png" target="_blank" rel="noopener">半速单练</a>，退出时恢复原速。进度条显示单词边界或片段范围。单个词显示当前分解步骤和三个<a href="Evidence/r06-oneSign.png" target="_blank" rel="noopener">定位按钮</a>。</p><p><b>复测</b> testSpellJustTheMissingTerm、testTransportAndTransitions、testFoodLoop 通过。验证 0.25× 切换到 0.5×，换句恢复 0.25×。正常速度进入和退出片段恢复 1×。覆盖逐词、整句、选词、定位、词间衔接、双视角、循环和跟练倒计时。</p></div></details>
+<details id="round-05"><summary><span>05</span>语种、界面和当前页面分开处理</summary><div><p><b>发现</b> 在探索页切换语种时，页面跳回练习，已经查到的词条失去精确 ID。界面切换后，搜索框仍显示原来那种文字。第一轮有 4 条断言失败。</p><p><b>改动</b> 内置词条切换语种时重新查找该语种的明确对应项。保留当前标签页、输入中的草稿和视角。自由输入保持原文，库内标题跟随中英文界面更新。</p><p><b>复测</b> testSwitchLanguageWhereIAm、testBothLanguagesAndAllFaceTypes、testDictionaryInCSL 通过。四类表情例句在两种手语、两种界面下分别跑了一次，还实测了 <a href="Evidence/r05-libraryCSL.png" target="_blank" rel="noopener">CSL 下搜 water</a> 和<a href="Evidence/r05-cslWater.png" target="_blank" rel="noopener">打开中国手语的水</a>。</p></div></details>
+<details id="round-04"><summary><span>04</span>清除上一次查询的残留</summary><div><p><b>发现</b> 原生 WebKit 集成测试先以 hello 打开可播放词条，再输入没有动作的图标，播放器仍显示上一条的 1.8 秒。无法播放的输入与超过 1,500 字符的输入也被写入最近练习。初测出现三条失败断言。</p><p><b>改动</b> 给每次学习请求编号，忽略过期的字幕和计时。没有动作时清空进度和旧表情，隐藏不可用控制。只在播放器确认有可练内容后写入历史。缺词时保留已知的单词，禁止把有缺口的序列连成整句。</p><p><b>复测</b> iOS 27.3 的 testInputRecovery、testRapidChangesAndLiteralInput 和 testContinuousSearch 均通过。覆盖连续 14 次切换、混合未知符号、引号与反斜杠、1,501 个字符、咖喱猪排饭，以及<a href="Evidence/r04-bathroom.png" target="_blank" rel="noopener">连续查询第三句的画面</a>。</p></div></details>
+<details id="round-03"><summary><span>03</span>逐条比对中英入口与手语语种</summary><div><p><b>发现</b> 把词库送入随包的真实播放器后，三条喝水例句在两套手语中均有中英差异，共 6 处。原英文问的是要不要水，中文有“喝”的动作。切换界面语言再点同一例句会改变动作序号。</p><p><b>改动</b> App 的内置英文对照例句补入 drink，保留自由输入本身的语义。冷启动使用同一套预览，首按播放从句首开始。网站内置的两份原文件不改。</p><p><b>复测</b> Tools/library-test.cjs 在 Chrome 里实跑 ASL 1,044 和 CSL 962 个可选入口，各跑中文、英文界面，合计 4,012 项。没有空计划、错误语种、指拼标识偏差和同条目中英文动作 ID 差异。iOS 27.3 的 testEnglishPreview、testFaceTiming 通过，<a href="Evidence/r03-english.png" target="_blank" rel="noopener">英文预览</a>能看到第四个动作。这是程序一致性检查，无法证明每条手语语言学上准确。</p></div></details>
+<details id="round-02"><summary><span>02</span>同一动作，明确区分两个方向</summary><div><p><b>发现</b> 竖屏同步模式的上下画面混在一起，顶部示范的手腕在中线突然消失，容易误判为手臂缺损。</p><p><b>改动</b> 根据原渲染器 675 像素的分屏规则适配纵横方向。竖屏放大对照区，标注“自己跟做”和“对面看到”，补上两镜头之间的分隔线。不更改任何骨骼和动作时间。</p><p><b>复测</b> testFirstLesson 通过。实际切换第一视角、面对面、同步对照，再切回并点单词。对照<a href="Evidence/00-pair.png" target="_blank" rel="noopener">原图</a>与<a href="Evidence/r02-pair.png" target="_blank" rel="noopener">更新后</a>的中线、腕部与标签。</p></div></details>
+<details id="round-01"><summary><span>01</span>让眉眼提示跟得上双手</summary><div><p><b>发现</b> 初版已有活动头像，眉眼说明却在第一屏下方，学习者要滚动才能确认时点。</p><p><b>改动</b> 在画面下增加当前表情、对应动作序号和时间状态，可点按定位，落在目标动作中段并暂停。没有可靠时点时提供说明，不编造时间。</p><p><b>复测</b> iOS 27.3 的 testFaceTiming 通过。重播后第一个动作显示<a href="Evidence/r01-cueLater.png" target="_blank" rel="noopener">稍后</a>，点按后跳到<a href="Evidence/r01-cueHere.png" target="_blank" rel="noopener">第四个动作「水」</a>，扬眉、字幕与暂停状态吻合。</p></div></details></div>
+</section>
+</main>
+<footer><span>Signloom · iPhone 本地试用版 &nbsp; / &nbsp; iOS 17+</span><a href="#home">回到顶部 ↑</a></footer>
+</div>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const checks=[...document.querySelectorAll('.checklist input')];
+function progress(){
+  const n=checks.filter(c=>c.checked).length;
+  el('count').textContent='已试 '+n+' / '+checks.length+' 项';
+  el('reset').hidden=n===0;
+}
+checks.forEach(c=>c.addEventListener('change',progress));
+el('reset').addEventListener('click',()=>{checks.forEach(c=>c.checked=false);progress();checks[0].focus({preventScroll:true})});
+window.addEventListener('pageshow',progress);
+progress();
+el('addNotes').addEventListener('click',()=>{
+  const show=el('notes').hidden;
+  el('notes').hidden=!show;
+  el('addNotes').setAttribute('aria-expanded',String(show));
+  el('addNotes').textContent=show?'收起记录':'记录试用反馈';
+  if(show) el('model').focus();
+});
+el('notes').addEventListener('submit',event=>{
+  event.preventDefault();
+  const value=id=>el(id).value.trim()||'未填写';
+  const lines=['Signloom · iPhone 试用反馈 · 第 52 轮',new Date().toLocaleString(), '',
+     '机型与系统    '+value('model'),'手语    '+value('dialect'),'试用环节    '+value('part'),'',
+     '操作步骤',value('reproduce'),'','观察和建议',value('note'),'','试用清单',
+     ...checks.map(box=>(box.checked?'[x] ':'[ ] ')+box.nextElementSibling.querySelector('strong').textContent)];
+  const blob=new Blob(['\ufeff',lines.join('\n')+'\n'],{type:'text/plain;charset=utf-8'});
+  const download=document.createElement('a');
+  const url=URL.createObjectURL(blob);
+  download.href=url;
+  download.download='Signloom-notes-'+new Date().toISOString().slice(0,19).replace(/:/g,'-')+'.txt';
+  document.body.appendChild(download);
+  download.click();
+  download.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  el('noteSaved').textContent='已请求下载。请在浏览器下载列表查看文本。';
+});
+const choices=[...document.querySelectorAll('.choice')];
+for(const btn of choices)btn.addEventListener('click',()=>{
+  choices.forEach(c=>c.setAttribute('aria-pressed',c===btn?'true':'false'));
+  const {caption,body,shot}=btn.dataset;
+  el('caption').textContent=caption;
+  el('body').textContent=body;
+  el('preview').alt=caption;
+  el('preview').src=el('enlarge').href='Evidence/'+shot+'.png';
+});
+el('filter').addEventListener('click',()=>{
+  const enabled=el('filter').getAttribute('aria-pressed')!=='true';
+  el('filter').setAttribute('aria-pressed',String(enabled));
+  el('filter').textContent=enabled?'显示全部句子':'只看含指拼的句子';
+  let count=0;
+  document.querySelectorAll('tbody tr').forEach(r=>{r.hidden=enabled&&r.dataset.spell!=='1';if(!r.hidden)count++;});
+  document.querySelector('.tablewrap').scrollTop=0;
+  el('rowCount').textContent='显示 '+count+' 句';
+});
+el('expandTopics').addEventListener('click',()=>{
+  const show=el('topicList').hidden;
+  el('topicList').hidden=!show;
+  el('expandTopics').setAttribute('aria-expanded',String(show));
+  el('expandTopics').textContent=show?'收起场景':'查看 10 个场景';
+});
+el('q').addEventListener('input',()=>{
+  const query=el('q').value.trim().toLowerCase();
+  let count=0;
+  document.querySelectorAll('details').forEach(s=>{s.hidden=!s.textContent.toLowerCase().includes(query); if(!s.hidden)count++;});
+  el('nothing').hidden=count>0;
+});
+</script>
+</body>
+</html>

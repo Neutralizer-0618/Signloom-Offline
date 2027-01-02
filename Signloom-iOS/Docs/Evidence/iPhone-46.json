@@ -1,0 +1,543 @@
+[
+  {
+    "checks": [
+      {
+        "ms": 4,
+        "kind": "wish",
+        "query": "我希望雨不停的下",
+        "ok": true,
+        "lang": "asl"
+      },
+      {
+        "ms": 2,
+        "query": "我想你明天来",
+        "lang": "asl",
+        "ok": true,
+        "kind": "wish"
+      },
+      {
+        "ms": 1,
+        "kind": "wish",
+        "lang": "asl",
+        "query": "我希望雨停下来",
+        "ok": true
+      },
+      {
+        "ms": 3,
+        "query": "What would you like to drink tomorrow?",
+        "kind": "wh",
+        "lang": "asl",
+        "ok": true
+      },
+      {
+        "ms": 1,
+        "query": "你明天想喝什么？",
+        "lang": "asl",
+        "ok": true,
+        "kind": "wh"
+      },
+      {
+        "ms": 1,
+        "query": "我不希望明天下雨",
+        "lang": "asl",
+        "ok": true,
+        "kind": "negative"
+      },
+      {
+        "ms": 2,
+        "kind": "negative",
+        "lang": "asl",
+        "query": "我希望明天不下雨",
+        "ok": true
+      },
+      {
+        "ms": 2,
+        "kind": "time",
+        "lang": "asl",
+        "ok": true,
+        "query": "明天我想买白鞋"
+      },
+      {
+        "ms": 3,
+        "kind": "wish",
+        "lang": "csl",
+        "ok": true,
+        "query": "我希望雨不停的下"
+      },
+      {
+        "ms": 3,
+        "kind": "wish",
+        "lang": "csl",
+        "ok": true,
+        "query": "我想你明天来"
+      },
+      {
+        "ms": 1,
+        "kind": "wish",
+        "lang": "csl",
+        "query": "我希望雨停下来",
+        "ok": true
+      },
+      {
+        "ms": 1,
+        "query": "What would you like to drink tomorrow?",
+        "lang": "csl",
+        "ok": true,
+        "kind": "wh"
+      },
+      {
+        "ms": 1,
+        "query": "你明天想喝什么？",
+        "lang": "csl",
+        "ok": true,
+        "kind": "wh"
+      },
+      {
+        "ms": 1,
+        "query": "我不希望明天下雨",
+        "lang": "csl",
+        "kind": "negative",
+        "ok": true
+      },
+      {
+        "ms": 1,
+        "kind": "negative",
+        "lang": "csl",
+        "ok": true,
+        "query": "我希望明天不下雨"
+      },
+      {
+        "ms": 1,
+        "kind": "time",
+        "query": "明天我想买白鞋",
+        "ok": true,
+        "lang": "csl"
+      }
+    ],
+    "faceasl": {
+      "fps": 59.9,
+      "p50": 17,
+      "ids": [
+        "me",
+        "hope",
+        "rain",
+        "continue"
+      ],
+      "query": "I hope it keeps raining.",
+      "p95": 18,
+      "max": 22,
+      "angle": "face",
+      "over50": 0,
+      "frames": 457,
+      "seen": 4,
+      "whole": true,
+      "tokens": 4,
+      "lang": "asl",
+      "pixels": {
+        "bottom": 27285,
+        "lost": false,
+        "top": 17532,
+        "glError": 0,
+        "right": 22415,
+        "left": 22402
+      },
+      "ms": 7642
+    },
+    "expression": true,
+    "start": {
+      "left": 37092,
+      "lost": false,
+      "top": 31602,
+      "glError": 0,
+      "right": 40254,
+      "bottom": 45744
+    },
+    "viewasl": {
+      "fps": 59.9,
+      "ids": [
+        "me",
+        "hope",
+        "rain",
+        "continue"
+      ],
+      "p50": 17,
+      "query": "我希望雨不停的下",
+      "p95": 18,
+      "max": 26,
+      "angle": "view",
+      "over50": 0,
+      "frames": 456,
+      "seen": 4,
+      "lang": "asl",
+      "ms": 7630,
+      "whole": true,
+      "tokens": 4,
+      "pixels": {
+        "right": 16812,
+        "left": 16791,
+        "top": 13809,
+        "glError": 0,
+        "lost": false,
+        "bottom": 19794
+      }
+    },
+    "size": [
+      816,
+      564
+    ],
+    "switches": {
+      "checked": 24,
+      "ms": 3474,
+      "passed": 24,
+      "glError": 0,
+      "lost": false
+    },
+    "locales": {
+      "hant": true,
+      "es": true
+    },
+    "paircsl": {
+      "fps": 59.9,
+      "ids": [
+        "cn:me",
+        "cn:hope",
+        "cn:rain",
+        "cn:continue"
+      ],
+      "p50": 17,
+      "query": "我希望雨不停的下",
+      "p95": 18,
+      "max": 28,
+      "angle": "pair",
+      "over50": 0,
+      "frames": 462,
+      "lang": "csl",
+      "whole": true,
+      "tokens": 4,
+      "seen": 4,
+      "ms": 7730,
+      "pixels": {
+        "left": 16949,
+        "lost": false,
+        "top": 17055,
+        "glError": 0,
+        "right": 17122,
+        "bottom": 17016
+      }
+    },
+    "avatars": [
+      {
+        "value": "woman",
+        "ok": true
+      },
+      {
+        "value": "man",
+        "ok": true
+      },
+      {
+        "value": "woman",
+        "ok": true
+      }
+    ],
+    "viewcsl": {
+      "fps": 60,
+      "p50": 17,
+      "ids": [
+        "cn:me",
+        "cn:hope",
+        "cn:rain",
+        "cn:stop"
+      ],
+      "query": "我希望雨停下来",
+      "p95": 18,
+      "max": 22,
+      "angle": "view",
+      "over50": 0,
+      "frames": 463,
+      "seen": 4,
+      "whole": true,
+      "tokens": 4,
+      "lang": "csl",
+      "pixels": {
+        "lost": false,
+        "bottom": 19649,
+        "top": 30411,
+        "glError": 0,
+        "right": 11634,
+        "left": 38426
+      },
+      "ms": 7731
+    }
+  },
+  {
+    "checks": [
+      {
+        "ms": 4,
+        "query": "我希望雨不停的下",
+        "lang": "asl",
+        "ok": true,
+        "kind": "wish"
+      },
+      {
+        "ms": 2,
+        "query": "我想你明天来",
+        "lang": "asl",
+        "ok": true,
+        "kind": "wish"
+      },
+      {
+        "ms": 2,
+        "kind": "wish",
+        "query": "我希望雨停下来",
+        "ok": true,
+        "lang": "asl"
+      },
+      {
+        "ms": 2,
+        "kind": "wh",
+        "query": "What would you like to drink tomorrow?",
+        "ok": true,
+        "lang": "asl"
+      },
+      {
+        "ms": 1,
+        "query": "你明天想喝什么？",
+        "lang": "asl",
+        "ok": true,
+        "kind": "wh"
+      },
+      {
+        "ms": 2,
+        "query": "我不希望明天下雨",
+        "lang": "asl",
+        "ok": true,
+        "kind": "negative"
+      },
+      {
+        "ms": 1,
+        "kind": "negative",
+        "lang": "asl",
+        "query": "我希望明天不下雨",
+        "ok": true
+      },
+      {
+        "ms": 2,
+        "query": "明天我想买白鞋",
+        "lang": "asl",
+        "kind": "time",
+        "ok": true
+      },
+      {
+        "ms": 2,
+        "kind": "wish",
+        "lang": "csl",
+        "ok": true,
+        "query": "我希望雨不停的下"
+      },
+      {
+        "ms": 2,
+        "query": "我想你明天来",
+        "lang": "csl",
+        "ok": true,
+        "kind": "wish"
+      },
+      {
+        "ms": 1,
+        "query": "我希望雨停下来",
+        "kind": "wish",
+        "ok": true,
+        "lang": "csl"
+      },
+      {
+        "ms": 1,
+        "query": "What would you like to drink tomorrow?",
+        "lang": "csl",
+        "ok": true,
+        "kind": "wh"
+      },
+      {
+        "ms": 1,
+        "kind": "wh",
+        "lang": "csl",
+        "ok": true,
+        "query": "你明天想喝什么？"
+      },
+      {
+        "ms": 1,
+        "query": "我不希望明天下雨",
+        "kind": "negative",
+        "lang": "csl",
+        "ok": true
+      },
+      {
+        "ms": 1,
+        "query": "我希望明天不下雨",
+        "lang": "csl",
+        "ok": true,
+        "kind": "negative"
+      },
+      {
+        "ms": 1,
+        "kind": "time",
+        "lang": "csl",
+        "ok": true,
+        "query": "明天我想买白鞋"
+      }
+    ],
+    "expression": true,
+    "start": {
+      "left": 37092,
+      "lost": false,
+      "top": 31602,
+      "glError": 0,
+      "right": 40254,
+      "bottom": 45744
+    },
+    "viewasl": {
+      "ids": [
+        "you",
+        "can",
+        "sign",
+        "slow"
+      ],
+      "p50": 17,
+      "fps": 60,
+      "query": "Can you sign more slowly?",
+      "p95": 18,
+      "max": 22,
+      "angle": "view",
+      "over50": 0,
+      "frames": 490,
+      "tokens": 4,
+      "ms": 8181,
+      "lang": "asl",
+      "seen": 4,
+      "whole": true,
+      "pixels": {
+        "left": 20772,
+        "right": 15733,
+        "top": 20205,
+        "glError": 0,
+        "lost": false,
+        "bottom": 16300
+      }
+    },
+    "size": [
+      816,
+      564
+    ],
+    "paircsl": {
+      "fps": 59.9,
+      "p50": 17,
+      "ids": [
+        "cn:me",
+        "cn:want",
+        "cn:drink",
+        "cn:tea"
+      ],
+      "query": "我想喝杯茶",
+      "p95": 18,
+      "max": 27,
+      "angle": "pair",
+      "over50": 0,
+      "frames": 450,
+      "seen": 4,
+      "tokens": 4,
+      "lang": "csl",
+      "ms": 7530,
+      "pixels": {
+        "bottom": 68210,
+        "lost": false,
+        "top": 66682,
+        "glError": 0,
+        "right": 68834,
+        "left": 66058
+      },
+      "whole": true
+    },
+    "locales": {
+      "hant": true,
+      "es": true
+    },
+    "facecsl": {
+      "fps": 60,
+      "p50": 17,
+      "ids": [
+        "cn:me",
+        "cn:not",
+        "cn:hope",
+        "cn:tomorrow",
+        "cn:rain"
+      ],
+      "query": "我不希望明天下雨",
+      "p95": 18,
+      "max": 24,
+      "angle": "face",
+      "over50": 0,
+      "frames": 585,
+      "seen": 5,
+      "lang": "csl",
+      "ms": 9764,
+      "tokens": 5,
+      "pixels": {
+        "lost": false,
+        "right": 31265,
+        "top": 59204,
+        "glError": 0,
+        "left": 37165,
+        "bottom": 9226
+      },
+      "whole": true
+    },
+    "switches": {
+      "checked": 24,
+      "ms": 3420,
+      "passed": 24,
+      "glError": 0,
+      "lost": false
+    },
+    "avatars": [
+      {
+        "value": "woman",
+        "ok": true
+      },
+      {
+        "value": "man",
+        "ok": true
+      },
+      {
+        "value": "woman",
+        "ok": true
+      }
+    ],
+    "pairasl": {
+      "ids": [
+        "me",
+        "hope",
+        "rain",
+        "stop"
+      ],
+      "fps": 59.9,
+      "p50": 17,
+      "query": "我希望雨停下来",
+      "p95": 18,
+      "max": 24,
+      "angle": "pair",
+      "over50": 0,
+      "frames": 455,
+      "tokens": 4,
+      "whole": true,
+      "ms": 7612,
+      "lang": "asl",
+      "pixels": {
+        "right": 58141,
+        "lost": false,
+        "top": 57766,
+        "glError": 0,
+        "left": 53746,
+        "bottom": 54121
+      },
+      "seen": 4
+    }
+  }
+]

@@ -1,0 +1,5781 @@
+{
+  "problems": [],
+  "cases": [
+    {
+      "query": "I need to grab my keys before I head out.",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "need",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "my",
+        "key",
+        "before",
+        "me",
+        "@H",
+        "@E",
+        "@A",
+        "@D",
+        "out"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "You free this afternoon for a cup of coffee? I'd love to hear what you've been up to.",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "afternoon",
+        "you",
+        "free",
+        "together",
+        "drink",
+        "coffee",
+        "me",
+        "want",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "split",
+      "kind": "compound",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Could you grab my coffee off the counter and bring it here?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "can",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "my",
+        "coffee",
+        "@O",
+        "@F",
+        "@F",
+        "@C",
+        "@O",
+        "@U",
+        "@N",
+        "@T",
+        "@E",
+        "@R",
+        "@A",
+        "@N",
+        "@D",
+        "@B",
+        "@R",
+        "@I",
+        "@N",
+        "@G",
+        "@I",
+        "@T",
+        "here"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Over coffee tomorrow, can we talk about what happened last night?",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday",
+        "night",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "¿Qué tal si quedamos para un café y hablamos de lo que pasó ayer?",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Want to grab a bite before the movie?",
+      "lang": "asl",
+      "ids": [
+        "movie",
+        "before",
+        "you",
+        "want",
+        "together",
+        "eat"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "¿Te apetece ir a tomar un café mañana?",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "you",
+        "want",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "Let's grab a quick coffee before the train comes.",
+      "lang": "asl",
+      "ids": [
+        "train",
+        "arrive",
+        "before",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "Let's grab a cab to the coffee shop.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "@T",
+        "@A",
+        "@X",
+        "@I",
+        "@T",
+        "@O",
+        "coffee",
+        "store"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Let's skip coffee and just catch up over the phone.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "@S",
+        "@K",
+        "@I",
+        "@P",
+        "coffee",
+        "@A",
+        "@N",
+        "@D",
+        "@J",
+        "@U",
+        "@S",
+        "@T",
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "@U",
+        "@P",
+        "@O",
+        "@V",
+        "@E",
+        "@R",
+        "phone"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Wanna grab a latte and tell me what's been going on lately?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "want",
+        "together",
+        "drink",
+        "milk",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "晚点一起去吃个便饭吧。",
+      "lang": "asl",
+      "ids": [
+        "later",
+        "we",
+        "together",
+        "eat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "It's been forever! Let's get coffee and fill each other in.",
+      "lang": "asl",
+      "ids": [
+        "@I",
+        "@T",
+        "@S",
+        "@B",
+        "@E",
+        "@E",
+        "@N",
+        "@F",
+        "@O",
+        "@R",
+        "@E",
+        "@V",
+        "@E",
+        "@R",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "kind": "compound",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "You down to get an iced coffee with me?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "want",
+        "me",
+        "together",
+        "drink",
+        "cold",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "How about we catch up over dinner instead?",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "night",
+        "eat",
+        "chat",
+        "recent",
+        "@I",
+        "@N",
+        "@S",
+        "@T",
+        "@E",
+        "@A",
+        "@D"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "Let's grab some tacos on the way home.",
+      "lang": "asl",
+      "ids": [
+        "go",
+        "home",
+        "we",
+        "together",
+        "eat",
+        "@T",
+        "@A",
+        "@C",
+        "@O",
+        "@S"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "time",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "We should do coffee sometime and catch up on life.",
+      "lang": "asl",
+      "ids": [
+        "future",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Can we grab coffee after work and catch up?",
+      "lang": "asl",
+      "ids": [
+        "work",
+        "after",
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Could we meet for coffee later and go over what went down this morning?",
+      "lang": "asl",
+      "ids": [
+        "later",
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "today",
+        "morning",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Gracias, pero hoy no puedo quedar para tomar café.",
+      "lang": "asl",
+      "ids": [
+        "thanks",
+        "today",
+        "@P",
+        "@E",
+        "@R",
+        "@O",
+        "no",
+        "@P",
+        "@U",
+        "@E",
+        "@D",
+        "@O",
+        "@Q",
+        "@U",
+        "@E",
+        "@D",
+        "@A",
+        "@R",
+        "@P",
+        "@A",
+        "@R",
+        "@A",
+        "@T",
+        "@O",
+        "@M",
+        "@A",
+        "@R",
+        "@C",
+        "@A",
+        "@F",
+        "@E"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Can you grab a bag of coffee beans at the store?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "can",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "bag",
+        "@O",
+        "@F",
+        "coffee",
+        "@B",
+        "@E",
+        "@A",
+        "@N",
+        "@S",
+        "@A",
+        "@T",
+        "store"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "好久沒見啦，找天喝咖啡敘敘舊吧！",
+      "lang": "asl",
+      "ids": [
+        "@H",
+        "@A",
+        "@O",
+        "@J",
+        "@I",
+        "@U",
+        "not",
+        "meet",
+        "future",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "kind": "compound",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "要不下午找个地方喝杯咖啡，聊聊最近的事？",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "If you're around, let's grab an iced coffee and swap life updates.",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "free",
+        "we",
+        "together",
+        "drink",
+        "cold",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Let’s catch up over a couple of cappuccinos after class.",
+      "lang": "asl",
+      "ids": [
+        "school",
+        "after",
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Want to meet for coffee and plan our trip?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "want",
+        "together",
+        "drink",
+        "coffee",
+        "@A",
+        "@N",
+        "@D",
+        "plan",
+        "@O",
+        "@U",
+        "@R",
+        "@T",
+        "@R",
+        "@I",
+        "@P"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "Can we talk about what happened recently without meeting for coffee?",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "speak",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "what",
+        "happen",
+        "recent",
+        "@W",
+        "@I",
+        "@T",
+        "@H",
+        "@O",
+        "@U",
+        "@T",
+        "@M",
+        "@E",
+        "@E",
+        "@T",
+        "@I",
+        "@N",
+        "@G",
+        "@F",
+        "@O",
+        "@R",
+        "coffee"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "¿Vamos a comer algo después de clase?",
+      "lang": "asl",
+      "ids": [
+        "school",
+        "after",
+        "we",
+        "together",
+        "eat"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "Coffee after class?",
+      "lang": "asl",
+      "ids": [
+        "school",
+        "after",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "等会儿一起去喝杯美式呗。",
+      "lang": "asl",
+      "ids": [
+        "later",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "We can grab coffee after I catch up on my emails.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "after",
+        "me",
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "@U",
+        "@P",
+        "@O",
+        "@N",
+        "my",
+        "@E",
+        "@M",
+        "@A",
+        "@I",
+        "@L",
+        "@S"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "Let's catch up on the reading before tomorrow's quiz.",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "@U",
+        "@P",
+        "@O",
+        "@N",
+        "read",
+        "before",
+        "@S",
+        "@Q",
+        "@U",
+        "@I",
+        "@Z"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "How about a cup of joe on the way to work?",
+      "lang": "asl",
+      "ids": [
+        "go",
+        "work",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "Maybe we could get together for coffee Friday and you could catch me up on the latest.",
+      "lang": "asl",
+      "ids": [
+        "friday",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "No thanks, I'll pass on coffee this time.",
+      "lang": "asl",
+      "ids": [
+        "no",
+        "thanks",
+        "me",
+        "future",
+        "@P",
+        "@A",
+        "@S",
+        "@S",
+        "@O",
+        "@N",
+        "coffee",
+        "this",
+        "time"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Grab the coffee mug before it falls!",
+      "lang": "asl",
+      "ids": [
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "coffee",
+        "cup",
+        "before",
+        "@I",
+        "@T",
+        "@F",
+        "@A",
+        "@L",
+        "@L",
+        "@S"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Wanna get a bite to eat at the coffee shop?",
+      "lang": "asl",
+      "ids": [
+        "coffee",
+        "store",
+        "you",
+        "want",
+        "together",
+        "eat"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "Did you catch what she said about the coffee machine?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "what",
+        "third",
+        "speak",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "coffee",
+        "@M",
+        "@A",
+        "@C",
+        "@H",
+        "@I",
+        "@N",
+        "@E"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "下班後要不要去喝拿鐵？",
+      "lang": "asl",
+      "ids": [
+        "work",
+        "after",
+        "we",
+        "want",
+        "together",
+        "drink",
+        "milk",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "I'm starving. Let's get something to eat.",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "hungry",
+        "we",
+        "together",
+        "eat"
+      ],
+      "spelling": false,
+      "cue": "split",
+      "kind": "compound",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "I don't want to grab coffee or talk about what happened.",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "not",
+        "want",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "coffee",
+        "@O",
+        "@R",
+        "speak",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "what",
+        "happen"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "I could really go for a latte right now.",
+      "lang": "asl",
+      "ids": [
+        "now",
+        "me",
+        "want",
+        "drink",
+        "milk",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "How about catching up over coffee one of these days?",
+      "lang": "asl",
+      "ids": [
+        "future",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "謝謝，今天就不去喝咖啡了，改天吧。",
+      "lang": "asl",
+      "ids": [
+        "thanks",
+        "today",
+        "@J",
+        "@I",
+        "@U",
+        "not",
+        "go",
+        "drink",
+        "coffee",
+        "@G",
+        "@A",
+        "@I",
+        "@T",
+        "@I",
+        "@A",
+        "@N"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Got time for coffee around three to talk about everything that's happened lately?",
+      "lang": "asl",
+      "ids": [
+        "time",
+        "digit3",
+        "you",
+        "free",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "I'd love to sit down with you over coffee and hear how things have been.",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "want",
+        "you",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Coffee and a little catch-up this weekend?",
+      "lang": "asl",
+      "ids": [
+        "weekend",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Got time for a quick lunch?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "free",
+        "together",
+        "noon",
+        "eat"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "¿Nos tomamos un café esta tarde y nos ponemos al día?",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Let's get coffee and talk about the new apartment.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "new",
+        "house"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "帮我拿一下桌上那杯咖啡，谢啦。",
+      "lang": "asl",
+      "ids": [
+        "help",
+        "me",
+        "@N",
+        "@A",
+        "digit1",
+        "@X",
+        "@I",
+        "@A",
+        "table",
+        "@S",
+        "@H",
+        "@A",
+        "@N",
+        "@G",
+        "@N",
+        "@A",
+        "cup",
+        "coffee",
+        "thanks"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "I’d love to, but I can’t make it for coffee today.",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "@D",
+        "love",
+        "@T",
+        "@O",
+        "@B",
+        "@U",
+        "@T",
+        "me",
+        "not",
+        "can",
+        "@M",
+        "@A",
+        "@K",
+        "@E",
+        "@I",
+        "@T",
+        "@F",
+        "@O",
+        "@R",
+        "coffee",
+        "today"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "I need to grab my keys before I head out.",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "need",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "me",
+        "@Y",
+        "@A",
+        "@O",
+        "@SH",
+        "@I",
+        "@B",
+        "@E",
+        "@F",
+        "@O",
+        "@R",
+        "@E",
+        "me",
+        "@H",
+        "@E",
+        "@A",
+        "@D",
+        "@O",
+        "@U",
+        "@T"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "You free this afternoon for a cup of coffee? I'd love to hear what you've been up to.",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "afternoon",
+        "you",
+        "have",
+        "time",
+        "together",
+        "drink",
+        "coffee",
+        "me",
+        "want",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "split",
+      "kind": "compound",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Could you grab my coffee off the counter and bring it here?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "can",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "me",
+        "coffee",
+        "@O",
+        "@F",
+        "@F",
+        "@C",
+        "@O",
+        "@U",
+        "@N",
+        "@T",
+        "@E",
+        "@R",
+        "@B",
+        "@R",
+        "@I",
+        "@N",
+        "@G",
+        "@I",
+        "@T",
+        "here"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Over coffee tomorrow, can we talk about what happened last night?",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday",
+        "evening"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "¿Qué tal si quedamos para un café y hablamos de lo que pasó ayer?",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Want to grab a bite before the movie?",
+      "lang": "csl",
+      "ids": [
+        "movie",
+        "@Q",
+        "@I",
+        "@A",
+        "@N",
+        "you",
+        "want",
+        "together",
+        "eat"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "polar",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "¿Te apetece ir a tomar un café mañana?",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "you",
+        "want",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "Let's grab a quick coffee before the train comes.",
+      "lang": "csl",
+      "ids": [
+        "train",
+        "arrive",
+        "@Q",
+        "@I",
+        "@A",
+        "@N",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "Let's grab a cab to the coffee shop.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "@CH",
+        "@U",
+        "@Z",
+        "@U",
+        "@CH",
+        "@E",
+        "@T",
+        "@O",
+        "@K",
+        "@A",
+        "@F",
+        "@E",
+        "@I",
+        "@G",
+        "@U",
+        "@A",
+        "@N"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Let's skip coffee and just catch up over the phone.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "@S",
+        "@K",
+        "@I",
+        "@P",
+        "coffee",
+        "@J",
+        "@U",
+        "@S",
+        "@T",
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "@U",
+        "@P",
+        "@O",
+        "@V",
+        "@E",
+        "@R",
+        "mobile"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Wanna grab a latte and tell me what's been going on lately?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "want",
+        "together",
+        "drink",
+        "milk",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "晚点一起去吃个便饭吧。",
+      "lang": "csl",
+      "ids": [
+        "@H",
+        "@O",
+        "@U",
+        "we",
+        "together",
+        "eat"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "time",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "It's been forever! Let's get coffee and fill each other in.",
+      "lang": "csl",
+      "ids": [
+        "@I",
+        "@T",
+        "@S",
+        "@B",
+        "@E",
+        "@E",
+        "@N",
+        "@F",
+        "@O",
+        "@R",
+        "@E",
+        "@V",
+        "@E",
+        "@R",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "kind": "compound",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "You down to get an iced coffee with me?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "want",
+        "me",
+        "together",
+        "drink",
+        "ice",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "How about we catch up over dinner instead?",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "evening",
+        "eat",
+        "chat",
+        "recent",
+        "@F",
+        "@A",
+        "@N",
+        "@E",
+        "@R"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "Let's grab some tacos on the way home.",
+      "lang": "csl",
+      "ids": [
+        "go",
+        "home",
+        "we",
+        "together",
+        "eat",
+        "@T",
+        "@A",
+        "@C",
+        "@O",
+        "@S"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "time",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "We should do coffee sometime and catch up on life.",
+      "lang": "csl",
+      "ids": [
+        "future",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Can we grab coffee after work and catch up?",
+      "lang": "csl",
+      "ids": [
+        "work",
+        "@H",
+        "@O",
+        "@U",
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Could we meet for coffee later and go over what went down this morning?",
+      "lang": "csl",
+      "ids": [
+        "@H",
+        "@O",
+        "@U",
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "today",
+        "morning"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Gracias, pero hoy no puedo quedar para tomar café.",
+      "lang": "csl",
+      "ids": [
+        "thanks",
+        "@P",
+        "@E",
+        "@R",
+        "@O",
+        "today",
+        "@N",
+        "@O",
+        "@P",
+        "@U",
+        "@E",
+        "@D",
+        "@O",
+        "@Q",
+        "@U",
+        "@E",
+        "@D",
+        "@A",
+        "@R",
+        "@P",
+        "@A",
+        "@R",
+        "@A",
+        "@T",
+        "@O",
+        "@M",
+        "@A",
+        "@R",
+        "@C",
+        "@A",
+        "@F",
+        "@E"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Can you grab a bag of coffee beans at the store?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "can",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "bag",
+        "@O",
+        "@F",
+        "coffee",
+        "@B",
+        "@E",
+        "@A",
+        "@N",
+        "@S",
+        "@A",
+        "@T",
+        "@SH",
+        "@A",
+        "@NG",
+        "@D",
+        "@I",
+        "@A",
+        "@N"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "好久沒見啦，找天喝咖啡敘敘舊吧！",
+      "lang": "csl",
+      "ids": [
+        "good",
+        "@J",
+        "@I",
+        "@U",
+        "not",
+        "meet",
+        "future",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "kind": "compound",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "要不下午找个地方喝杯咖啡，聊聊最近的事？",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "If you're around, let's grab an iced coffee and swap life updates.",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "have",
+        "time",
+        "we",
+        "together",
+        "drink",
+        "ice",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Let’s catch up over a couple of cappuccinos after class.",
+      "lang": "csl",
+      "ids": [
+        "school",
+        "@H",
+        "@O",
+        "@U",
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Want to meet for coffee and plan our trip?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "want",
+        "together",
+        "drink",
+        "coffee",
+        "@A",
+        "@N",
+        "@D",
+        "@P",
+        "@L",
+        "@A",
+        "@N",
+        "@O",
+        "@U",
+        "@R",
+        "travel"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "Can we talk about what happened recently without meeting for coffee?",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "speak",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "what",
+        "@H",
+        "@A",
+        "@P",
+        "@P",
+        "@E",
+        "@N",
+        "@E",
+        "@D",
+        "recent",
+        "@W",
+        "@I",
+        "@T",
+        "@H",
+        "@O",
+        "@U",
+        "@T",
+        "@M",
+        "@E",
+        "@E",
+        "@T",
+        "@I",
+        "@N",
+        "@G",
+        "@F",
+        "@O",
+        "@R",
+        "coffee"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "¿Vamos a comer algo después de clase?",
+      "lang": "csl",
+      "ids": [
+        "school",
+        "@H",
+        "@O",
+        "@U",
+        "we",
+        "together",
+        "eat"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "polar",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "Coffee after class?",
+      "lang": "csl",
+      "ids": [
+        "school",
+        "@H",
+        "@O",
+        "@U",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "等会儿一起去喝杯美式呗。",
+      "lang": "csl",
+      "ids": [
+        "@H",
+        "@O",
+        "@U",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "We can grab coffee after I catch up on my emails.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "@A",
+        "@F",
+        "@T",
+        "@E",
+        "@R",
+        "me",
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "@U",
+        "@P",
+        "@O",
+        "@N",
+        "me",
+        "@E",
+        "@M",
+        "@A",
+        "@I",
+        "@L",
+        "@S"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "Let's catch up on the reading before tomorrow's quiz.",
+      "lang": "csl",
+      "ids": [
+        "@L",
+        "@E",
+        "@T",
+        "@S",
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "@U",
+        "@P",
+        "@O",
+        "@N",
+        "read",
+        "@B",
+        "@E",
+        "@F",
+        "@O",
+        "@R",
+        "@E",
+        "tomorrow",
+        "@S",
+        "@Q",
+        "@U",
+        "@I",
+        "@Z"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "How about a cup of joe on the way to work?",
+      "lang": "csl",
+      "ids": [
+        "go",
+        "work",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "Maybe we could get together for coffee Friday and you could catch me up on the latest.",
+      "lang": "csl",
+      "ids": [
+        "friday",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "No thanks, I'll pass on coffee this time.",
+      "lang": "csl",
+      "ids": [
+        "@N",
+        "@O",
+        "thanks",
+        "me",
+        "future",
+        "@P",
+        "@A",
+        "@S",
+        "@S",
+        "@O",
+        "@N",
+        "coffee",
+        "@ZH",
+        "@E",
+        "@G",
+        "@E",
+        "time"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Grab the coffee mug before it falls!",
+      "lang": "csl",
+      "ids": [
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "coffee",
+        "@M",
+        "@U",
+        "@G",
+        "@B",
+        "@E",
+        "@F",
+        "@O",
+        "@R",
+        "@E",
+        "@I",
+        "@T",
+        "@F",
+        "@A",
+        "@L",
+        "@L",
+        "@S"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Wanna get a bite to eat at the coffee shop?",
+      "lang": "csl",
+      "ids": [
+        "coffee",
+        "@D",
+        "@I",
+        "@A",
+        "@N",
+        "you",
+        "want",
+        "together",
+        "eat"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "polar",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "Did you catch what she said about the coffee machine?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "what",
+        "third",
+        "speak",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "coffee",
+        "@M",
+        "@A",
+        "@C",
+        "@H",
+        "@I",
+        "@N",
+        "@E"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "下班後要不要去喝拿鐵？",
+      "lang": "csl",
+      "ids": [
+        "work",
+        "@H",
+        "@O",
+        "@U",
+        "we",
+        "want",
+        "together",
+        "drink",
+        "milk",
+        "coffee"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "I'm starving. Let's get something to eat.",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "hungry",
+        "we",
+        "together",
+        "eat"
+      ],
+      "spelling": false,
+      "cue": "split",
+      "kind": "compound",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "I don't want to grab coffee or talk about what happened.",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "not",
+        "want",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "coffee",
+        "@H",
+        "@U",
+        "@O",
+        "@ZH",
+        "@E",
+        "speak",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "what",
+        "@H",
+        "@A",
+        "@P",
+        "@P",
+        "@E",
+        "@N",
+        "@E",
+        "@D"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "I could really go for a latte right now.",
+      "lang": "csl",
+      "ids": [
+        "now",
+        "me",
+        "want",
+        "drink",
+        "milk",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "How about catching up over coffee one of these days?",
+      "lang": "csl",
+      "ids": [
+        "future",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "謝謝，今天就不去喝咖啡了，改天吧。",
+      "lang": "csl",
+      "ids": [
+        "thanks",
+        "today",
+        "@J",
+        "@I",
+        "@U",
+        "not",
+        "go",
+        "drink",
+        "coffee",
+        "@L",
+        "@E",
+        "@G",
+        "@A",
+        "@I",
+        "day"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "Got time for coffee around three to talk about everything that's happened lately?",
+      "lang": "csl",
+      "ids": [
+        "time",
+        "digit3",
+        "you",
+        "have",
+        "time",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "I'd love to sit down with you over coffee and hear how things have been.",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "want",
+        "you",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Coffee and a little catch-up this weekend?",
+      "lang": "csl",
+      "ids": [
+        "weekend",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Got time for a quick lunch?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "have",
+        "time",
+        "together",
+        "noon",
+        "eat"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "meal",
+      "expected": "meal",
+      "matches": true
+    },
+    {
+      "query": "¿Nos tomamos un café esta tarde y nos ponemos al día?",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee",
+      "expected": "coffeeCatch",
+      "matches": true
+    },
+    {
+      "query": "Let's get coffee and talk about the new apartment.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "new",
+        "home"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee",
+      "expected": "coffee",
+      "matches": true
+    },
+    {
+      "query": "帮我拿一下桌上那杯咖啡，谢啦。",
+      "lang": "csl",
+      "ids": [
+        "help",
+        "me",
+        "take",
+        "table",
+        "@SH",
+        "@A",
+        "@NG",
+        "@N",
+        "@A",
+        "@B",
+        "@E",
+        "@I",
+        "@Z",
+        "@I",
+        "coffee",
+        "thanks"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "expected": "other",
+      "matches": true
+    },
+    {
+      "query": "I’d love to, but I can’t make it for coffee today.",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "@D",
+        "love",
+        "@T",
+        "@O",
+        "@B",
+        "@U",
+        "@T",
+        "me",
+        "not",
+        "can",
+        "@M",
+        "@A",
+        "@K",
+        "@E",
+        "@I",
+        "@T",
+        "@F",
+        "@O",
+        "@R",
+        "coffee",
+        "today"
+      ],
+      "spelling": true,
+      "cue": "split",
+      "expected": "other",
+      "matches": true
+    }
+  ],
+  "exact": [
+    {
+      "query": "let's grab a coffee in the afternoon to talk about what happened recently.",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "source": "in the afternoon",
+          "zh": "下午",
+          "en": "Afternoon",
+          "es": "Tarde"
+        },
+        {
+          "start": 1,
+          "end": 5,
+          "source": "grab a coffee",
+          "zh": "一起喝咖啡",
+          "en": "Have coffee together",
+          "es": "Tomar café juntos"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "source": "talk about what happened recently",
+          "zh": "聊聊最近发生的事",
+          "en": "Talk about recent events",
+          "es": "Hablar de lo que pasó hace poco"
+        }
+      ]
+    },
+    {
+      "query": "In the afternoon, let’s talk about what happened recently over coffee.",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab some coffee tomorrow and chat about what happened yesterday.",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's get a coffee on Friday and talk about what happened on Monday.",
+      "lang": "asl",
+      "ids": [
+        "friday",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "monday",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "When can we grab a coffee and catch up?",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "when"
+      ],
+      "spelling": false,
+      "cue": "wh",
+      "kind": "wh",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Wanna grab lunch and talk about work?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "want",
+        "together",
+        "noon",
+        "eat",
+        "chat",
+        "work"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's not get coffee today.",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "we",
+        "not",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "checkNo",
+      "kind": "negative"
+    },
+    {
+      "query": "I can't grab a coffee tomorrow.",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "me",
+        "not",
+        "can",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "checkNo",
+      "kind": "negative"
+    },
+    {
+      "query": "¿Quieres tomar un café y hablar de lo que pasó recientemente?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "want",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee"
+    },
+    {
+      "query": "要不要喝杯咖啡聊聊近况？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "want",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee"
+    },
+    {
+      "query": "下午一起喝杯咖啡，聊聊最近發生的事吧。",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "let's grab a coffee in the afternoon to talk about what happened recently.",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee",
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "source": "in the afternoon",
+          "zh": "下午",
+          "en": "Afternoon",
+          "es": "Tarde"
+        },
+        {
+          "start": 1,
+          "end": 5,
+          "source": "grab a coffee",
+          "zh": "一起喝咖啡",
+          "en": "Have coffee together",
+          "es": "Tomar café juntos"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "source": "talk about what happened recently",
+          "zh": "聊近况",
+          "en": "Catch up on recent news",
+          "es": "Hablar de las novedades"
+        }
+      ]
+    },
+    {
+      "query": "In the afternoon, let’s talk about what happened recently over coffee.",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab some coffee tomorrow and chat about what happened yesterday.",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's get a coffee on Friday and talk about what happened on Monday.",
+      "lang": "csl",
+      "ids": [
+        "friday",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "monday"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "When can we grab a coffee and catch up?",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "what",
+        "time"
+      ],
+      "spelling": false,
+      "cue": "cslWh",
+      "kind": "wh",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Wanna grab lunch and talk about work?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "want",
+        "together",
+        "noon",
+        "eat",
+        "chat",
+        "work"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's not get coffee today.",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "we",
+        "not",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "cslNo",
+      "kind": "negative"
+    },
+    {
+      "query": "I can't grab a coffee tomorrow.",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "me",
+        "not",
+        "can",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "cslNo",
+      "kind": "negative"
+    },
+    {
+      "query": "¿Quieres tomar un café y hablar de lo que pasó recientemente?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "want",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee"
+    },
+    {
+      "query": "要不要喝杯咖啡聊聊近况？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "want",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee"
+    },
+    {
+      "query": "下午一起喝杯咖啡，聊聊最近發生的事吧。",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "What happened recently?",
+      "lang": "asl",
+      "ids": [
+        "recent",
+        "happen",
+        "what"
+      ],
+      "spelling": false,
+      "cue": "wh",
+      "kind": "wh"
+    }
+  ],
+  "extra": [
+    {
+      "query": "Let's grab Joe and talk about what happened recently.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "@J",
+        "@O",
+        "@E",
+        "@A",
+        "@N",
+        "@D",
+        "speak",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "what",
+        "happen",
+        "recent"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "How about Joe?",
+      "lang": "asl",
+      "ids": [
+        "how",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "@J",
+        "@O",
+        "@E"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Grab my keys.",
+      "lang": "asl",
+      "ids": [
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "my",
+        "key"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Grab the coffee mug.",
+      "lang": "asl",
+      "ids": [
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "coffee",
+        "cup"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Could you grab me some coffee?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "can",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "me",
+        "@S",
+        "@O",
+        "@M",
+        "@E",
+        "coffee"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "We have coffee.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "have",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other"
+    },
+    {
+      "query": "Let's catch up on work.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "@U",
+        "@P",
+        "@O",
+        "@N",
+        "work"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "I have coffee with me.",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "have",
+        "coffee",
+        "@W",
+        "@I",
+        "@T",
+        "@H",
+        "me"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Algo y hablar sobre el trabajo",
+      "lang": "asl",
+      "ids": [
+        "@A",
+        "@L",
+        "@G",
+        "@O",
+        "@Y",
+        "@H",
+        "@A",
+        "@B",
+        "@L",
+        "@A",
+        "@R",
+        "@S",
+        "@O",
+        "@B",
+        "@R",
+        "@E",
+        "@E",
+        "@L",
+        "@T",
+        "@R",
+        "@A",
+        "@B",
+        "@A",
+        "@J",
+        "@O"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Can you grab my phone?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "can",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "my",
+        "phone"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Let's grab coffee beans tomorrow.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "tomorrow",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "coffee",
+        "@B",
+        "@E",
+        "@A",
+        "@N",
+        "@S"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Let's get a coffee machine.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "@G",
+        "@E",
+        "@T",
+        "coffee",
+        "@M",
+        "@A",
+        "@C",
+        "@H",
+        "@I",
+        "@N",
+        "@E"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Don't grab coffee.",
+      "lang": "asl",
+      "ids": [
+        "not",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "coffee"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Catch up with the bus.",
+      "lang": "asl",
+      "ids": [
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "@U",
+        "@P",
+        "@W",
+        "@I",
+        "@T",
+        "@H",
+        "bus"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Let's grab coffee and plan the trip to Kyoto.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "@A",
+        "@N",
+        "@D",
+        "plan",
+        "@T",
+        "@R",
+        "@I",
+        "@P",
+        "@T",
+        "@O",
+        "@K",
+        "@Y",
+        "@O",
+        "@T",
+        "@O"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound"
+    },
+    {
+      "query": "Let's grab a bite and meet Zephyr.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "eat",
+        "meet",
+        "@Z",
+        "@E",
+        "@P",
+        "@H",
+        "@Y",
+        "@R"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound"
+    },
+    {
+      "query": "Let's meet for coffee and talk about astrophysics.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "@A",
+        "@S",
+        "@T",
+        "@R",
+        "@O",
+        "@P",
+        "@H",
+        "@Y",
+        "@S",
+        "@I",
+        "@C",
+        "@S"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound"
+    },
+    {
+      "query": "下午一起喝杯咖啡，聊聊最近发生的事吧。",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab a coffee in the afternoon to talk about what happened recently.",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "下午一起喝杯咖啡聊聊最近发生的事",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let’s get coffee in the afternoon and talk about recent events.",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "今天下午一起喝杯咖啡聊聊近况吧。",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's catch up over coffee this afternoon.",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab coffee this afternoon and catch up.",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "今天下午一起喝咖啡聊聊近况",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "明天一起喝杯咖啡聊聊近况吧。",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's meet for coffee tomorrow and catch up.",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's catch up over coffee tomorrow.",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "周末一起喝茶聊聊天吧。",
+      "lang": "asl",
+      "ids": [
+        "weekend",
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's get tea this weekend and chat.",
+      "lang": "asl",
+      "ids": [
+        "weekend",
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's chat over tea this weekend.",
+      "lang": "asl",
+      "ids": [
+        "weekend",
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "tea"
+    },
+    {
+      "query": "周五一起吃午饭聊聊工作吧。",
+      "lang": "asl",
+      "ids": [
+        "friday",
+        "we",
+        "together",
+        "noon",
+        "eat",
+        "chat",
+        "work"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab lunch on Friday to talk about work.",
+      "lang": "asl",
+      "ids": [
+        "friday",
+        "we",
+        "together",
+        "noon",
+        "eat",
+        "chat",
+        "work"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's talk about work over lunch Friday.",
+      "lang": "asl",
+      "ids": [
+        "friday",
+        "we",
+        "together",
+        "noon",
+        "eat",
+        "chat",
+        "work"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "明天一起吃点东西聊聊吧。",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab a bite tomorrow and chat.",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab a bite to eat tomorrow and talk.",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "周六一起吃晚饭聊聊近况吧。",
+      "lang": "asl",
+      "ids": [
+        "saturday",
+        "we",
+        "together",
+        "night",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's catch up over dinner on Saturday.",
+      "lang": "asl",
+      "ids": [
+        "saturday",
+        "we",
+        "together",
+        "night",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's get dinner on Saturday and catch up.",
+      "lang": "asl",
+      "ids": [
+        "saturday",
+        "we",
+        "together",
+        "night",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "一起喝奶茶聊聊学校吧。",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "tea",
+        "chat",
+        "school"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's grab boba and talk about school.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "tea",
+        "chat",
+        "school"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's get bubble tea and talk about school.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "tea",
+        "chat",
+        "school"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "一起喝杯咖啡聊聊电影吧。",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "movie"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's get coffee and talk about the movie.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "movie"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's chat about the movie over coffee.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "movie"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "一起喝杯咖啡聊聊吧。",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's talk over a cup of coffee.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab a coffee and chat.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's do coffee and talk.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's chat over coffee.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "一起喝杯咖啡聊聊昨天的事吧。",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab coffee and talk about what happened yesterday.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's chat about yesterday over coffee.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday",
+        "happen"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "一起喝茶聊聊手语吧。",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat",
+        "sign"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's have tea and talk about sign language.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat",
+        "sign"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's discuss sign language over tea.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat",
+        "sign"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "下午一起喝拿铁聊聊近况吧。",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab a latte in the afternoon and catch up.",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's catch up over a latte in the afternoon.",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "一起喝冰咖啡聊聊近况吧。",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "cold",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's catch up over iced coffee.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "cold",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab an iced coffee and catch up.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "cold",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "今晚一起吃面聊聊吧。",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "night",
+        "we",
+        "together",
+        "eat",
+        "noodles",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's get noodles tonight and chat.",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "night",
+        "we",
+        "together",
+        "eat",
+        "noodles",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab ramen tonight and talk.",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "night",
+        "we",
+        "together",
+        "eat",
+        "noodles",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "我们可以一起喝杯咖啡聊聊近况吗？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Can we get coffee and catch up?",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Could we catch up over coffee?",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "raise",
+      "kind": "polar",
+      "meaning": "coffee"
+    },
+    {
+      "query": "下午一起喝杯咖啡吧。",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab a coffee in the afternoon.",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's get coffee in the afternoon.",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "In the afternoon, let's go for coffee.",
+      "lang": "asl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "一起喝杯咖啡聊聊周末吧。",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "weekend"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab coffee and talk about the weekend.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "weekend"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's discuss the weekend over coffee.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "weekend"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "现在一起吃点东西聊聊近况吧。",
+      "lang": "asl",
+      "ids": [
+        "now",
+        "we",
+        "together",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab a bite now and catch up.",
+      "lang": "asl",
+      "ids": [
+        "now",
+        "we",
+        "together",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's catch up over a bite right now.",
+      "lang": "asl",
+      "ids": [
+        "now",
+        "we",
+        "together",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "明天一起吃早饭聊聊天吧。",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "morning",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab breakfast tomorrow and chat.",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "morning",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's chat over breakfast tomorrow.",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "morning",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab Joe and talk about what happened recently.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "@J",
+        "@O",
+        "@E",
+        "speak",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "what",
+        "@H",
+        "@A",
+        "@P",
+        "@P",
+        "@E",
+        "@N",
+        "@E",
+        "@D",
+        "recent"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "How about Joe?",
+      "lang": "csl",
+      "ids": [
+        "how",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "@J",
+        "@O",
+        "@E"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Grab my keys.",
+      "lang": "csl",
+      "ids": [
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "me",
+        "@Y",
+        "@A",
+        "@O",
+        "@SH",
+        "@I"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Grab the coffee mug.",
+      "lang": "csl",
+      "ids": [
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "coffee",
+        "@M",
+        "@U",
+        "@G"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Could you grab me some coffee?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "can",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "me",
+        "@S",
+        "@O",
+        "@M",
+        "@E",
+        "coffee"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "We have coffee.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "have",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other"
+    },
+    {
+      "query": "Let's catch up on work.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "@U",
+        "@P",
+        "@O",
+        "@N",
+        "work"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "I have coffee with me.",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "have",
+        "coffee",
+        "@W",
+        "@I",
+        "@T",
+        "@H",
+        "me"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Algo y hablar sobre el trabajo",
+      "lang": "csl",
+      "ids": [
+        "@A",
+        "@L",
+        "@G",
+        "@O",
+        "@Y",
+        "@H",
+        "@A",
+        "@B",
+        "@L",
+        "@A",
+        "@R",
+        "@S",
+        "@O",
+        "@B",
+        "@R",
+        "@E",
+        "@E",
+        "@L",
+        "@T",
+        "@R",
+        "@A",
+        "@B",
+        "@A",
+        "@J",
+        "@O"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Can you grab my phone?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "can",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "me",
+        "mobile"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Let's grab coffee beans tomorrow.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "coffee",
+        "@B",
+        "@E",
+        "@A",
+        "@N",
+        "@S",
+        "tomorrow"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Let's get a coffee machine.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "@G",
+        "@E",
+        "@T",
+        "coffee",
+        "@M",
+        "@A",
+        "@C",
+        "@H",
+        "@I",
+        "@N",
+        "@E"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Don't grab coffee.",
+      "lang": "csl",
+      "ids": [
+        "not",
+        "@G",
+        "@R",
+        "@A",
+        "@B",
+        "coffee"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Catch up with the bus.",
+      "lang": "csl",
+      "ids": [
+        "@C",
+        "@A",
+        "@T",
+        "@C",
+        "@H",
+        "@U",
+        "@P",
+        "@W",
+        "@I",
+        "@T",
+        "@H",
+        "@G",
+        "@O",
+        "@NG",
+        "@J",
+        "@I",
+        "@A",
+        "@O",
+        "@CH",
+        "@E"
+      ],
+      "spelling": true,
+      "cue": "partial"
+    },
+    {
+      "query": "Let's grab coffee and plan the trip to Kyoto.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "@A",
+        "@N",
+        "@D",
+        "@P",
+        "@L",
+        "@A",
+        "@N",
+        "travel",
+        "@T",
+        "@O",
+        "@K",
+        "@Y",
+        "@O",
+        "@T",
+        "@O"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound"
+    },
+    {
+      "query": "Let's grab a bite and meet Zephyr.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "eat",
+        "meet",
+        "@Z",
+        "@E",
+        "@P",
+        "@H",
+        "@Y",
+        "@R"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound"
+    },
+    {
+      "query": "Let's meet for coffee and talk about astrophysics.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "@A",
+        "@B",
+        "@O",
+        "@U",
+        "@T",
+        "@A",
+        "@S",
+        "@T",
+        "@R",
+        "@O",
+        "@P",
+        "@H",
+        "@Y",
+        "@S",
+        "@I",
+        "@C",
+        "@S"
+      ],
+      "spelling": true,
+      "cue": "partial",
+      "kind": "compound"
+    },
+    {
+      "query": "下午一起喝杯咖啡，聊聊最近发生的事吧。",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab a coffee in the afternoon to talk about what happened recently.",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "下午一起喝杯咖啡聊聊最近发生的事",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let’s get coffee in the afternoon and talk about recent events.",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "今天下午一起喝杯咖啡聊聊近况吧。",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's catch up over coffee this afternoon.",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab coffee this afternoon and catch up.",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "今天下午一起喝咖啡聊聊近况",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "明天一起喝杯咖啡聊聊近况吧。",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's meet for coffee tomorrow and catch up.",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's catch up over coffee tomorrow.",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "周末一起喝茶聊聊天吧。",
+      "lang": "csl",
+      "ids": [
+        "weekend",
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's get tea this weekend and chat.",
+      "lang": "csl",
+      "ids": [
+        "weekend",
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's chat over tea this weekend.",
+      "lang": "csl",
+      "ids": [
+        "weekend",
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "tea"
+    },
+    {
+      "query": "周五一起吃午饭聊聊工作吧。",
+      "lang": "csl",
+      "ids": [
+        "friday",
+        "we",
+        "together",
+        "noon",
+        "eat",
+        "chat",
+        "work"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab lunch on Friday to talk about work.",
+      "lang": "csl",
+      "ids": [
+        "friday",
+        "we",
+        "together",
+        "noon",
+        "eat",
+        "chat",
+        "work"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's talk about work over lunch Friday.",
+      "lang": "csl",
+      "ids": [
+        "friday",
+        "we",
+        "together",
+        "noon",
+        "eat",
+        "chat",
+        "work"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "明天一起吃点东西聊聊吧。",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab a bite tomorrow and chat.",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab a bite to eat tomorrow and talk.",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "周六一起吃晚饭聊聊近况吧。",
+      "lang": "csl",
+      "ids": [
+        "saturday",
+        "we",
+        "together",
+        "evening",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's catch up over dinner on Saturday.",
+      "lang": "csl",
+      "ids": [
+        "saturday",
+        "we",
+        "together",
+        "evening",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's get dinner on Saturday and catch up.",
+      "lang": "csl",
+      "ids": [
+        "saturday",
+        "we",
+        "together",
+        "evening",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "一起喝奶茶聊聊学校吧。",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "tea",
+        "chat",
+        "school"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's grab boba and talk about school.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "tea",
+        "chat",
+        "school"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's get bubble tea and talk about school.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "tea",
+        "chat",
+        "school"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "一起喝杯咖啡聊聊电影吧。",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "movie"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's get coffee and talk about the movie.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "movie"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's chat about the movie over coffee.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "movie"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "一起喝杯咖啡聊聊吧。",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's talk over a cup of coffee.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab a coffee and chat.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's do coffee and talk.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's chat over coffee.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "一起喝杯咖啡聊聊昨天的事吧。",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab coffee and talk about what happened yesterday.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's chat about yesterday over coffee.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "yesterday"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "一起喝茶聊聊手语吧。",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat",
+        "sign"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's have tea and talk about sign language.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat",
+        "sign"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "Let's discuss sign language over tea.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "tea",
+        "chat",
+        "sign"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "tea"
+    },
+    {
+      "query": "下午一起喝拿铁聊聊近况吧。",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab a latte in the afternoon and catch up.",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's catch up over a latte in the afternoon.",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "milk",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "一起喝冰咖啡聊聊近况吧。",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "ice",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's catch up over iced coffee.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "ice",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab an iced coffee and catch up.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "ice",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "今晚一起吃面聊聊吧。",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "evening",
+        "we",
+        "together",
+        "eat",
+        "noodles",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's get noodles tonight and chat.",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "evening",
+        "we",
+        "together",
+        "eat",
+        "noodles",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab ramen tonight and talk.",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "evening",
+        "we",
+        "together",
+        "eat",
+        "noodles",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "我们可以一起喝杯咖啡聊聊近况吗？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Can we get coffee and catch up?",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Could we catch up over coffee?",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "checkCSL",
+      "kind": "polar",
+      "meaning": "coffee"
+    },
+    {
+      "query": "下午一起喝杯咖啡吧。",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab a coffee in the afternoon.",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's get coffee in the afternoon.",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "In the afternoon, let's go for coffee.",
+      "lang": "csl",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "coffee"
+    },
+    {
+      "query": "一起喝杯咖啡聊聊周末吧。",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "weekend"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's grab coffee and talk about the weekend.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "weekend"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "Let's discuss the weekend over coffee.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "weekend"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "plain",
+      "meaning": "coffee"
+    },
+    {
+      "query": "现在一起吃点东西聊聊近况吧。",
+      "lang": "csl",
+      "ids": [
+        "now",
+        "we",
+        "together",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab a bite now and catch up.",
+      "lang": "csl",
+      "ids": [
+        "now",
+        "we",
+        "together",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's catch up over a bite right now.",
+      "lang": "csl",
+      "ids": [
+        "now",
+        "we",
+        "together",
+        "eat",
+        "chat",
+        "recent"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "明天一起吃早饭聊聊天吧。",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "morning",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's grab breakfast tomorrow and chat.",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "morning",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    },
+    {
+      "query": "Let's chat over breakfast tomorrow.",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "morning",
+        "eat",
+        "chat"
+      ],
+      "spelling": false,
+      "cue": "other",
+      "kind": "time",
+      "meaning": "meal"
+    }
+  ]
+}

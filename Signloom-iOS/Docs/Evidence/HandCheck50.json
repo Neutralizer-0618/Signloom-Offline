@@ -1,0 +1,10 @@
+{
+  "signs": 32,
+  "frames": 288,
+  "passed": 288,
+  "issues": [],
+  "minOpaquePixels": 2603,
+  "topEdge": 18,
+  "sideEdge": 32,
+  "pageErrors": []
+}

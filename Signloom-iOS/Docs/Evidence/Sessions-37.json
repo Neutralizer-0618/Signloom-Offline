@@ -1,0 +1,52 @@
+{
+  "reg2": {
+    "device": "iPhone 18 Pro",
+    "os": "27.3",
+    "platform": "iOS Simulator",
+    "duration": 760.63,
+    "result": "Failed",
+    "passedTests": 71,
+    "failedTests": 1,
+    "skippedTests": 0,
+    "warnings": 0,
+    "unsuccessfulCases": [
+      "FlowTests/testFoodLoop"
+    ]
+  },
+  "retry": {
+    "device": "iPhone 18 Pro",
+    "os": "27.3",
+    "platform": "iOS Simulator",
+    "duration": 38.39,
+    "result": "Passed",
+    "passedTests": 2,
+    "failedTests": 0,
+    "skippedTests": 0,
+    "warnings": 0,
+    "unsuccessfulCases": []
+  },
+  "older": {
+    "device": "iPhone 17e",
+    "os": "26.5",
+    "platform": "iOS Simulator",
+    "duration": 95.94,
+    "result": "Passed",
+    "passedTests": 5,
+    "failedTests": 0,
+    "skippedTests": 0,
+    "warnings": 0,
+    "unsuccessfulCases": []
+  },
+  "vis": {
+    "device": "iPhone 17e",
+    "os": "26.5",
+    "platform": "iOS Simulator",
+    "duration": 19.89,
+    "result": "Passed",
+    "passedTests": 1,
+    "failedTests": 0,
+    "skippedTests": 0,
+    "warnings": 0,
+    "unsuccessfulCases": []
+  }
+}

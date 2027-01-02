@@ -1,0 +1,1130 @@
+{
+  "checks": [
+    {
+      "id": "sample.0",
+      "lang": "asl",
+      "zh": "你好",
+      "en": "Hello",
+      "spelling": false,
+      "signs": [
+        "hello"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "sample.1",
+      "lang": "asl",
+      "zh": "早上好",
+      "en": "Good morning",
+      "spelling": false,
+      "signs": [
+        "good",
+        "morning"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "sample.2",
+      "lang": "asl",
+      "zh": "你好吗",
+      "en": "How are you?",
+      "spelling": false,
+      "signs": [
+        "you",
+        "how"
+      ],
+      "zhCue": "greeting",
+      "enCue": "greeting"
+    },
+    {
+      "id": "sample.4",
+      "lang": "asl",
+      "zh": "谢谢你",
+      "en": "Thank you",
+      "spelling": false,
+      "signs": [
+        "thanks"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "sample.8",
+      "lang": "asl",
+      "zh": "你叫什么名字",
+      "en": "What is your name?",
+      "spelling": false,
+      "signs": [
+        "you",
+        "name",
+        "what"
+      ],
+      "zhCue": "wh",
+      "enCue": "wh"
+    },
+    {
+      "id": "sample.16",
+      "lang": "asl",
+      "zh": "我想学手语",
+      "en": "I want to learn sign language",
+      "spelling": false,
+      "signs": [
+        "me",
+        "want",
+        "learn",
+        "sign"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "sample.19",
+      "lang": "asl",
+      "zh": "我不懂",
+      "en": "I do not understand",
+      "spelling": false,
+      "signs": [
+        "me",
+        "not",
+        "understand"
+      ],
+      "zhCue": "no",
+      "enCue": "no"
+    },
+    {
+      "id": "sample.21",
+      "lang": "asl",
+      "zh": "请再说一遍",
+      "en": "Please say it again",
+      "spelling": false,
+      "signs": [
+        "please",
+        "again"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "sample.24",
+      "lang": "asl",
+      "zh": "洗手间在哪里",
+      "en": "Where is the bathroom?",
+      "spelling": false,
+      "signs": [
+        "toilet",
+        "where"
+      ],
+      "zhCue": "wh",
+      "enCue": "wh"
+    },
+    {
+      "id": "sample.27",
+      "lang": "asl",
+      "zh": "我想喝水",
+      "en": "I want to drink water",
+      "spelling": false,
+      "signs": [
+        "me",
+        "want",
+        "drink",
+        "water"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "turn.16",
+      "lang": "asl",
+      "zh": "你想用手语交流吗？",
+      "en": "Would you like to sign?",
+      "spelling": false,
+      "signs": [
+        "you",
+        "want",
+        "sign",
+        "communicate"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.18",
+      "lang": "asl",
+      "zh": "你可以打字吗？",
+      "en": "Can you type?",
+      "spelling": false,
+      "signs": [
+        "you",
+        "can",
+        "type"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.22",
+      "lang": "asl",
+      "zh": "你看懂了吗？",
+      "en": "Did you understand that?",
+      "spelling": false,
+      "signs": [
+        "you",
+        "understand"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.23",
+      "lang": "asl",
+      "zh": "我没看懂，请再打一次。",
+      "en": "I didn't catch that. Please sign it again.",
+      "spelling": false,
+      "signs": [
+        "me",
+        "not",
+        "understand",
+        "please",
+        "again"
+      ],
+      "zhCue": "split",
+      "enCue": "split"
+    },
+    {
+      "id": "turn.24",
+      "lang": "asl",
+      "zh": "请慢一点，可以吗？",
+      "en": "Could you slow down a bit?",
+      "spelling": false,
+      "signs": [
+        "please",
+        "slow",
+        "little",
+        "can"
+      ],
+      "zhCue": "check",
+      "enCue": "check"
+    },
+    {
+      "id": "turn.30",
+      "lang": "asl",
+      "zh": "你能教我手语吗？",
+      "en": "Can you teach me sign language?",
+      "spelling": false,
+      "signs": [
+        "you",
+        "can",
+        "teach",
+        "me",
+        "sign"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.54",
+      "lang": "asl",
+      "zh": "你今天开心吗？",
+      "en": "Are you happy today?",
+      "spelling": false,
+      "signs": [
+        "today",
+        "you",
+        "happy"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.68",
+      "lang": "asl",
+      "zh": "今天晚上一起吃饭吗？",
+      "en": "Shall we have dinner together tonight?",
+      "spelling": false,
+      "signs": [
+        "today",
+        "night",
+        "together",
+        "eat"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.74",
+      "lang": "asl",
+      "zh": "我们在哪里见？",
+      "en": "Where should we meet?",
+      "spelling": false,
+      "signs": [
+        "we",
+        "meet",
+        "where"
+      ],
+      "zhCue": "wh",
+      "enCue": "wh"
+    },
+    {
+      "id": "turn.80",
+      "lang": "asl",
+      "zh": "你想喝奶茶吗？",
+      "en": "Want some milk tea?",
+      "spelling": false,
+      "signs": [
+        "you",
+        "want",
+        "drink",
+        "milk",
+        "tea"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.88",
+      "lang": "asl",
+      "zh": "要不要一起吃火锅？",
+      "en": "Want to have hot pot together?",
+      "spelling": true,
+      "signs": [
+        "want",
+        "together",
+        "eat",
+        "@H",
+        "@O",
+        "@T",
+        "@P",
+        "@O",
+        "@T"
+      ],
+      "zhCue": "partial",
+      "enCue": "partial"
+    },
+    {
+      "id": "turn.90",
+      "lang": "asl",
+      "zh": "你能吃辣吗？",
+      "en": "Can you eat spicy food?",
+      "spelling": false,
+      "signs": [
+        "you",
+        "can",
+        "eat",
+        "spicy"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.102",
+      "lang": "asl",
+      "zh": "奶茶要加糖吗？",
+      "en": "Would you like sugar in your milk tea?",
+      "spelling": false,
+      "signs": [
+        "milk",
+        "tea",
+        "want",
+        "sugar"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.110",
+      "lang": "asl",
+      "zh": "多少钱？",
+      "en": "How much is it?",
+      "spelling": false,
+      "signs": [
+        "howMuch"
+      ],
+      "zhCue": "wh",
+      "enCue": "wh"
+    },
+    {
+      "id": "turn.116",
+      "lang": "asl",
+      "zh": "地铁站在哪里？",
+      "en": "Where is the subway station?",
+      "spelling": true,
+      "signs": [
+        "subway",
+        "@S",
+        "@T",
+        "@A",
+        "@T",
+        "@I",
+        "@O",
+        "@N",
+        "where"
+      ],
+      "zhCue": "partial",
+      "enCue": "partial"
+    },
+    {
+      "id": "turn.128",
+      "lang": "asl",
+      "zh": "到家给我发个消息，好吗？",
+      "en": "Will you text me when you get home?",
+      "spelling": false,
+      "signs": [
+        "arrive",
+        "home",
+        "textMessage",
+        "me",
+        "good"
+      ],
+      "zhCue": "split",
+      "enCue": "split"
+    },
+    {
+      "id": "turn.136",
+      "lang": "asl",
+      "zh": "周末一起去买菜吗？",
+      "en": "Shall we shop for groceries this weekend?",
+      "spelling": false,
+      "signs": [
+        "weekend",
+        "together",
+        "go",
+        "buy",
+        "vegetable"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.152",
+      "lang": "asl",
+      "zh": "你喜欢这件衣服吗？",
+      "en": "Do you like this piece of clothing?",
+      "spelling": false,
+      "signs": [
+        "you",
+        "like",
+        "this",
+        "clothes"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "turn.168",
+      "lang": "asl",
+      "zh": "我的钥匙在哪里？",
+      "en": "Where are my keys?",
+      "spelling": false,
+      "signs": [
+        "my",
+        "key",
+        "where"
+      ],
+      "zhCue": "wh",
+      "enCue": "wh"
+    },
+    {
+      "id": "turn.178",
+      "lang": "asl",
+      "zh": "你吃早饭了吗？",
+      "en": "Have you had breakfast?",
+      "spelling": false,
+      "signs": [
+        "you",
+        "eat",
+        "morning",
+        "finish"
+      ],
+      "zhCue": "raise",
+      "enCue": "raise"
+    },
+    {
+      "id": "sample.0",
+      "lang": "csl",
+      "zh": "你好",
+      "en": "Hello",
+      "spelling": false,
+      "signs": [
+        "cn:hello"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "sample.1",
+      "lang": "csl",
+      "zh": "早上好",
+      "en": "Good morning",
+      "spelling": false,
+      "signs": [
+        "cn:morning",
+        "cn:good"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "sample.2",
+      "lang": "csl",
+      "zh": "你好吗",
+      "en": "How are you?",
+      "spelling": false,
+      "signs": [
+        "cn:you",
+        "cn:good"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    },
+    {
+      "id": "sample.4",
+      "lang": "csl",
+      "zh": "谢谢你",
+      "en": "Thank you",
+      "spelling": false,
+      "signs": [
+        "cn:thanks"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "sample.8",
+      "lang": "csl",
+      "zh": "你叫什么名字",
+      "en": "What is your name?",
+      "spelling": false,
+      "signs": [
+        "cn:you",
+        "cn:name",
+        "cn:what"
+      ],
+      "zhCue": "cslWh",
+      "enCue": "cslWh"
+    },
+    {
+      "id": "sample.16",
+      "lang": "csl",
+      "zh": "我想学手语",
+      "en": "I want to learn sign language",
+      "spelling": false,
+      "signs": [
+        "cn:me",
+        "cn:want",
+        "cn:learn",
+        "cn:sign"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "sample.19",
+      "lang": "csl",
+      "zh": "我不懂",
+      "en": "I do not understand",
+      "spelling": false,
+      "signs": [
+        "cn:me",
+        "cn:dontUnderstand"
+      ],
+      "zhCue": "cslNo",
+      "enCue": "cslNo"
+    },
+    {
+      "id": "sample.21",
+      "lang": "csl",
+      "zh": "请再说一遍",
+      "en": "Please say it again",
+      "spelling": false,
+      "signs": [
+        "cn:please",
+        "cn:repeat"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "sample.24",
+      "lang": "csl",
+      "zh": "洗手间在哪里",
+      "en": "Where is the bathroom?",
+      "spelling": false,
+      "signs": [
+        "cn:toilet",
+        "cn:where"
+      ],
+      "zhCue": "cslWh",
+      "enCue": "cslWh"
+    },
+    {
+      "id": "sample.27",
+      "lang": "csl",
+      "zh": "我想喝水",
+      "en": "I want to drink water",
+      "spelling": false,
+      "signs": [
+        "cn:me",
+        "cn:want",
+        "cn:drink",
+        "cn:water"
+      ],
+      "zhCue": "other",
+      "enCue": "other"
+    },
+    {
+      "id": "turn.16",
+      "lang": "csl",
+      "zh": "你想用手语交流吗？",
+      "en": "Would you like to sign?",
+      "spelling": false,
+      "signs": [
+        "cn:you",
+        "cn:want",
+        "cn:sign",
+        "cn:chat"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    },
+    {
+      "id": "turn.18",
+      "lang": "csl",
+      "zh": "你可以打字吗？",
+      "en": "Can you type?",
+      "spelling": true,
+      "signs": [
+        "cn:you",
+        "cn:can",
+        "cn:@D",
+        "cn:@A",
+        "cn:@Z",
+        "cn:@I"
+      ],
+      "zhCue": "partial",
+      "enCue": "partial"
+    },
+    {
+      "id": "turn.22",
+      "lang": "csl",
+      "zh": "你看懂了吗？",
+      "en": "Did you understand that?",
+      "spelling": false,
+      "signs": [
+        "cn:you",
+        "cn:understand"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    },
+    {
+      "id": "turn.23",
+      "lang": "csl",
+      "zh": "我没看懂，请再打一次。",
+      "en": "I didn't catch that. Please sign it again.",
+      "spelling": false,
+      "signs": [
+        "cn:me",
+        "cn:dontUnderstand",
+        "cn:please",
+        "cn:repeat"
+      ],
+      "zhCue": "split",
+      "enCue": "split"
+    },
+    {
+      "id": "turn.24",
+      "lang": "csl",
+      "zh": "请慢一点，可以吗？",
+      "en": "Could you slow down a bit?",
+      "spelling": false,
+      "signs": [
+        "cn:please",
+        "cn:slow",
+        "cn:little",
+        "cn:can"
+      ],
+      "zhCue": "check",
+      "enCue": "check"
+    },
+    {
+      "id": "turn.30",
+      "lang": "csl",
+      "zh": "你能教我手语吗？",
+      "en": "Can you teach me sign language?",
+      "spelling": false,
+      "signs": [
+        "cn:you",
+        "cn:can",
+        "cn:teach",
+        "cn:me",
+        "cn:sign"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    },
+    {
+      "id": "turn.54",
+      "lang": "csl",
+      "zh": "你今天开心吗？",
+      "en": "Are you happy today?",
+      "spelling": false,
+      "signs": [
+        "cn:today",
+        "cn:you",
+        "cn:happy"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    },
+    {
+      "id": "turn.68",
+      "lang": "csl",
+      "zh": "今天晚上一起吃饭吗？",
+      "en": "Shall we have dinner together tonight?",
+      "spelling": false,
+      "signs": [
+        "cn:today",
+        "cn:evening",
+        "cn:together",
+        "cn:eat"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    },
+    {
+      "id": "turn.74",
+      "lang": "csl",
+      "zh": "我们在哪里见？",
+      "en": "Where should we meet?",
+      "spelling": false,
+      "signs": [
+        "cn:we",
+        "cn:where",
+        "cn:meetOnce"
+      ],
+      "zhCue": "cslWh",
+      "enCue": "cslWh"
+    },
+    {
+      "id": "turn.80",
+      "lang": "csl",
+      "zh": "你想喝奶茶吗？",
+      "en": "Want some milk tea?",
+      "spelling": false,
+      "signs": [
+        "cn:you",
+        "cn:want",
+        "cn:drink",
+        "cn:milk",
+        "cn:tea"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    },
+    {
+      "id": "turn.88",
+      "lang": "csl",
+      "zh": "要不要一起吃火锅？",
+      "en": "Want to have hot pot together?",
+      "spelling": true,
+      "signs": [
+        "cn:want",
+        "cn:together",
+        "cn:eat",
+        "cn:@H",
+        "cn:@U",
+        "cn:@O",
+        "cn:@G",
+        "cn:@U",
+        "cn:@O"
+      ],
+      "zhCue": "partial",
+      "enCue": "partial"
+    },
+    {
+      "id": "turn.90",
+      "lang": "csl",
+      "zh": "你能吃辣吗？",
+      "en": "Can you eat spicy food?",
+      "spelling": false,
+      "signs": [
+        "cn:you",
+        "cn:can",
+        "cn:eat",
+        "cn:spicy"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    },
+    {
+      "id": "turn.102",
+      "lang": "csl",
+      "zh": "奶茶要加糖吗？",
+      "en": "Would you like sugar in your milk tea?",
+      "spelling": false,
+      "signs": [
+        "cn:milk",
+        "cn:tea",
+        "cn:want",
+        "cn:sweet"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    },
+    {
+      "id": "turn.110",
+      "lang": "csl",
+      "zh": "多少钱？",
+      "en": "How much is it?",
+      "spelling": false,
+      "signs": [
+        "cn:howMany",
+        "cn:money"
+      ],
+      "zhCue": "cslWh",
+      "enCue": "cslWh"
+    },
+    {
+      "id": "turn.116",
+      "lang": "csl",
+      "zh": "地铁站在哪里？",
+      "en": "Where is the subway station?",
+      "spelling": false,
+      "signs": [
+        "cn:subway",
+        "cn:station",
+        "cn:where"
+      ],
+      "zhCue": "cslWh",
+      "enCue": "cslWh"
+    },
+    {
+      "id": "turn.128",
+      "lang": "csl",
+      "zh": "到家给我发个消息，好吗？",
+      "en": "Will you text me when you get home?",
+      "spelling": false,
+      "signs": [
+        "cn:arrive",
+        "cn:home",
+        "cn:textMessage",
+        "cn:me",
+        "cn:good"
+      ],
+      "zhCue": "split",
+      "enCue": "split"
+    },
+    {
+      "id": "turn.136",
+      "lang": "csl",
+      "zh": "周末一起去买菜吗？",
+      "en": "Shall we shop for groceries this weekend?",
+      "spelling": true,
+      "signs": [
+        "cn:weekend",
+        "cn:together",
+        "cn:go",
+        "cn:buy",
+        "cn:@SH",
+        "cn:@U",
+        "cn:@C",
+        "cn:@A",
+        "cn:@I"
+      ],
+      "zhCue": "partial",
+      "enCue": "partial"
+    },
+    {
+      "id": "turn.152",
+      "lang": "csl",
+      "zh": "你喜欢这件衣服吗？",
+      "en": "Do you like this piece of clothing?",
+      "spelling": false,
+      "signs": [
+        "cn:you",
+        "cn:like",
+        "cn:clothes"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    },
+    {
+      "id": "turn.168",
+      "lang": "csl",
+      "zh": "我的钥匙在哪里？",
+      "en": "Where are my keys?",
+      "spelling": true,
+      "signs": [
+        "cn:me",
+        "cn:@Y",
+        "cn:@A",
+        "cn:@O",
+        "cn:@SH",
+        "cn:@I",
+        "cn:where"
+      ],
+      "zhCue": "partial",
+      "enCue": "partial"
+    },
+    {
+      "id": "turn.178",
+      "lang": "csl",
+      "zh": "你吃早饭了吗？",
+      "en": "Have you had breakfast?",
+      "spelling": false,
+      "signs": [
+        "cn:morning",
+        "cn:you",
+        "cn:eat"
+      ],
+      "zhCue": "checkCSL",
+      "enCue": "checkCSL"
+    }
+  ],
+  "extras": [
+    {
+      "lang": "asl",
+      "query": "我中午想吃汉堡",
+      "ids": [
+        "me",
+        "noon",
+        "want",
+        "eat",
+        "hamburger"
+      ],
+      "unknown": [],
+      "spelling": false,
+      "whole": true,
+      "available": true,
+      "cue": "other"
+    },
+    {
+      "lang": "asl",
+      "query": "明天中午我想吃汉堡，晚上我想吃咖喱猪排饭",
+      "ids": [
+        "tomorrow",
+        "noon",
+        "me",
+        "want",
+        "eat",
+        "hamburger",
+        "night",
+        "me",
+        "want",
+        "eat",
+        "@C",
+        "@U",
+        "@R",
+        "@R",
+        "@Y",
+        "pig",
+        "meat",
+        "@C",
+        "@U",
+        "@T",
+        "@L",
+        "@E",
+        "@T",
+        "rice"
+      ],
+      "unknown": [],
+      "spelling": true,
+      "whole": true,
+      "available": true,
+      "cue": "split"
+    },
+    {
+      "lang": "asl",
+      "query": "咖喱猪排饭",
+      "ids": [
+        "@C",
+        "@U",
+        "@R",
+        "@R",
+        "@Y",
+        "pig",
+        "meat",
+        "@C",
+        "@U",
+        "@T",
+        "@L",
+        "@E",
+        "@T",
+        "rice"
+      ],
+      "unknown": [],
+      "spelling": true,
+      "whole": true,
+      "available": true,
+      "cue": "partial"
+    },
+    {
+      "lang": "asl",
+      "query": "Hello, my name is Alex.",
+      "ids": [
+        "hello",
+        "my",
+        "name",
+        "@A",
+        "@L",
+        "@E",
+        "@X"
+      ],
+      "unknown": [],
+      "spelling": true,
+      "whole": true,
+      "available": true,
+      "cue": "split"
+    },
+    {
+      "lang": "asl",
+      "query": "Gate B12 at 4:30?",
+      "ids": [
+        "@G",
+        "@A",
+        "@T",
+        "@E",
+        "@B",
+        "digit1",
+        "digit2",
+        "@A",
+        "@T",
+        "digit4",
+        "",
+        "digit3",
+        "digit0"
+      ],
+      "unknown": [
+        ":"
+      ],
+      "spelling": true,
+      "whole": false,
+      "available": true,
+      "cue": "partial"
+    },
+    {
+      "lang": "csl",
+      "query": "我中午想吃汉堡",
+      "ids": [
+        "cn:me",
+        "cn:noon",
+        "cn:want",
+        "cn:eat",
+        "cn:@H",
+        "cn:@A",
+        "cn:@N",
+        "cn:@B",
+        "cn:@A",
+        "cn:@O"
+      ],
+      "unknown": [],
+      "spelling": true,
+      "whole": true,
+      "available": true,
+      "cue": "partial"
+    },
+    {
+      "lang": "csl",
+      "query": "明天中午我想吃汉堡，晚上我想吃咖喱猪排饭",
+      "ids": [
+        "cn:tomorrow",
+        "cn:noon",
+        "cn:me",
+        "cn:want",
+        "cn:eat",
+        "cn:@H",
+        "cn:@A",
+        "cn:@N",
+        "cn:@B",
+        "cn:@A",
+        "cn:@O",
+        "cn:evening",
+        "cn:me",
+        "cn:want",
+        "cn:eat",
+        "cn:@G",
+        "cn:@A",
+        "cn:@L",
+        "cn:@I",
+        "cn:@ZH",
+        "cn:@U",
+        "cn:@P",
+        "cn:@A",
+        "cn:@I",
+        "cn:rice"
+      ],
+      "unknown": [],
+      "spelling": true,
+      "whole": true,
+      "available": true,
+      "cue": "split"
+    },
+    {
+      "lang": "csl",
+      "query": "咖喱猪排饭",
+      "ids": [
+        "cn:@G",
+        "cn:@A",
+        "cn:@L",
+        "cn:@I",
+        "cn:@ZH",
+        "cn:@U",
+        "cn:@P",
+        "cn:@A",
+        "cn:@I",
+        "cn:rice"
+      ],
+      "unknown": [],
+      "spelling": true,
+      "whole": true,
+      "available": true,
+      "cue": "partial"
+    },
+    {
+      "lang": "csl",
+      "query": "Hello, my name is Alex.",
+      "ids": [
+        "cn:hello",
+        "cn:me",
+        "cn:name",
+        "cn:@A",
+        "cn:@L",
+        "cn:@E",
+        "cn:@X"
+      ],
+      "unknown": [],
+      "spelling": true,
+      "whole": true,
+      "available": true,
+      "cue": "split"
+    },
+    {
+      "lang": "csl",
+      "query": "Gate B12 at 4:30?",
+      "ids": [
+        "cn:@G",
+        "cn:@A",
+        "cn:@T",
+        "cn:@E",
+        "cn:@B",
+        "cn:digit1",
+        "cn:digit2",
+        "cn:@A",
+        "cn:@T",
+        "cn:digit4",
+        "",
+        "cn:digit3",
+        "cn:digit0"
+      ],
+      "unknown": [
+        ":"
+      ],
+      "spelling": true,
+      "whole": false,
+      "available": true,
+      "cue": "partial"
+    }
+  ]
+}

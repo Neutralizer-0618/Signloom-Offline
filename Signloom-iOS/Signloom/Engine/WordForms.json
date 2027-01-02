@@ -1,0 +1,4232 @@
+{
+  "sign.hello": [
+    "哈喽",
+    "哈囉",
+    "哈啰",
+    "哈罗",
+    "你好呀",
+    "你好啊",
+    "你好哇",
+    "您好啊",
+    "您好呀",
+    "hi there",
+    "hiya",
+    "howdy"
+  ],
+  "sign.cn:hello": [
+    "哈喽",
+    "哈囉",
+    "哈啰",
+    "哈罗",
+    "你好呀",
+    "你好啊",
+    "你好哇",
+    "您好啊",
+    "您好呀",
+    "hi there",
+    "hiya",
+    "howdy"
+  ],
+  "sign.thanks": [
+    "多谢",
+    "多謝",
+    "谢啦",
+    "謝啦",
+    "谢了",
+    "謝了",
+    "谢谢啦",
+    "謝謝啦",
+    "谢谢啊",
+    "感谢啦",
+    "感谢你",
+    "感謝你",
+    "謝謝你",
+    "谢谢您",
+    "謝謝您",
+    "谢谢喽",
+    "謝謝囉"
+  ],
+  "sign.cn:thanks": [
+    "多谢",
+    "多謝",
+    "谢啦",
+    "謝啦",
+    "谢了",
+    "謝了",
+    "谢谢啦",
+    "謝謝啦",
+    "谢谢啊",
+    "感谢啦",
+    "感谢你",
+    "感謝你",
+    "謝謝你",
+    "谢谢您",
+    "謝謝您",
+    "谢谢喽",
+    "謝謝囉"
+  ],
+  "sign.sorry": [
+    "不好意思",
+    "过意不去",
+    "過意不去",
+    "抱歉啊",
+    "抱歉啦",
+    "对不住",
+    "對不住",
+    "对不起啊",
+    "對不起啊",
+    "my apologies",
+    "i apologize",
+    "i apologise"
+  ],
+  "sign.cn:sorry": [
+    "不好意思",
+    "过意不去",
+    "過意不去",
+    "抱歉啊",
+    "抱歉啦",
+    "对不住",
+    "對不住",
+    "对不起啊",
+    "對不起啊",
+    "my apologies",
+    "i apologize",
+    "i apologise"
+  ],
+  "sign.goodbye": [
+    "拜拜啦",
+    "拜拜了",
+    "再见啦",
+    "再見啦",
+    "再会",
+    "再會",
+    "告辞",
+    "告辭",
+    "bye bye",
+    "bye-bye",
+    "good-bye",
+    "farewell"
+  ],
+  "sign.cn:goodbye": [
+    "拜拜啦",
+    "拜拜了",
+    "再见啦",
+    "再見啦",
+    "再会",
+    "再會",
+    "告辞",
+    "告辭",
+    "bye bye",
+    "bye-bye",
+    "good-bye",
+    "farewell"
+  ],
+  "sign.please": [
+    "拜托",
+    "拜託",
+    "pls",
+    "plz"
+  ],
+  "sign.cn:please": [
+    "拜托",
+    "拜託",
+    "pls",
+    "plz"
+  ],
+  "sign.yes": [
+    "是啊",
+    "是呀",
+    "yeah",
+    "yep",
+    "yup"
+  ],
+  "sign.noProblem": [
+    "没啥问题",
+    "没有问题",
+    "沒有問題",
+    "没问题的",
+    "沒問題的",
+    "没问题啊",
+    "沒問題啊",
+    "没问题呀",
+    "no problems",
+    "no problem at all"
+  ],
+  "sign.ily": [
+    "我爱你啊",
+    "我愛你啊",
+    "i luv you"
+  ],
+  "sign.chat": [
+    "聊一会",
+    "聊一會",
+    "聊一会儿",
+    "聊一會兒",
+    "聊会",
+    "聊會兒",
+    "聊聊天",
+    "聊个天",
+    "聊個天",
+    "聊天吧",
+    "闲聊一下",
+    "閒聊一下",
+    "聊几句",
+    "聊幾句",
+    "聊家常",
+    "唠嗑",
+    "嘮嗑",
+    "聊下天",
+    "聊一下天",
+    "have a chat",
+    "having a chat",
+    "had a chat",
+    "chatted",
+    "chats",
+    "have a conversation",
+    "having a conversation",
+    "chit chat",
+    "chitchat",
+    "唠唠嗑",
+    "聊会儿",
+    "聊一聊",
+    "聊两句"
+  ],
+  "sign.cn:chat": [
+    "聊一会",
+    "聊一會",
+    "聊一会儿",
+    "聊一會兒",
+    "聊会",
+    "聊會兒",
+    "聊聊天",
+    "聊个天",
+    "聊個天",
+    "聊天吧",
+    "闲聊一下",
+    "閒聊一下",
+    "聊几句",
+    "聊幾句",
+    "聊家常",
+    "唠嗑",
+    "嘮嗑",
+    "聊下天",
+    "聊一下天",
+    "have a chat",
+    "having a chat",
+    "had a chat",
+    "chatted",
+    "chats",
+    "have a conversation",
+    "having a conversation",
+    "chit chat",
+    "chitchat",
+    "唠唠嗑",
+    "聊会儿",
+    "聊一聊",
+    "聊两句"
+  ],
+  "sign.meet": [
+    "见个面",
+    "見個面",
+    "见一面",
+    "見一面",
+    "见一见",
+    "見一見",
+    "碰个面",
+    "碰個面",
+    "会面",
+    "會面",
+    "meet up",
+    "meeting up",
+    "met up",
+    "meets up"
+  ],
+  "sign.cn:meetOnce": [
+    "见个面",
+    "見個面",
+    "见一面",
+    "見一面",
+    "见一见",
+    "見一見",
+    "碰个面",
+    "碰個面",
+    "会面",
+    "會面",
+    "meet up",
+    "meeting up",
+    "met up",
+    "meets up"
+  ],
+  "sign.cn:meet": [
+    "互相认识",
+    "互相認識",
+    "认识一下",
+    "認識一下",
+    "结识",
+    "結識",
+    "become acquainted",
+    "碰个面",
+    "见一面",
+    "meet up"
+  ],
+  "sign.friend": [
+    "朋友们",
+    "朋友們",
+    "好友们",
+    "好友們",
+    "友人",
+    "friends"
+  ],
+  "sign.cn:friend": [
+    "朋友们",
+    "朋友們",
+    "好友们",
+    "好友們",
+    "友人",
+    "friends"
+  ],
+  "sign.family": [
+    "家人們",
+    "家中人",
+    "family members",
+    "family member"
+  ],
+  "sign.mother": [
+    "老妈",
+    "老媽",
+    "妈咪",
+    "媽咪",
+    "阿妈",
+    "阿媽",
+    "mommy",
+    "mummy",
+    "mama",
+    "momma"
+  ],
+  "sign.cn:mother": [
+    "老妈",
+    "老媽",
+    "妈咪",
+    "媽咪",
+    "阿妈",
+    "阿媽",
+    "mommy",
+    "mummy",
+    "mama",
+    "momma"
+  ],
+  "sign.father": [
+    "老爸",
+    "爹地",
+    "老爹",
+    "爹爹",
+    "阿爸",
+    "daddy",
+    "papa",
+    "pappa"
+  ],
+  "sign.cn:father": [
+    "老爸",
+    "爹地",
+    "老爹",
+    "爹爹",
+    "阿爸",
+    "daddy",
+    "papa",
+    "pappa"
+  ],
+  "sign.name": [
+    "姓名",
+    "名儿",
+    "名兒",
+    "names"
+  ],
+  "sign.cn:name": [
+    "姓名",
+    "名儿",
+    "名兒",
+    "names"
+  ],
+  "sign.we": [
+    "咱們"
+  ],
+  "sign.cn:we": [
+    "咱們"
+  ],
+  "sign.they": [
+    "它們"
+  ],
+  "sign.cn:they": [
+    "它們"
+  ],
+  "sign.this": [
+    "这一个",
+    "這一個"
+  ],
+  "sign.together": [
+    "一塊兒",
+    "一齐",
+    "一齊",
+    "all together"
+  ],
+  "sign.cn:together": [
+    "一塊兒",
+    "一齐",
+    "一齊",
+    "all together"
+  ],
+  "sign.party": [
+    "聚一下",
+    "聚個會",
+    "聚个会",
+    "聚聚",
+    "get-together",
+    "get-togethers",
+    "parties"
+  ],
+  "sign.cn:party": [
+    "聚一下",
+    "聚個會",
+    "聚个会",
+    "聚聚",
+    "get-together",
+    "get-togethers",
+    "parties"
+  ],
+  "sign.birthday": [
+    "生辰"
+  ],
+  "sign.cn:birthday": [
+    "生辰"
+  ],
+  "sign.cn:contact": [
+    "联络一下",
+    "聯絡一下",
+    "联系一下",
+    "聯繫一下",
+    "联系联系",
+    "聯繫聯繫",
+    "保持联络",
+    "保持聯絡",
+    "get in touch",
+    "stay in contact",
+    "keep in contact"
+  ],
+  "sign.addContact": [
+    "add contact",
+    "add as a contact"
+  ],
+  "sign.call": [
+    "打个电话",
+    "打個電話",
+    "打一下电话",
+    "打一下電話",
+    "拨打电话",
+    "撥打電話",
+    "打一通电话",
+    "打一通電話",
+    "make a call",
+    "making a phone call",
+    "made a phone call",
+    "make phone calls",
+    "making phone calls",
+    "call on the phone"
+  ],
+  "sign.cn:phone": [
+    "打个电话",
+    "打個電話",
+    "打一下电话",
+    "打一下電話",
+    "拨打电话",
+    "撥打電話",
+    "打一通电话",
+    "打一通電話",
+    "make a call",
+    "making a phone call",
+    "made a phone call",
+    "make phone calls",
+    "making phone calls",
+    "call on the phone"
+  ],
+  "sign.cn:mobile": [
+    "移动电话",
+    "移動電話",
+    "行动电话",
+    "行動電話",
+    "流动电话",
+    "流動電話",
+    "cell phones",
+    "mobile phones",
+    "cellphones",
+    "cellular phone",
+    "cellular phones"
+  ],
+  "sign.textMessage": [
+    "发条短信",
+    "發條短信",
+    "发条消息",
+    "發條消息",
+    "发个信息",
+    "發個信息",
+    "发个讯息",
+    "發個訊息",
+    "发讯息",
+    "發訊息",
+    "發個短信",
+    "发送短信",
+    "發送短信",
+    "发送消息",
+    "發送消息",
+    "发送信息",
+    "發送信息",
+    "传简讯",
+    "傳簡訊",
+    "发消息",
+    "發消息",
+    "发信息",
+    "發信息",
+    "send a text message",
+    "send text messages",
+    "send texts",
+    "sending a text",
+    "sending a text message",
+    "sent a text",
+    "sent a text message",
+    "texted",
+    "text messages"
+  ],
+  "sign.cn:textMessage": [
+    "发条短信",
+    "發條短信",
+    "发条消息",
+    "發條消息",
+    "发个信息",
+    "發個信息",
+    "发个讯息",
+    "發個訊息",
+    "发讯息",
+    "發訊息",
+    "發個短信",
+    "发送短信",
+    "發送短信",
+    "发送消息",
+    "發送消息",
+    "发送信息",
+    "發送信息",
+    "传简讯",
+    "傳簡訊",
+    "发消息",
+    "發消息",
+    "发信息",
+    "發信息",
+    "send a text message",
+    "send text messages",
+    "send texts",
+    "sending a text",
+    "sending a text message",
+    "sent a text",
+    "sent a text message",
+    "texted",
+    "text messages"
+  ],
+  "sign.communicate": [
+    "沟通一下",
+    "溝通一下",
+    "交流一下",
+    "沟通交流",
+    "溝通交流",
+    "交流交流",
+    "communicated"
+  ],
+  "sign.interpreter": [
+    "手语口译员",
+    "手語口譯員",
+    "手语翻译人员",
+    "手語翻譯人員",
+    "口译人员",
+    "口譯人員",
+    "sign language interpreters",
+    "asl interpreters",
+    "sign interpreter",
+    "sign interpreters"
+  ],
+  "sign.spell": [
+    "手指拼寫",
+    "用指拼",
+    "用手指拼",
+    "指拼一下",
+    "指拼出来",
+    "指拼出來",
+    "finger-spell",
+    "finger-spelling",
+    "fingerspelled",
+    "fingerspelt",
+    "finger spelled",
+    "fingerspells",
+    "finger spell it",
+    "spell it out"
+  ],
+  "sign.hearing": [
+    "健听者",
+    "健聽者",
+    "健听人士",
+    "健聽人士",
+    "hearing persons"
+  ],
+  "sign.hoh": [
+    "重听人士",
+    "重聽人士",
+    "hard of hearing person",
+    "hard of hearing people"
+  ],
+  "sign.deaf": [
+    "聋人",
+    "聾人",
+    "聋人士",
+    "聾人士",
+    "deaf people",
+    "deaf persons",
+    "deaf individual",
+    "deaf individuals"
+  ],
+  "sign.cn:deaf": [
+    "聋人",
+    "聾人",
+    "聋人士",
+    "聾人士",
+    "deaf people",
+    "deaf persons",
+    "deaf individual",
+    "deaf individuals"
+  ],
+  "sign.sign": [
+    "比手语",
+    "比手語",
+    "sign languages"
+  ],
+  "sign.cn:sign": [
+    "比手语",
+    "比手語",
+    "sign languages"
+  ],
+  "sign.speak": [
+    "說話",
+    "講話",
+    "开口说话",
+    "開口說話",
+    "spoken",
+    "talks",
+    "spoke",
+    "talking",
+    "speaking",
+    "speaks",
+    "talked"
+  ],
+  "sign.cn:speak": [
+    "說話",
+    "講話",
+    "开口说话",
+    "開口說話",
+    "spoken",
+    "talks",
+    "spoke",
+    "talking",
+    "speaking",
+    "speaks",
+    "talked"
+  ],
+  "sign.slow": [
+    "慢点儿",
+    "慢點兒",
+    "慢一些",
+    "慢一点儿",
+    "慢一點兒",
+    "放慢点",
+    "放慢一點",
+    "放慢一点",
+    "放慢速度",
+    "慢一点",
+    "慢點",
+    "慢点",
+    "慢一點",
+    "缓慢",
+    "緩慢",
+    "慢慢地",
+    "more slowly",
+    "slow down",
+    "slow it down"
+  ],
+  "sign.cn:slow": [
+    "慢点儿",
+    "慢點兒",
+    "慢一些",
+    "慢一点儿",
+    "慢一點兒",
+    "放慢点",
+    "放慢一點",
+    "放慢一点",
+    "放慢速度",
+    "慢一点",
+    "慢點",
+    "慢点",
+    "慢一點",
+    "缓慢",
+    "緩慢",
+    "慢慢地",
+    "more slowly",
+    "slow down",
+    "slow it down"
+  ],
+  "sign.again": [
+    "重复一下",
+    "重複一下",
+    "重复一次",
+    "重複一次",
+    "重复一遍",
+    "重複一遍",
+    "再说一遍",
+    "再說一遍",
+    "再讲一遍",
+    "再講一遍",
+    "再說一次",
+    "再演示一遍",
+    "再演示一次",
+    "再来一遍",
+    "再來一遍",
+    "再來一次",
+    "repeated",
+    "repeats",
+    "repeating",
+    "再一回",
+    "再来一回",
+    "再來一回",
+    "再次",
+    "once again",
+    "one more time",
+    "once more"
+  ],
+  "sign.cn:repeat": [
+    "重复一下",
+    "重複一下",
+    "重复一次",
+    "重複一次",
+    "重复一遍",
+    "重複一遍",
+    "再说一遍",
+    "再說一遍",
+    "再讲一遍",
+    "再講一遍",
+    "再說一次",
+    "再演示一遍",
+    "再演示一次",
+    "再来一遍",
+    "再來一遍",
+    "再來一次",
+    "repeated",
+    "repeats",
+    "repeating"
+  ],
+  "sign.cn:again": [
+    "再一回",
+    "再来一回",
+    "再來一回",
+    "再次",
+    "once again",
+    "one more time",
+    "once more"
+  ],
+  "sign.skilled": [
+    "娴熟",
+    "嫻熟",
+    "纯熟",
+    "純熟",
+    "熟练掌握",
+    "熟練掌握",
+    "adept"
+  ],
+  "sign.cn:skilled": [
+    "娴熟",
+    "嫻熟",
+    "纯熟",
+    "純熟",
+    "熟练掌握",
+    "熟練掌握",
+    "adept"
+  ],
+  "sign.know": [
+    "知晓",
+    "知曉"
+  ],
+  "sign.understand": [
+    "听明白",
+    "聽明白",
+    "明白了",
+    "听懂了",
+    "聽懂了",
+    "理解了",
+    "看明白",
+    "看懂",
+    "看得懂",
+    "看懂了",
+    "搞懂",
+    "搞明白",
+    "懂了",
+    "理解",
+    "听懂",
+    "聽懂",
+    "understands",
+    "understood",
+    "comprehend",
+    "comprehends",
+    "comprehended",
+    "comprehending"
+  ],
+  "sign.cn:understand": [
+    "听明白",
+    "聽明白",
+    "明白了",
+    "听懂了",
+    "聽懂了",
+    "理解了",
+    "看明白",
+    "看懂",
+    "看得懂",
+    "看懂了",
+    "搞懂",
+    "搞明白",
+    "懂了",
+    "理解",
+    "听懂",
+    "聽懂",
+    "understands",
+    "understood",
+    "comprehend",
+    "comprehends",
+    "comprehended",
+    "comprehending"
+  ],
+  "sign.cn:dontUnderstand": [
+    "没听懂",
+    "沒聽懂",
+    "没懂",
+    "沒懂",
+    "看不懂",
+    "不理解",
+    "没看懂",
+    "沒看懂",
+    "听不懂",
+    "聽不懂",
+    "搞不懂",
+    "弄不懂",
+    "don't get it",
+    "do not get it",
+    "didn't understand",
+    "did not understand"
+  ],
+  "sign.think": [
+    "thinks"
+  ],
+  "sign.cn:think": [
+    "thinks"
+  ],
+  "sign.help": [
+    "帮个忙",
+    "幫個忙",
+    "帮帮忙",
+    "幫幫忙",
+    "帮一下忙",
+    "幫一下忙",
+    "帮忙一下",
+    "幫忙一下",
+    "帮一下",
+    "幫一下",
+    "搭把手",
+    "搭一把手",
+    "帮一把",
+    "幫一把",
+    "协助",
+    "協助",
+    "lend a hand",
+    "lend a helping hand",
+    "assist",
+    "assistance",
+    "assisted",
+    "helped",
+    "helping",
+    "helps"
+  ],
+  "sign.cn:help": [
+    "帮个忙",
+    "幫個忙",
+    "帮帮忙",
+    "幫幫忙",
+    "帮一下忙",
+    "幫一下忙",
+    "帮忙一下",
+    "幫忙一下",
+    "帮一下",
+    "幫一下",
+    "搭把手",
+    "搭一把手",
+    "帮一把",
+    "幫一把",
+    "协助",
+    "協助",
+    "lend a hand",
+    "lend a helping hand",
+    "assist",
+    "assistance",
+    "assisted",
+    "helped",
+    "helping",
+    "helps"
+  ],
+  "sign.giveMe": [
+    "交给我",
+    "交給我",
+    "gave me",
+    "giving me"
+  ],
+  "sign.give": [
+    "递给你",
+    "遞給你",
+    "交给你",
+    "交給你",
+    "gave you",
+    "giving you"
+  ],
+  "sign.cn:give": [
+    "gave",
+    "gives"
+  ],
+  "sign.cn:tellMe": [
+    "告知我",
+    "让我知道",
+    "讓我知道",
+    "let me know",
+    "told me",
+    "telling me"
+  ],
+  "sign.cn:tell": [
+    "告诉一下",
+    "告訴一下",
+    "tells",
+    "told"
+  ],
+  "sign.stop": [
+    "停下来",
+    "停下來",
+    "停一停",
+    "停止一下",
+    "停下吧",
+    "停住"
+  ],
+  "sign.wait": [
+    "等一会",
+    "等一會",
+    "等一會兒",
+    "等一小会儿",
+    "等一小會兒",
+    "等一下子",
+    "稍等一会",
+    "稍等一會",
+    "稍等一会儿",
+    "稍等一會兒",
+    "稍候",
+    "稍等片刻",
+    "稍微等一下",
+    "等一阵",
+    "等候",
+    "等一下儿",
+    "wait a sec",
+    "wait a second",
+    "wait a bit",
+    "wait a little",
+    "wait a while",
+    "wait for a moment",
+    "hold on a moment",
+    "hang on a moment",
+    "waited",
+    "waits"
+  ],
+  "sign.cn:wait": [
+    "等一会",
+    "等一會",
+    "等一會兒",
+    "等一小会儿",
+    "等一小會兒",
+    "等一下子",
+    "稍等一会",
+    "稍等一會",
+    "稍等一会儿",
+    "稍等一會兒",
+    "稍候",
+    "稍等片刻",
+    "稍微等一下",
+    "等一阵",
+    "等候",
+    "等一下儿",
+    "wait a sec",
+    "wait a second",
+    "wait a bit",
+    "wait a little",
+    "wait a while",
+    "wait for a moment",
+    "hold on a moment",
+    "hang on a moment",
+    "waited",
+    "waits"
+  ],
+  "sign.see": [
+    "看到了",
+    "看到",
+    "看見了",
+    "sees",
+    "saw",
+    "seen"
+  ],
+  "sign.cn:look": [
+    "看到了",
+    "看到",
+    "看見了",
+    "sees",
+    "saw",
+    "seen",
+    "瞧瞧",
+    "瞧一瞧",
+    "瞧一下",
+    "看一眼",
+    "take a look",
+    "have a look",
+    "take a look at",
+    "have a look at",
+    "looking at"
+  ],
+  "sign.show": [
+    "示范一下",
+    "示範一下",
+    "演示一下",
+    "演示一遍",
+    "展示一下",
+    "demonstrated",
+    "demonstrates",
+    "demonstrating"
+  ],
+  "sign.explain": [
+    "说明一下",
+    "說明一下",
+    "解说",
+    "解說",
+    "解释解释",
+    "解釋解釋",
+    "explains",
+    "explanations"
+  ],
+  "sign.ask": [
+    "问个问题",
+    "問個問題",
+    "问一问",
+    "問一問",
+    "问下",
+    "問下",
+    "问一下",
+    "問一下",
+    "问问",
+    "問問",
+    "asks",
+    "asked"
+  ],
+  "sign.cn:ask": [
+    "问个问题",
+    "問個問題",
+    "问一问",
+    "問一問",
+    "问下",
+    "問下",
+    "问一下",
+    "問一下",
+    "问问",
+    "問問",
+    "asks",
+    "asked"
+  ],
+  "sign.remember": [
+    "记着",
+    "記著",
+    "记住了",
+    "記住了",
+    "remembers",
+    "recall",
+    "recalled",
+    "recalling"
+  ],
+  "sign.forget": [
+    "忘掉",
+    "忘掉了",
+    "忘啦",
+    "忘了呀",
+    "forgets",
+    "forgetting"
+  ],
+  "sign.cn:forget": [
+    "忘掉",
+    "忘掉了",
+    "忘啦",
+    "忘了呀",
+    "forgets",
+    "forgetting"
+  ],
+  "sign.clothes": [
+    "衣衫",
+    "apparel",
+    "garments",
+    "clothing items"
+  ],
+  "sign.cn:clothes": [
+    "衣衫",
+    "apparel",
+    "garments",
+    "clothing items"
+  ],
+  "sign.wear": [
+    "穿衣裳",
+    "穿上衣服",
+    "穿上衣裳",
+    "getting dressed",
+    "putting on clothes",
+    "putting clothes on",
+    "put clothes on",
+    "wore",
+    "wears"
+  ],
+  "sign.cn:wear": [
+    "穿衣裳",
+    "穿上衣服",
+    "穿上衣裳",
+    "getting dressed",
+    "putting on clothes",
+    "putting clothes on",
+    "put clothes on",
+    "wore",
+    "wears"
+  ],
+  "sign.shirt": [
+    "衬衫儿",
+    "恤衫"
+  ],
+  "sign.cn:shirt": [
+    "衬衫儿",
+    "恤衫"
+  ],
+  "sign.pants": [
+    "裤儿",
+    "褲兒"
+  ],
+  "sign.cn:pants": [
+    "裤儿",
+    "褲兒"
+  ],
+  "sign.skirt": [
+    "半身裙子"
+  ],
+  "sign.cn:skirt": [
+    "半身裙子"
+  ],
+  "sign.dress": [
+    "连身裙",
+    "連身裙"
+  ],
+  "sign.coat": [
+    "長大衣",
+    "overcoats"
+  ],
+  "sign.cn:coat": [
+    "長大衣",
+    "overcoats"
+  ],
+  "sign.shoes": [
+    "鞋履"
+  ],
+  "sign.cn:shoes": [
+    "鞋履"
+  ],
+  "sign.hat": [
+    "帽儿",
+    "帽兒",
+    "hats"
+  ],
+  "sign.cn:hat": [
+    "帽儿",
+    "帽兒",
+    "hats"
+  ],
+  "sign.glasses": [
+    "eye glasses"
+  ],
+  "sign.new": [
+    "全新的",
+    "崭新的",
+    "嶄新的",
+    "簇新",
+    "brand-new"
+  ],
+  "sign.cn:new": [
+    "全新的",
+    "崭新的",
+    "嶄新的",
+    "簇新",
+    "brand-new"
+  ],
+  "sign.try": [
+    "试下",
+    "試下",
+    "試一試",
+    "give it a try",
+    "give it a go"
+  ],
+  "sign.cn:tryOn": [
+    "试下",
+    "試下",
+    "試一試",
+    "give it a try",
+    "give it a go"
+  ],
+  "sign.cn:size": [
+    "clothing sizes"
+  ],
+  "sign.cn:exchange": [
+    "换一换",
+    "換一換",
+    "exchanged",
+    "exchanging",
+    "exchanges"
+  ],
+  "sign.cn:discount": [
+    "减价",
+    "減價",
+    "优惠折扣",
+    "優惠折扣",
+    "discounted price",
+    "price reduction"
+  ],
+  "sign.cn:returnItem": [
+    "退掉商品",
+    "退回商品",
+    "return items",
+    "return an order",
+    "return the item",
+    "return merchandise"
+  ],
+  "sign.cn:yuan": [
+    "renminbi yuan",
+    "cny"
+  ],
+  "sign.expensive": [
+    "价钱贵",
+    "價錢貴",
+    "昂贵",
+    "昂貴",
+    "价格贵",
+    "價格貴",
+    "价格高",
+    "價格高",
+    "costly",
+    "high priced",
+    "high-priced",
+    "pricy"
+  ],
+  "sign.cn:expensive": [
+    "价钱贵",
+    "價錢貴",
+    "昂贵",
+    "昂貴",
+    "价格贵",
+    "價格貴",
+    "价格高",
+    "價格高",
+    "costly",
+    "high priced",
+    "high-priced",
+    "pricy"
+  ],
+  "sign.cheap": [
+    "价格低",
+    "價格低",
+    "价格便宜",
+    "價格便宜",
+    "廉价",
+    "廉價",
+    "low-cost",
+    "low cost",
+    "low priced",
+    "low-priced"
+  ],
+  "sign.big": [
+    "大尺寸",
+    "large size",
+    "large-sized",
+    "large sized"
+  ],
+  "sign.cn:big": [
+    "大尺寸",
+    "large size",
+    "large-sized",
+    "large sized"
+  ],
+  "sign.small": [
+    "小尺寸",
+    "small size",
+    "small-sized"
+  ],
+  "sign.cn:small": [
+    "小尺寸",
+    "small size",
+    "small-sized"
+  ],
+  "sign.door": [
+    "屋门",
+    "屋門"
+  ],
+  "sign.cn:door": [
+    "屋门",
+    "屋門"
+  ],
+  "sign.window": [
+    "窗子"
+  ],
+  "sign.cn:window": [
+    "窗子"
+  ],
+  "sign.laundry": [
+    "洗洗衣服",
+    "洗一下衣服",
+    "washing clothes",
+    "doing laundry",
+    "doing the laundry",
+    "do the laundry",
+    "did laundry",
+    "did the laundry",
+    "wash the clothes"
+  ],
+  "sign.washHands": [
+    "洗下手",
+    "洗個手",
+    "洗一洗手",
+    "洗一下手",
+    "洗洗双手",
+    "洗洗雙手",
+    "洗双手",
+    "洗雙手",
+    "washing my hands",
+    "washed hands",
+    "hand washing",
+    "handwashing"
+  ],
+  "sign.cn:washHands": [
+    "洗下手",
+    "洗個手",
+    "洗一洗手",
+    "洗一下手",
+    "洗洗双手",
+    "洗洗雙手",
+    "洗双手",
+    "洗雙手",
+    "washing my hands",
+    "washed hands",
+    "hand washing",
+    "handwashing"
+  ],
+  "sign.cn:washHair": [
+    "洗洗头",
+    "洗洗頭",
+    "洗个头",
+    "洗個頭",
+    "洗一下头发",
+    "洗一下頭髮",
+    "washing my hair",
+    "washing your hair",
+    "washed my hair",
+    "shampoo my hair"
+  ],
+  "sign.cn:hairDryer": [
+    "吹吹头发",
+    "吹吹頭髮",
+    "blow-dry my hair",
+    "blow dry your hair",
+    "blow-dry your hair",
+    "blow drying hair"
+  ],
+  "sign.cn:shave": [
+    "刮胡须",
+    "刮鬍鬚",
+    "剃胡须",
+    "剃鬍鬚",
+    "剃胡子",
+    "剃鬍子",
+    "shave my face",
+    "shave my beard",
+    "shaving my face",
+    "shaved"
+  ],
+  "sign.cn:haircut": [
+    "剪个头发",
+    "剪一下头发",
+    "剪一下頭髮",
+    "理个发",
+    "理個髮",
+    "having a haircut",
+    "getting a haircut",
+    "have a haircut",
+    "got a haircut",
+    "haircuts"
+  ],
+  "sign.clean": [
+    "洁净",
+    "潔淨"
+  ],
+  "sign.dirty": [
+    "肮脏",
+    "骯髒",
+    "脏兮兮",
+    "髒兮兮",
+    "grimy"
+  ],
+  "sign.shower": [
+    "冲个澡",
+    "沖個澡",
+    "淋个浴",
+    "淋個浴",
+    "冲一下澡",
+    "沖一下澡",
+    "洗个淋浴",
+    "洗個淋浴",
+    "have a shower",
+    "taking a shower",
+    "having a shower",
+    "took a shower",
+    "showered"
+  ],
+  "sign.bath": [
+    "洗洗澡",
+    "洗下澡",
+    "洗一下澡",
+    "泡個澡",
+    "taking a bath",
+    "having a bath",
+    "have a bath",
+    "took a bath",
+    "bathed"
+  ],
+  "sign.brushTeeth": [
+    "刷一下牙",
+    "刷下牙",
+    "刷個牙",
+    "刷牙齿",
+    "刷牙齒",
+    "brushing my teeth",
+    "brushed my teeth"
+  ],
+  "sign.soap": [
+    "肥皂块",
+    "肥皂塊"
+  ],
+  "sign.inside": [
+    "里头",
+    "裡頭",
+    "裏頭",
+    "裡邊",
+    "裏邊"
+  ],
+  "sign.cn:inside": [
+    "里头",
+    "裡頭",
+    "裏頭",
+    "裡邊",
+    "裏邊"
+  ],
+  "sign.table": [
+    "饭桌",
+    "飯桌"
+  ],
+  "sign.cn:table": [
+    "饭桌",
+    "飯桌"
+  ],
+  "sign.bag": [
+    "手提包",
+    "手袋",
+    "手拎包",
+    "handbags"
+  ],
+  "sign.cn:bag": [
+    "手提包",
+    "手袋",
+    "手拎包",
+    "handbags"
+  ],
+  "sign.cn:packageParcel": [
+    "快件",
+    "快递件",
+    "快遞件",
+    "快遞包裹",
+    "邮包",
+    "郵包",
+    "邮件包裹",
+    "郵件包裹"
+  ],
+  "sign.cn:mail": [
+    "寄信",
+    "send by mail",
+    "send a letter",
+    "mailing a letter"
+  ],
+  "sign.cn:aircon": [
+    "空調機",
+    "空气调节器",
+    "空氣調節器",
+    "air conditioning unit",
+    "air-conditioner",
+    "air conditioning system",
+    "air con"
+  ],
+  "sign.cn:put": [
+    "搁下",
+    "擱下",
+    "setting down",
+    "putting down"
+  ],
+  "sign.cn:heavy": [
+    "沉甸甸的"
+  ],
+  "sign.cn:mirror": [
+    "镜子儿",
+    "mirrors",
+    "looking glass"
+  ],
+  "sign.cat": [
+    "猫猫",
+    "貓貓",
+    "小貓",
+    "貓咪",
+    "kitty",
+    "kitties"
+  ],
+  "sign.cn:cat": [
+    "猫猫",
+    "貓貓",
+    "小貓",
+    "貓咪",
+    "kitty",
+    "kitties"
+  ],
+  "sign.dog": [
+    "狗儿",
+    "狗兒",
+    "小狗狗",
+    "狗子",
+    "doggy",
+    "doggie"
+  ],
+  "sign.cn:dog": [
+    "狗儿",
+    "狗兒",
+    "小狗狗",
+    "狗子",
+    "doggy",
+    "doggie"
+  ],
+  "sign.movie": [
+    "电影片",
+    "電影片",
+    "电影儿",
+    "motion picture",
+    "motion pictures"
+  ],
+  "sign.cn:movie": [
+    "电影片",
+    "電影片",
+    "电影儿",
+    "motion picture",
+    "motion pictures"
+  ],
+  "sign.music": [
+    "曲子"
+  ],
+  "sign.dance": [
+    "跳个舞",
+    "跳個舞",
+    "跳跳舞",
+    "跳一支舞",
+    "do a dance"
+  ],
+  "sign.swim": [
+    "游游泳",
+    "游一下泳"
+  ],
+  "sign.run": [
+    "跑跑步",
+    "跑个步",
+    "跑個步",
+    "runs",
+    "ran"
+  ],
+  "sign.cn:run": [
+    "跑跑步",
+    "跑个步",
+    "跑個步",
+    "runs",
+    "ran"
+  ],
+  "sign.cn:playGame": [
+    "玩玩游戏",
+    "玩玩遊戲",
+    "打个游戏",
+    "打個遊戲",
+    "打打游戏",
+    "打打遊戲",
+    "playing games",
+    "playing a game",
+    "played games"
+  ],
+  "sign.fun": [
+    "好玩儿",
+    "好玩兒",
+    "有趣的",
+    "entertaining",
+    "amusing"
+  ],
+  "sign.sit": [
+    "坐坐",
+    "坐一坐",
+    "坐下來",
+    "坐下来",
+    "坐会儿",
+    "坐會兒",
+    "坐一会",
+    "坐一會兒",
+    "take a seat",
+    "have a seat",
+    "sits",
+    "sat down",
+    "sitting down"
+  ],
+  "sign.cn:sit": [
+    "坐坐",
+    "坐一坐",
+    "坐下來",
+    "坐下来",
+    "坐会儿",
+    "坐會兒",
+    "坐一会",
+    "坐一會兒",
+    "take a seat",
+    "have a seat",
+    "sits",
+    "sat down",
+    "sitting down"
+  ],
+  "sign.sport": [
+    "锻炼",
+    "鍛煉",
+    "鍛鍊",
+    "锻炼身体",
+    "鍛煉身體",
+    "做运动",
+    "做運動",
+    "运动一下",
+    "運動一下",
+    "exercise",
+    "exercising",
+    "do some exercise",
+    "get some exercise"
+  ],
+  "sign.cn:exercise": [
+    "锻炼",
+    "鍛煉",
+    "鍛鍊",
+    "锻炼身体",
+    "鍛煉身體",
+    "做运动",
+    "做運動",
+    "运动一下",
+    "運動一下",
+    "exercise",
+    "exercising",
+    "do some exercise",
+    "get some exercise"
+  ],
+  "sign.basketball": [
+    "playing basketball",
+    "play basketball",
+    "played basketball"
+  ],
+  "sign.cn:basketball": [
+    "playing basketball",
+    "play basketball",
+    "played basketball"
+  ],
+  "sign.cn:volleyball": [
+    "playing volleyball",
+    "played volleyball"
+  ],
+  "sign.cn:travel": [
+    "travels",
+    "traveled",
+    "travelled"
+  ],
+  "sign.bored": [
+    "无聊啊"
+  ],
+  "sign.cancel": [
+    "撤消",
+    "取消掉",
+    "取消一下",
+    "cancels"
+  ],
+  "sign.plan": [
+    "計畫好",
+    "计划一下",
+    "計劃一下",
+    "planned"
+  ],
+  "sign.free": [
+    "有空兒",
+    "有空闲",
+    "有空閒",
+    "有闲",
+    "有閒",
+    "有闲暇",
+    "抽得出时间"
+  ],
+  "sign.busy": [
+    "正忙"
+  ],
+  "sign.late": [
+    "迟到啦",
+    "迟到呢",
+    "遲到啦"
+  ],
+  "sign.cn:late": [
+    "晚点了",
+    "晚點了",
+    "延誤",
+    "误点了",
+    "delayed in transit"
+  ],
+  "sign.arrive": [
+    "到了呀",
+    "到了啊",
+    "到达了",
+    "到達了",
+    "抵达了",
+    "抵達了",
+    "到咯",
+    "到了呢",
+    "arrives",
+    "arriving"
+  ],
+  "sign.cn:arrive": [
+    "到了呀",
+    "到了啊",
+    "到达了",
+    "到達了",
+    "抵达了",
+    "抵達了",
+    "到咯",
+    "到了呢",
+    "arrives",
+    "arriving"
+  ],
+  "sign.relax": [
+    "放松放松",
+    "放鬆放鬆",
+    "放轻松",
+    "放輕鬆",
+    "unwind",
+    "relaxes"
+  ],
+  "sign.rest": [
+    "歇歇",
+    "歇一歇",
+    "歇下",
+    "歇會兒",
+    "歇一會兒",
+    "休息会儿",
+    "休息會兒",
+    "休息休息",
+    "休息一會兒",
+    "take a rest",
+    "have a rest",
+    "taking a break",
+    "have a break",
+    "rested",
+    "rests"
+  ],
+  "sign.cn:rest": [
+    "歇歇",
+    "歇一歇",
+    "歇下",
+    "歇會兒",
+    "歇一會兒",
+    "休息会儿",
+    "休息會兒",
+    "休息休息",
+    "休息一會兒",
+    "take a rest",
+    "have a rest",
+    "taking a break",
+    "have a break",
+    "rested",
+    "rests"
+  ],
+  "sign.write": [
+    "写写",
+    "寫寫",
+    "写下來",
+    "写一下",
+    "寫一下",
+    "wrote down",
+    "writing down",
+    "writes",
+    "written"
+  ],
+  "sign.cn:write": [
+    "写写",
+    "寫寫",
+    "写下來",
+    "写一下",
+    "寫一下",
+    "wrote down",
+    "writing down",
+    "writes",
+    "written"
+  ],
+  "sign.type": [
+    "键入",
+    "鍵入"
+  ],
+  "sign.rice": [
+    "大米饭",
+    "大米飯",
+    "cooked rice",
+    "steamed white rice"
+  ],
+  "sign.cn:rice": [
+    "大米饭",
+    "大米飯",
+    "cooked rice",
+    "steamed white rice"
+  ],
+  "sign.eat": [
+    "进食",
+    "進食",
+    "用餐",
+    "就餐",
+    "吃个饭",
+    "吃個飯",
+    "eating",
+    "eaten",
+    "ate",
+    "eats",
+    "have a meal",
+    "had a meal",
+    "eat a meal"
+  ],
+  "sign.cn:eat": [
+    "进食",
+    "進食",
+    "用餐",
+    "就餐",
+    "吃个饭",
+    "吃個飯",
+    "eating",
+    "eaten",
+    "ate",
+    "eats",
+    "have a meal",
+    "had a meal",
+    "eat a meal"
+  ],
+  "sign.drink": [
+    "drank",
+    "drinking"
+  ],
+  "sign.cn:drink": [
+    "drank",
+    "drinking"
+  ],
+  "sign.hungry": [
+    "肚子饿了",
+    "肚子餓了",
+    "肚子饿",
+    "肚子餓"
+  ],
+  "sign.cn:hungry": [
+    "肚子饿了",
+    "肚子餓了",
+    "肚子饿",
+    "肚子餓"
+  ],
+  "sign.water": [
+    "potable water",
+    "plain water"
+  ],
+  "sign.cn:water": [
+    "potable water",
+    "plain water"
+  ],
+  "sign.coffee": [
+    "coffees"
+  ],
+  "sign.cn:coffee": [
+    "coffees"
+  ],
+  "sign.buy": [
+    "买下",
+    "買下",
+    "购入",
+    "購入",
+    "purchased",
+    "purchasing",
+    "bought",
+    "buys"
+  ],
+  "sign.cn:buy": [
+    "买下",
+    "買下",
+    "购入",
+    "購入",
+    "purchased",
+    "purchasing",
+    "bought",
+    "buys"
+  ],
+  "sign.more": [
+    "多一些",
+    "更多的",
+    "多点儿",
+    "多點兒",
+    "a bit more",
+    "a little more",
+    "a little bit more"
+  ],
+  "sign.noodles": [
+    "面条儿",
+    "麵條兒",
+    "面條",
+    "麪條"
+  ],
+  "sign.cn:noodles": [
+    "面条儿",
+    "麵條兒",
+    "面條",
+    "麪條"
+  ],
+  "sign.frenchfries": [
+    "炸土豆条",
+    "炸土豆條",
+    "french fried potatoes",
+    "french-fries"
+  ],
+  "sign.pepper": [
+    "胡椒面",
+    "胡椒麵"
+  ],
+  "sign.wine": [
+    "grape wine"
+  ],
+  "sign.taste": [
+    "品尝一下",
+    "品嚐一下",
+    "尝一尝",
+    "嚐一嚐",
+    "尝一下",
+    "嚐一下",
+    "give it a taste"
+  ],
+  "sign.cn:taste": [
+    "口味",
+    "味兒",
+    "味道兒",
+    "flavors",
+    "flavours"
+  ],
+  "sign.cook": [
+    "煮饭",
+    "煮飯",
+    "烧饭",
+    "燒飯",
+    "烧菜",
+    "燒菜",
+    "煮菜",
+    "烹调",
+    "烹調",
+    "烹煮",
+    "下厨做饭",
+    "下廚做飯",
+    "prepare food",
+    "cook a meal",
+    "make a meal",
+    "cooking food"
+  ],
+  "sign.pizza": [
+    "批萨",
+    "批薩",
+    "比薩餅",
+    "披薩餅",
+    "pizza pie"
+  ],
+  "sign.milk": [
+    "牛乳",
+    "cow's milk",
+    "dairy milk"
+  ],
+  "sign.cn:milk": [
+    "牛乳",
+    "cow's milk",
+    "dairy milk"
+  ],
+  "sign.restaurant": [
+    "飯館",
+    "饭馆子",
+    "飯館子",
+    "eatery",
+    "eateries"
+  ],
+  "sign.cheese": [
+    "cheeses"
+  ],
+  "sign.icecream": [
+    "冰激淋",
+    "ice creams"
+  ],
+  "sign.cookie": [
+    "曲奇饼干",
+    "曲奇餅乾",
+    "曲奇餅"
+  ],
+  "sign.soup": [
+    "汤品",
+    "湯品"
+  ],
+  "sign.juice": [
+    "水果汁",
+    "fruit juice",
+    "fruit juices"
+  ],
+  "sign.cn:juice": [
+    "水果汁",
+    "fruit juice",
+    "fruit juices"
+  ],
+  "sign.delicious": [
+    "好吃的",
+    "好喝的",
+    "美味的",
+    "可口的",
+    "味道好",
+    "tastes good",
+    "tastes great",
+    "taste good",
+    "delish",
+    "scrumptious"
+  ],
+  "sign.hotdog": [
+    "hot dogs"
+  ],
+  "sign.pig": [
+    "猪只",
+    "豬隻",
+    "hogs"
+  ],
+  "sign.cn:pig": [
+    "猪只",
+    "豬隻",
+    "hogs"
+  ],
+  "sign.meat": [
+    "meats"
+  ],
+  "sign.cn:meat": [
+    "meats"
+  ],
+  "sign.orderFood": [
+    "点个餐",
+    "點個餐",
+    "点个单",
+    "點個單",
+    "点一下餐",
+    "點一下餐",
+    "点一下菜",
+    "點一下菜",
+    "点点菜",
+    "點點菜",
+    "点个菜",
+    "ordering a meal",
+    "order meals",
+    "order the food",
+    "order some food",
+    "place a food order",
+    "ordered food"
+  ],
+  "sign.cn:orderFood": [
+    "点个餐",
+    "點個餐",
+    "点个单",
+    "點個單",
+    "点一下餐",
+    "點一下餐",
+    "点一下菜",
+    "點一下菜",
+    "点点菜",
+    "點點菜",
+    "点个菜",
+    "ordering a meal",
+    "order meals",
+    "order the food",
+    "order some food",
+    "place a food order",
+    "ordered food"
+  ],
+  "sign.cup": [
+    "drinking cup"
+  ],
+  "sign.potato": [
+    "土豆儿",
+    "土豆兒"
+  ],
+  "sign.tomato": [
+    "西红柿儿",
+    "西紅柿兒"
+  ],
+  "sign.strawberry": [
+    "士多啤梨"
+  ],
+  "sign.peach": [
+    "桃儿",
+    "桃兒"
+  ],
+  "sign.popcorn": [
+    "爆谷"
+  ],
+  "sign.spoon": [
+    "匙子",
+    "勺儿",
+    "勺兒",
+    "羹匙"
+  ],
+  "sign.knife": [
+    "table knife",
+    "table knives"
+  ],
+  "sign.salt": [
+    "食用盐",
+    "食用鹽",
+    "table salt"
+  ],
+  "sign.cn:salt": [
+    "食用盐",
+    "食用鹽",
+    "table salt"
+  ],
+  "sign.sweet": [
+    "味甜",
+    "甜味",
+    "甜甜的",
+    "甜滋滋",
+    "甜口",
+    "甜味的",
+    "sweet-tasting"
+  ],
+  "sign.cn:sweet": [
+    "味甜",
+    "甜味",
+    "甜甜的",
+    "甜滋滋",
+    "甜口",
+    "甜味的",
+    "sweet-tasting"
+  ],
+  "sign.sour": [
+    "味酸",
+    "酸酸的",
+    "酸味的"
+  ],
+  "sign.cn:sour": [
+    "味酸",
+    "酸酸的",
+    "酸味的"
+  ],
+  "sign.spicy": [
+    "有辣味",
+    "辣辣的",
+    "辣味的",
+    "辛辣的",
+    "spicy hot"
+  ],
+  "sign.cn:spicy": [
+    "有辣味",
+    "辣辣的",
+    "辣味的",
+    "辛辣的",
+    "spicy hot"
+  ],
+  "sign.full": [
+    "饱了呀",
+    "吃饱啦",
+    "吃飽啦",
+    "饱了啊"
+  ],
+  "sign.corn": [
+    "苞米",
+    "maize",
+    "sweet corn"
+  ],
+  "sign.cereal": [
+    "早餐谷物",
+    "早餐穀物"
+  ],
+  "sign.vegetable": [
+    "菜蔬"
+  ],
+  "sign.pasta": [
+    "意大利粉",
+    "义大利面",
+    "義大利面",
+    "義式麵",
+    "意大利麵條",
+    "意大利面條"
+  ],
+  "sign.shrimp": [
+    "虾子",
+    "蝦子"
+  ],
+  "sign.yogurt": [
+    "酸牛奶",
+    "酸乳酪",
+    "yogurts",
+    "yoghurts"
+  ],
+  "sign.bowl": [
+    "碗儿",
+    "碗兒"
+  ],
+  "sign.plate": [
+    "碟儿",
+    "碟兒",
+    "餐碟",
+    "dinner plate",
+    "dinner plates"
+  ],
+  "sign.soda": [
+    "汽水儿",
+    "汽水兒",
+    "soft drink",
+    "soft drinks",
+    "carbonated drink",
+    "carbonated drinks",
+    "fizzy drink",
+    "fizzy drinks",
+    "soda pop",
+    "sodas"
+  ],
+  "sign.cn:soda": [
+    "汽水儿",
+    "汽水兒",
+    "soft drink",
+    "soft drinks",
+    "carbonated drink",
+    "carbonated drinks",
+    "fizzy drink",
+    "fizzy drinks",
+    "soda pop",
+    "sodas"
+  ],
+  "sign.toast": [
+    "烤土司",
+    "烤麵包片",
+    "烘面包片",
+    "烘麵包片"
+  ],
+  "sign.cn:ice": [
+    "冰塊兒"
+  ],
+  "sign.cn:chopsticks": [
+    "筷子儿",
+    "筷子兒",
+    "一雙筷子",
+    "pair of chopsticks"
+  ],
+  "sign.cn:napkin": [
+    "餐纸",
+    "餐紙",
+    "餐用纸巾",
+    "餐用紙巾",
+    "paper napkins",
+    "table napkin",
+    "table napkins"
+  ],
+  "sign.cn:dish": [
+    "菜品",
+    "菜式"
+  ],
+  "sign.cn:dumpling": [
+    "水饺儿",
+    "水餃兒",
+    "饺子儿",
+    "餃子兒",
+    "jiao zi"
+  ],
+  "sign.cn:cola": [
+    "coca-cola",
+    "colas"
+  ],
+  "sign.cn:menu": [
+    "菜牌",
+    "菜品单",
+    "菜品單",
+    "餐牌",
+    "餐单",
+    "餐單",
+    "food menu"
+  ],
+  "sign.cn:bill": [
+    "埋單",
+    "买单吧",
+    "買單吧",
+    "结下账",
+    "結下賬",
+    "结个账",
+    "結個賬",
+    "结一下账",
+    "結一下賬",
+    "结一下帐",
+    "結一下帳",
+    "settle up",
+    "pay the check",
+    "get the bill",
+    "the bill please",
+    "the check please"
+  ],
+  "sign.cn:oil": [
+    "烹调油",
+    "烹調油",
+    "食用油脂",
+    "cooking oils"
+  ],
+  "sign.cn:flatbread": [
+    "面饼",
+    "麵餅"
+  ],
+  "sign.cn:baozi": [
+    "蒸包",
+    "steamed bao",
+    "bao zi"
+  ],
+  "sign.cn:pastry": [
+    "小點心"
+  ],
+  "sign.cn:roast": [
+    "烤製",
+    "roasts",
+    "grilling"
+  ],
+  "sign.cn:salty": [
+    "咸咸的",
+    "鹹鹹的",
+    "咸口",
+    "salty tasting"
+  ],
+  "sign.cn:food": [
+    "food items",
+    "foodstuffs"
+  ],
+  "sign.now": [
+    "此时",
+    "此時",
+    "这会儿",
+    "這會兒",
+    "此时此刻",
+    "此時此刻",
+    "此刻",
+    "at the moment",
+    "at this moment",
+    "right this minute",
+    "currently",
+    "at present",
+    "right now"
+  ],
+  "sign.cn:now": [
+    "此时",
+    "此時",
+    "这会儿",
+    "這會兒",
+    "此时此刻",
+    "此時此刻",
+    "此刻",
+    "at the moment",
+    "at this moment",
+    "right this minute",
+    "currently",
+    "at present",
+    "right now"
+  ],
+  "sign.today": [
+    "今儿",
+    "今兒",
+    "今儿个",
+    "今兒個"
+  ],
+  "sign.cn:today": [
+    "今儿",
+    "今兒",
+    "今儿个",
+    "今兒個"
+  ],
+  "sign.yesterday": [
+    "昨儿个",
+    "昨兒個",
+    "昨儿",
+    "昨兒"
+  ],
+  "sign.cn:yesterday": [
+    "昨儿个",
+    "昨兒個",
+    "昨儿",
+    "昨兒"
+  ],
+  "sign.tomorrow": [
+    "明儿个",
+    "明兒個",
+    "明儿",
+    "明兒"
+  ],
+  "sign.cn:tomorrow": [
+    "明儿个",
+    "明兒個",
+    "明儿",
+    "明兒"
+  ],
+  "sign.morning": [
+    "清早",
+    "早间",
+    "早間",
+    "早上时分",
+    "早上時分",
+    "晨间",
+    "晨間",
+    "in the morning",
+    "mornings"
+  ],
+  "sign.cn:morning": [
+    "清早",
+    "早间",
+    "早間",
+    "早上时分",
+    "早上時分",
+    "晨间",
+    "晨間",
+    "in the morning",
+    "mornings"
+  ],
+  "sign.noon": [
+    "中午头",
+    "中午頭",
+    "午间",
+    "午間",
+    "中午时分",
+    "中午時分",
+    "at noon",
+    "at midday",
+    "noon time"
+  ],
+  "sign.cn:noon": [
+    "中午头",
+    "中午頭",
+    "午间",
+    "午間",
+    "中午时分",
+    "中午時分",
+    "at noon",
+    "at midday",
+    "noon time"
+  ],
+  "sign.afternoon": [
+    "午后",
+    "午後",
+    "下午时分",
+    "下午時分",
+    "in the afternoon",
+    "afternoons"
+  ],
+  "sign.cn:afternoon": [
+    "午后",
+    "午後",
+    "下午时分",
+    "下午時分",
+    "in the afternoon",
+    "afternoons"
+  ],
+  "sign.night": [
+    "夜间",
+    "夜間",
+    "夜里",
+    "夜裡",
+    "夜裏",
+    "晚間",
+    "晚上时分",
+    "晚上時分",
+    "in the evening",
+    "in the evenings",
+    "at night",
+    "nighttime",
+    "night time",
+    "evenings",
+    "nights"
+  ],
+  "sign.cn:evening": [
+    "夜间",
+    "夜間",
+    "夜里",
+    "夜裡",
+    "夜裏",
+    "晚間",
+    "晚上时分",
+    "晚上時分",
+    "in the evening",
+    "in the evenings",
+    "at night",
+    "nighttime",
+    "night time",
+    "evenings",
+    "nights"
+  ],
+  "sign.everyday": [
+    "每一天",
+    "每一日",
+    "each day",
+    "every single day"
+  ],
+  "sign.cn:everyday": [
+    "每一天",
+    "每一日",
+    "each day",
+    "every single day"
+  ],
+  "sign.time": [
+    "time of day"
+  ],
+  "sign.cn:time": [
+    "time of day"
+  ],
+  "sign.hour": [
+    "钟头儿",
+    "鐘頭兒",
+    "hrs"
+  ],
+  "sign.cn:hour": [
+    "钟头儿",
+    "鐘頭兒",
+    "hrs"
+  ],
+  "sign.minute": [
+    "mins"
+  ],
+  "sign.cn:minute": [
+    "mins"
+  ],
+  "sign.monday": [
+    "mondays"
+  ],
+  "sign.cn:monday": [
+    "mondays"
+  ],
+  "sign.tuesday": [
+    "tuesdays"
+  ],
+  "sign.cn:tuesday": [
+    "tuesdays"
+  ],
+  "sign.wednesday": [
+    "wednesdays"
+  ],
+  "sign.cn:wednesday": [
+    "wednesdays"
+  ],
+  "sign.thursday": [
+    "thursdays"
+  ],
+  "sign.cn:thursday": [
+    "thursdays"
+  ],
+  "sign.friday": [
+    "fridays"
+  ],
+  "sign.cn:friday": [
+    "fridays"
+  ],
+  "sign.saturday": [
+    "saturdays"
+  ],
+  "sign.cn:saturday": [
+    "saturdays"
+  ],
+  "sign.sunday": [
+    "週天",
+    "sundays"
+  ],
+  "sign.cn:sunday": [
+    "週天",
+    "sundays"
+  ],
+  "sign.wake": [
+    "醒过来了",
+    "醒過來了",
+    "睡醒了",
+    "醒了呀",
+    "woken up",
+    "waken up",
+    "awaken",
+    "awoke"
+  ],
+  "sign.tired": [
+    "疲憊",
+    "劳累",
+    "勞累",
+    "疲乏",
+    "倦了",
+    "累啦",
+    "weary"
+  ],
+  "sign.cn:tired": [
+    "疲憊",
+    "劳累",
+    "勞累",
+    "疲乏",
+    "倦了",
+    "累啦",
+    "weary"
+  ],
+  "sign.sleep": [
+    "睡一觉",
+    "睡一覺",
+    "睡着了",
+    "睡著了",
+    "睡著",
+    "入睡",
+    "fell asleep",
+    "fall asleep",
+    "falling asleep",
+    "going to sleep",
+    "went to sleep",
+    "slept",
+    "sleeps"
+  ],
+  "sign.cn:sleep": [
+    "睡一觉",
+    "睡一覺",
+    "睡着了",
+    "睡著了",
+    "睡著",
+    "入睡",
+    "fell asleep",
+    "fall asleep",
+    "falling asleep",
+    "going to sleep",
+    "went to sleep",
+    "slept",
+    "sleeps"
+  ],
+  "sign.when": [
+    "啥时",
+    "啥時",
+    "何时呀",
+    "几时",
+    "幾時",
+    "哪个时候",
+    "哪個時候",
+    "什么时候啊",
+    "什麼時候啊"
+  ],
+  "sign.later": [
+    "晚一些",
+    "过一会儿",
+    "過一會兒",
+    "稍晚",
+    "稍晚一点",
+    "稍晚一點",
+    "过会儿",
+    "過會兒",
+    "晚些时候",
+    "晚些時候",
+    "a bit later",
+    "a little later"
+  ],
+  "sign.before": [
+    "在此之前",
+    "先前",
+    "beforehand"
+  ],
+  "sign.after": [
+    "在那以后",
+    "在那以後",
+    "afterward",
+    "afterwards"
+  ],
+  "sign.early": [
+    "提早一点",
+    "提早一點",
+    "提前一点",
+    "提前一點",
+    "ahead of time",
+    "in advance"
+  ],
+  "sign.cn:advance": [
+    "提早一点",
+    "提早一點",
+    "提前一点",
+    "提前一點",
+    "ahead of time",
+    "in advance"
+  ],
+  "sign.recent": [
+    "最近一阵子",
+    "最近一陣子",
+    "最近这段时间",
+    "最近這段時間",
+    "这阵子",
+    "這陣子",
+    "近一阵子",
+    "近一陣子"
+  ],
+  "sign.cn:recent": [
+    "最近一阵子",
+    "最近一陣子",
+    "最近这段时间",
+    "最近這段時間",
+    "这阵子",
+    "這陣子",
+    "近一阵子",
+    "近一陣子"
+  ],
+  "sign.cn:holiday": [
+    "节庆",
+    "節慶"
+  ],
+  "sign.cn:future": [
+    "in future"
+  ],
+  "sign.love": [
+    "loves",
+    "loved",
+    "loving"
+  ],
+  "sign.cn:love": [
+    "loves",
+    "loved",
+    "loving"
+  ],
+  "sign.like": [
+    "喜爱",
+    "喜愛",
+    "liked",
+    "likes"
+  ],
+  "sign.cn:like": [
+    "喜爱",
+    "喜愛",
+    "liked",
+    "likes"
+  ],
+  "sign.miss": [
+    "惦念",
+    "想念着"
+  ],
+  "sign.happy": [
+    "高高兴兴",
+    "高高興興",
+    "开开心心",
+    "開開心心",
+    "喜悦",
+    "喜悅",
+    "快快乐乐",
+    "快快樂樂",
+    "joyful",
+    "delighted",
+    "cheerful"
+  ],
+  "sign.cn:happy": [
+    "高高兴兴",
+    "高高興興",
+    "开开心心",
+    "開開心心",
+    "喜悦",
+    "喜悅",
+    "快快乐乐",
+    "快快樂樂",
+    "joyful",
+    "delighted",
+    "cheerful"
+  ],
+  "sign.sad": [
+    "哀伤",
+    "哀傷",
+    "伤感",
+    "傷感",
+    "悲哀",
+    "难过了",
+    "傷心了",
+    "unhappy",
+    "sorrowful",
+    "saddened"
+  ],
+  "sign.angry": [
+    "生氣了",
+    "发怒",
+    "發怒",
+    "恼火",
+    "惱火",
+    "气愤",
+    "氣憤",
+    "动怒",
+    "動怒"
+  ],
+  "sign.sick": [
+    "身体不舒服",
+    "身體不舒服",
+    "患病",
+    "得病",
+    "unwell",
+    "feeling sick"
+  ],
+  "sign.excited": [
+    "兴奋的",
+    "興奮的",
+    "兴奋了",
+    "興奮了",
+    "thrilled"
+  ],
+  "sign.afraid": [
+    "惧怕",
+    "懼怕",
+    "畏惧",
+    "畏懼",
+    "害怕了",
+    "fearful"
+  ],
+  "sign.feel": [
+    "感受到",
+    "feels",
+    "felt"
+  ],
+  "sign.beautiful": [
+    "美观",
+    "美觀",
+    "美丽的",
+    "美麗的",
+    "漂亮的",
+    "good looking",
+    "good-looking"
+  ],
+  "sign.smile": [
+    "smiled"
+  ],
+  "sign.cry": [
+    "掉眼泪",
+    "掉眼淚",
+    "哭了",
+    "流眼泪",
+    "流眼淚",
+    "流泪",
+    "流淚",
+    "cried",
+    "cries"
+  ],
+  "sign.cn:cry": [
+    "掉眼泪",
+    "掉眼淚",
+    "哭了",
+    "流眼泪",
+    "流眼淚",
+    "流泪",
+    "流淚",
+    "cried",
+    "cries"
+  ],
+  "sign.worry": [
+    "担心了",
+    "擔心了",
+    "忧虑",
+    "憂慮",
+    "忧心",
+    "憂心",
+    "worries",
+    "worried about",
+    "worry about",
+    "worrying about"
+  ],
+  "sign.nervous": [
+    "心里紧张",
+    "心裡緊張"
+  ],
+  "sign.pain": [
+    "疼痛感",
+    "疼了",
+    "痛了",
+    "aching",
+    "aches",
+    "ached",
+    "painful",
+    "in pain"
+  ],
+  "sign.loud": [
+    "loudly"
+  ],
+  "sign.sound": [
+    "声响",
+    "聲響"
+  ],
+  "sign.dark": [
+    "昏黑",
+    "光线暗",
+    "光線暗",
+    "dimly lit"
+  ],
+  "sign.careful": [
+    "小心一点",
+    "小心一點",
+    "小心些",
+    "小心点儿",
+    "小心點兒",
+    "當心點",
+    "多加小心",
+    "当心点儿",
+    "be cautious"
+  ],
+  "sign.safe": [
+    "平平安安"
+  ],
+  "sign.learn": [
+    "学一学",
+    "學一學",
+    "学学",
+    "學學",
+    "学一下",
+    "學一下",
+    "study",
+    "studying",
+    "studied",
+    "learned",
+    "learnt",
+    "learns"
+  ],
+  "sign.cn:learn": [
+    "学一学",
+    "學一學",
+    "学学",
+    "學學",
+    "学一下",
+    "學一下",
+    "study",
+    "studying",
+    "studied",
+    "learned",
+    "learnt",
+    "learns"
+  ],
+  "sign.student": [
+    "在校生",
+    "学生们",
+    "學生們"
+  ],
+  "sign.cn:student": [
+    "在校生",
+    "学生们",
+    "學生們"
+  ],
+  "sign.teach": [
+    "教书",
+    "教書",
+    "授课",
+    "授課",
+    "teaches",
+    "taught"
+  ],
+  "sign.cn:teach": [
+    "教书",
+    "教書",
+    "授课",
+    "授課",
+    "teaches",
+    "taught"
+  ],
+  "sign.teacher": [
+    "老师们",
+    "老師們"
+  ],
+  "sign.cn:teacher": [
+    "老师们",
+    "老師們"
+  ],
+  "sign.practice": [
+    "练一练",
+    "練一練",
+    "练习一下",
+    "練習一下",
+    "练一下",
+    "練一下",
+    "练练",
+    "練練",
+    "练一遍",
+    "練一遍",
+    "practised",
+    "practises",
+    "practiced",
+    "practices"
+  ],
+  "sign.cn:practice": [
+    "练一练",
+    "練一練",
+    "练习一下",
+    "練習一下",
+    "练一下",
+    "練一下",
+    "练练",
+    "練練",
+    "练一遍",
+    "練一遍",
+    "practised",
+    "practises",
+    "practiced",
+    "practices"
+  ],
+  "sign.read": [
+    "读一读",
+    "讀一讀",
+    "读一下",
+    "讀一下",
+    "阅读一下",
+    "閱讀一下",
+    "reads"
+  ],
+  "sign.cn:read": [
+    "读一读",
+    "讀一讀",
+    "读一下",
+    "讀一下",
+    "阅读一下",
+    "閱讀一下",
+    "reads"
+  ],
+  "sign.book": [
+    "书籍",
+    "書籍",
+    "书册",
+    "書冊"
+  ],
+  "sign.cn:book": [
+    "书籍",
+    "書籍",
+    "书册",
+    "書冊"
+  ],
+  "sign.work": [
+    "worked"
+  ],
+  "sign.cn:work": [
+    "worked"
+  ],
+  "sign.home": [
+    "家中",
+    "家里",
+    "家裡",
+    "at home"
+  ],
+  "sign.cn:home": [
+    "家中",
+    "家里",
+    "家裡",
+    "at home"
+  ],
+  "sign.cn:gohome": [
+    "回家了",
+    "回家啦",
+    "回家吧",
+    "返回家中",
+    "回到家",
+    "回到家里",
+    "回到家裡",
+    "went home",
+    "go back home",
+    "going back home",
+    "return home",
+    "returning home",
+    "returned home"
+  ],
+  "sign.toilet": [
+    "洗手間",
+    "盥洗室",
+    "洗手间儿",
+    "washroom",
+    "rest room",
+    "bathrooms",
+    "toilets",
+    "restrooms",
+    "washrooms",
+    "wc",
+    "lavatory",
+    "lavatories"
+  ],
+  "sign.cn:toilet": [
+    "洗手間",
+    "盥洗室",
+    "洗手间儿",
+    "washroom",
+    "rest room",
+    "bathrooms",
+    "toilets",
+    "restrooms",
+    "washrooms",
+    "wc",
+    "lavatory",
+    "lavatories"
+  ],
+  "sign.go": [
+    "前往",
+    "goes",
+    "went",
+    "go to"
+  ],
+  "sign.cn:go": [
+    "前往",
+    "goes",
+    "went",
+    "go to"
+  ],
+  "sign.come": [
+    "过来",
+    "過來",
+    "来这边",
+    "來這邊",
+    "来这里",
+    "來這裡",
+    "来这儿",
+    "來這兒",
+    "到这儿来",
+    "到这里来",
+    "到這裡來",
+    "comes",
+    "came"
+  ],
+  "sign.cn:come": [
+    "过来",
+    "過來",
+    "来这边",
+    "來這邊",
+    "来这里",
+    "來這裡",
+    "来这儿",
+    "來這兒",
+    "到这儿来",
+    "到这里来",
+    "到這裡來",
+    "comes",
+    "came"
+  ],
+  "sign.traffic": [
+    "交通堵塞",
+    "交通拥堵",
+    "交通擁堵",
+    "堵车了",
+    "堵車了",
+    "塞车了",
+    "塞車了",
+    "交通阻塞",
+    "traffic congestion",
+    "traffic is backed up"
+  ],
+  "sign.car": [
+    "轎車",
+    "小汽车",
+    "小汽車",
+    "小轿车",
+    "小轎車",
+    "automobile",
+    "automobiles",
+    "motorcar",
+    "motorcars"
+  ],
+  "sign.cn:car": [
+    "轎車",
+    "小汽车",
+    "小汽車",
+    "小轿车",
+    "小轎車",
+    "automobile",
+    "automobiles",
+    "motorcar",
+    "motorcars"
+  ],
+  "sign.drive": [
+    "驾车",
+    "駕車",
+    "driving a car"
+  ],
+  "sign.bicycle": [
+    "單車",
+    "脚踏车",
+    "腳踏車",
+    "騎自行車",
+    "骑单车",
+    "騎單車",
+    "骑脚踏车",
+    "騎腳踏車",
+    "ride a bike",
+    "ride a bicycle",
+    "riding a bike",
+    "riding a bicycle",
+    "bicycles",
+    "bikes"
+  ],
+  "sign.cn:bicycle": [
+    "單車",
+    "脚踏车",
+    "腳踏車",
+    "騎自行車",
+    "骑单车",
+    "騎單車",
+    "骑脚踏车",
+    "騎腳踏車",
+    "ride a bike",
+    "ride a bicycle",
+    "riding a bike",
+    "riding a bicycle",
+    "bicycles",
+    "bikes"
+  ],
+  "sign.airplane": [
+    "坐飞机",
+    "坐飛機",
+    "搭飞机",
+    "搭飛機",
+    "乘飞机",
+    "乘飛機",
+    "乘坐飞机",
+    "乘坐飛機",
+    "take a plane",
+    "take an airplane",
+    "aeroplanes",
+    "planes",
+    "airplanes"
+  ],
+  "sign.cn:airplane": [
+    "坐飞机",
+    "坐飛機",
+    "搭飞机",
+    "搭飛機",
+    "乘飞机",
+    "乘飛機",
+    "乘坐飞机",
+    "乘坐飛機",
+    "take a plane",
+    "take an airplane",
+    "aeroplanes",
+    "planes",
+    "airplanes"
+  ],
+  "sign.train": [
+    "列车",
+    "列車",
+    "搭火车",
+    "搭火車",
+    "坐火车",
+    "坐火車",
+    "乘火车",
+    "乘火車",
+    "乘坐火车",
+    "乘坐火車",
+    "take the train",
+    "take a train",
+    "by train"
+  ],
+  "sign.cn:train": [
+    "列车",
+    "列車",
+    "搭火车",
+    "搭火車",
+    "坐火车",
+    "坐火車",
+    "乘火车",
+    "乘火車",
+    "乘坐火车",
+    "乘坐火車",
+    "take the train",
+    "take a train",
+    "by train"
+  ],
+  "sign.store": [
+    "商鋪"
+  ],
+  "sign.walk": [
+    "走一走",
+    "走着",
+    "走著",
+    "on foot",
+    "take a walk",
+    "walks",
+    "walked"
+  ],
+  "sign.cn:walk": [
+    "走一走",
+    "走着",
+    "走著",
+    "on foot",
+    "take a walk",
+    "walks",
+    "walked"
+  ],
+  "sign.city": [
+    "都市"
+  ],
+  "sign.house": [
+    "房舍"
+  ],
+  "sign.library": [
+    "libraries"
+  ],
+  "sign.cn:library": [
+    "libraries"
+  ],
+  "sign.money": [
+    "金錢",
+    "金钱",
+    "钱款",
+    "錢款"
+  ],
+  "sign.cn:money": [
+    "金錢",
+    "金钱",
+    "钱款",
+    "錢款"
+  ],
+  "sign.pay": [
+    "付費",
+    "付费",
+    "付帐",
+    "付賬",
+    "make a payment",
+    "making a payment",
+    "pay for"
+  ],
+  "sign.bus": [
+    "坐公车",
+    "坐公車",
+    "搭公车",
+    "搭公車",
+    "乘坐公交车",
+    "乘坐公交車",
+    "坐公共汽车",
+    "坐公共汽車",
+    "乘巴士",
+    "搭巴士",
+    "坐巴士",
+    "take a bus",
+    "by bus"
+  ],
+  "sign.subway": [
+    "地下铁",
+    "地下鐵",
+    "地铁列车",
+    "地鐵列車",
+    "坐地铁",
+    "坐地鐵",
+    "搭地铁",
+    "搭地鐵",
+    "乘地铁",
+    "乘地鐵",
+    "乘坐地铁",
+    "乘坐地鐵",
+    "subways",
+    "take the subway",
+    "ride the subway",
+    "by subway",
+    "take the metro"
+  ],
+  "sign.cn:subway": [
+    "地下铁",
+    "地下鐵",
+    "地铁列车",
+    "地鐵列車",
+    "坐地铁",
+    "坐地鐵",
+    "搭地铁",
+    "搭地鐵",
+    "乘地铁",
+    "乘地鐵",
+    "乘坐地铁",
+    "乘坐地鐵",
+    "subways",
+    "take the subway",
+    "ride the subway",
+    "by subway",
+    "take the metro"
+  ],
+  "sign.ticket": [
+    "票券"
+  ],
+  "sign.cn:ticket": [
+    "票券"
+  ],
+  "sign.cn:station": [
+    "transit stations"
+  ],
+  "sign.cn:ship": [
+    "船只",
+    "船隻",
+    "船舶",
+    "boats"
+  ],
+  "sign.cn:lineUp": [
+    "排個隊",
+    "排一下队",
+    "排一下隊",
+    "排队等候",
+    "wait in line",
+    "waiting in line",
+    "queuing",
+    "queueing",
+    "standing in line",
+    "get in line"
+  ],
+  "sign.why": [
+    "為啥",
+    "为什么呢",
+    "為什麼呢",
+    "为何呢",
+    "為何呢",
+    "何故",
+    "什么原因",
+    "什麼原因",
+    "啥原因",
+    "how come",
+    "for what reason"
+  ],
+  "sign.cn:why": [
+    "為啥",
+    "为什么呢",
+    "為什麼呢",
+    "为何呢",
+    "為何呢",
+    "何故",
+    "什么原因",
+    "什麼原因",
+    "啥原因",
+    "how come",
+    "for what reason"
+  ],
+  "sign.who": [
+    "哪位",
+    "哪一位",
+    "何人",
+    "谁呀",
+    "誰呀"
+  ],
+  "sign.cn:who": [
+    "哪位",
+    "哪一位",
+    "何人",
+    "谁呀",
+    "誰呀"
+  ],
+  "sign.what": [
+    "什么东西",
+    "什麼東西"
+  ],
+  "sign.cn:what": [
+    "什么东西",
+    "什麼東西"
+  ],
+  "sign.how": [
+    "怎么样啊",
+    "怎麼樣啊"
+  ],
+  "sign.cn:how": [
+    "怎么样啊",
+    "怎麼樣啊"
+  ],
+  "sign.where": [
+    "哪个地方",
+    "哪個地方",
+    "什么地方",
+    "什麼地方",
+    "啥地方",
+    "哪儿呀",
+    "哪兒呀",
+    "何处",
+    "何處",
+    "在哪儿",
+    "在哪兒",
+    "at what place",
+    "in what place"
+  ],
+  "sign.cn:where": [
+    "哪个地方",
+    "哪個地方",
+    "什么地方",
+    "什麼地方",
+    "啥地方",
+    "哪儿呀",
+    "哪兒呀",
+    "何处",
+    "何處",
+    "在哪儿",
+    "在哪兒",
+    "at what place",
+    "in what place"
+  ],
+  "sign.which": [
+    "哪一种",
+    "哪一種",
+    "which ones"
+  ],
+  "sign.want": [
+    "would like to",
+    "would like",
+    "want to",
+    "wants to",
+    "wanted to",
+    "wanna",
+    "wants",
+    "wanted",
+    "想要",
+    "would love to"
+  ],
+  "sign.cn:want": [
+    "would like to",
+    "would like",
+    "want to",
+    "wants to",
+    "wanted to",
+    "wanna",
+    "wants",
+    "wanted",
+    "想要",
+    "would love to"
+  ],
+  "sign.can": [
+    "is able to",
+    "are able to",
+    "am able to"
+  ],
+  "sign.cn:can": [
+    "is able to",
+    "are able to",
+    "am able to"
+  ],
+  "sign.need": [
+    "needing",
+    "needs",
+    "needed",
+    "need to",
+    "needs to",
+    "needed to"
+  ],
+  "sign.cn:need": [
+    "needing",
+    "needs",
+    "needed",
+    "need to",
+    "needs to",
+    "needed to"
+  ],
+  "sign.have": [
+    "拥有",
+    "擁有",
+    "possesses"
+  ],
+  "sign.cn:have": [
+    "拥有",
+    "擁有",
+    "possesses"
+  ],
+  "sign.notyet": [
+    "还未",
+    "還未",
+    "尚没有",
+    "尚沒有",
+    "have not yet",
+    "has not yet",
+    "haven't yet",
+    "hasn't yet"
+  ],
+  "sign.still": [
+    "依旧",
+    "依舊",
+    "依然",
+    "仍舊"
+  ],
+  "sign.cn:still": [
+    "依旧",
+    "依舊",
+    "依然",
+    "仍舊"
+  ],
+  "sign.finish": [
+    "做完",
+    "做完了",
+    "完成",
+    "完毕",
+    "完畢",
+    "finished",
+    "finishing",
+    "finishes",
+    "completed"
+  ],
+  "sign.little": [
+    "一点点儿",
+    "一點點兒",
+    "一丁点",
+    "一丁點",
+    "一小点",
+    "一小點",
+    "些许",
+    "些許",
+    "a tiny bit",
+    "a small amount",
+    "a little bit"
+  ],
+  "sign.cn:little": [
+    "一点点儿",
+    "一點點兒",
+    "一丁点",
+    "一丁點",
+    "一小点",
+    "一小點",
+    "些许",
+    "些許",
+    "a tiny bit",
+    "a small amount",
+    "a little bit"
+  ],
+  "sign.good": [
+    "良好",
+    "好的"
+  ],
+  "sign.cn:good": [
+    "良好",
+    "好的"
+  ],
+  "sign.here": [
+    "這兒",
+    "這裏",
+    "這邊",
+    "此处",
+    "此處",
+    "在这儿",
+    "在這兒",
+    "在这边",
+    "在這邊",
+    "在这里",
+    "在這裡",
+    "over here",
+    "right here"
+  ],
+  "sign.cn:here": [
+    "這兒",
+    "這裏",
+    "這邊",
+    "此处",
+    "此處",
+    "在这儿",
+    "在這兒",
+    "在这边",
+    "在這邊",
+    "在这里",
+    "在這裡",
+    "over here",
+    "right here"
+  ],
+  "sign.there": [
+    "那裏",
+    "在那里",
+    "在那裡",
+    "在那邊",
+    "在那儿",
+    "在那兒",
+    "彼处",
+    "彼處",
+    "right there"
+  ],
+  "sign.cn:there": [
+    "那裏",
+    "在那里",
+    "在那裡",
+    "在那邊",
+    "在那儿",
+    "在那兒",
+    "彼处",
+    "彼處",
+    "right there"
+  ],
+  "sign.near": [
+    "附近的",
+    "离得近",
+    "離得近",
+    "near to",
+    "in the vicinity"
+  ],
+  "sign.first": [
+    "首先",
+    "最先",
+    "first of all"
+  ],
+  "sign.cn:first": [
+    "首先",
+    "最先",
+    "first of all"
+  ],
+  "sign.next": [
+    "the next one"
+  ],
+  "sign.less": [
+    "少一點兒",
+    "少一点儿",
+    "少点儿",
+    "少點兒",
+    "少点",
+    "a bit less",
+    "a little bit less"
+  ],
+  "sign.cn:less": [
+    "少一點兒",
+    "少一点儿",
+    "少点儿",
+    "少點兒",
+    "少点",
+    "a bit less",
+    "a little bit less"
+  ],
+  "sign.half": [
+    "半数",
+    "半數",
+    "二分之一",
+    "one-half"
+  ],
+  "sign.howMuch": [
+    "价钱多少",
+    "價錢多少",
+    "价格多少",
+    "價格多少",
+    "多少钱啊",
+    "多少錢啊",
+    "多少钱呀",
+    "how much does it cost",
+    "what's the price",
+    "what is the price"
+  ],
+  "sign.captions": [
+    "隱藏字幕",
+    "隱藏式字幕",
+    "closed caption",
+    "closed-captioning"
+  ],
+  "sign.photograph": [
+    "拍個照",
+    "拍张照片",
+    "拍張照片",
+    "拍一张照",
+    "拍一張照",
+    "拍一张照片",
+    "拍一張照片",
+    "拍相片",
+    "taking a photo",
+    "taking photos",
+    "take a photograph",
+    "taking a picture",
+    "take pictures",
+    "took a picture",
+    "took a photo"
+  ],
+  "sign.cn:often": [
+    "时常",
+    "時常",
+    "oftentimes"
+  ],
+  "sign.cn:take": [
+    "拿起来",
+    "拿起來"
+  ],
+  "sign.cn:hurry": [
+    "快一些",
+    "快一点儿",
+    "快一點兒",
+    "加快点",
+    "加快點",
+    "hurry it up"
+  ],
+  "sign.cn:howMany": [
+    "几个",
+    "幾個"
+  ],
+  "sign.cn:whatever": [
+    "随便吧",
+    "隨便吧",
+    "都可以的",
+    "都行的",
+    "什么都可以",
+    "什麼都可以",
+    "anything works",
+    "either works",
+    "either is okay",
+    "anything is okay",
+    "any is okay"
+  ],
+  "sign.cn:find": [
+    "搜寻",
+    "搜尋",
+    "寻觅",
+    "尋覓",
+    "找一找",
+    "searching for"
+  ],
+  "sign.cn:wrong": [
+    "错误的",
+    "錯誤的",
+    "搞错了",
+    "搞錯了",
+    "弄错了",
+    "弄錯了",
+    "mistaken"
+  ],
+  "sign.cn:seat": [
+    "座席",
+    "座儿",
+    "座兒"
+  ],
+  "sign.cn:prepare": [
+    "准备一下",
+    "準備一下",
+    "做准备",
+    "做準備",
+    "preparing",
+    "getting ready",
+    "make preparations"
+  ],
+  "sign.cn:listen": [
+    "听一听",
+    "聽一聽",
+    "听听",
+    "聽聽",
+    "听一下",
+    "聽一下",
+    "聽到",
+    "listen to",
+    "listened",
+    "listens",
+    "listening to"
+  ],
+  "sign.cn:throw": [
+    "丟出去",
+    "扔出去",
+    "threw",
+    "thrown",
+    "throwing"
+  ],
+  "sign.cn:pull": [
+    "拉一拉",
+    "拉一下",
+    "pulling",
+    "pulled",
+    "pulls"
+  ],
+  "sign.cn:attention": [
+    "注意一点",
+    "注意一點",
+    "留意一下",
+    "注意下",
+    "pay attention to",
+    "paying attention",
+    "take notice"
+  ],
+  "sign.hope": [
+    "盼望",
+    "期盼",
+    "盼着",
+    "盼著",
+    "但愿",
+    "但願",
+    "hopes",
+    "hoped",
+    "hoping",
+    "hopefully",
+    "期望",
+    "盼望着",
+    "hope that",
+    "hoping that",
+    "hope for",
+    "hoping for"
+  ],
+  "sign.continue": [
+    "繼續",
+    "持续",
+    "持續",
+    "接着做",
+    "繼續做",
+    "continues",
+    "continued",
+    "continuing",
+    "keep going",
+    "keep on",
+    "go on",
+    "carry on",
+    "继续下去",
+    "繼續下去"
+  ],
+  "sign.aunt": [
+    "姑姑",
+    "姑妈",
+    "姑媽",
+    "姑母",
+    "阿姨",
+    "姨妈",
+    "姨媽",
+    "姨母",
+    "舅妈",
+    "舅媽",
+    "伯母",
+    "婶婶",
+    "嬸嬸",
+    "aunts",
+    "auntie",
+    "aunty"
+  ],
+  "sign.uncle": [
+    "叔叔",
+    "舅舅",
+    "舅父",
+    "伯伯",
+    "伯父",
+    "叔父",
+    "姑父",
+    "姨父",
+    "姨夫",
+    "uncles"
+  ],
+  "sign.boy": [
+    "男孩子",
+    "小男孩",
+    "男生",
+    "boys"
+  ],
+  "sign.girl": [
+    "女孩子",
+    "小女孩",
+    "女生",
+    "girls"
+  ],
+  "sign.child": [
+    "小孩子",
+    "小孩",
+    "小朋友",
+    "孩童",
+    "儿童",
+    "兒童",
+    "kid"
+  ],
+  "sign.grandfather": [
+    "祖父",
+    "外祖父",
+    "爷爷",
+    "爺爺",
+    "外公",
+    "姥爷",
+    "姥爺",
+    "grandpa",
+    "granddad",
+    "grandad",
+    "grandfathers"
+  ],
+  "sign.grandmother": [
+    "祖母",
+    "外祖母",
+    "奶奶",
+    "外婆",
+    "姥姥",
+    "grandma",
+    "granny",
+    "grandmothers"
+  ],
+  "sign.future": [
+    "將來",
+    "未来",
+    "未來",
+    "in the future"
+  ],
+  "sign.same": [
+    "一樣",
+    "相同",
+    "相同的",
+    "一样的",
+    "一樣的",
+    "相似",
+    "类似",
+    "類似",
+    "the same",
+    "alike",
+    "similar"
+  ],
+  "sign.bad": [
+    "壞",
+    "坏的",
+    "壞的",
+    "糟糕",
+    "很糟",
+    "差劲",
+    "差勁",
+    "很差"
+  ],
+  "sign.brother": [
+    "哥哥",
+    "弟弟",
+    "哥",
+    "弟",
+    "兄长",
+    "兄長",
+    "兄弟俩",
+    "brothers",
+    "older brother",
+    "younger brother",
+    "big brother",
+    "little brother"
+  ],
+  "sign.baby": [
+    "嬰兒",
+    "小婴儿",
+    "小嬰兒",
+    "小宝宝",
+    "小寶寶",
+    "宝宝",
+    "寶寶",
+    "婴孩",
+    "婴幼儿",
+    "babies",
+    "infant",
+    "infants",
+    "newborn"
+  ],
+  "sign.horse": [
+    "馬",
+    "马匹",
+    "馬匹",
+    "horses"
+  ],
+  "sign.insect": [
+    "蟲子",
+    "虫",
+    "蟲",
+    "昆虫",
+    "昆蟲",
+    "小虫子",
+    "小蟲子",
+    "insects",
+    "bugs"
+  ],
+  "sign.bird": [
+    "鳥",
+    "小鸟",
+    "小鳥",
+    "鸟儿",
+    "鳥兒",
+    "飞鸟",
+    "飛鳥",
+    "birds"
+  ],
+  "sign.cent": [
+    "一美分",
+    "一分钱美金",
+    "cents",
+    "one cent"
+  ],
+  "sign.church": [
+    "教会",
+    "教會",
+    "礼拜堂",
+    "禮拜堂",
+    "churches"
+  ],
+  "sign.cn:hope": [
+    "期盼",
+    "盼望",
+    "盼着",
+    "盼著",
+    "但愿",
+    "但願",
+    "hope for",
+    "hopes",
+    "hoping",
+    "hoped",
+    "hopefully",
+    "期望",
+    "盼望着",
+    "hope that",
+    "hoping that",
+    "hoping for"
+  ],
+  "sign.cn:continue": [
+    "繼續",
+    "持续",
+    "持續",
+    "连续",
+    "連續",
+    "一直",
+    "不停地",
+    "不断地",
+    "不斷地",
+    "continues",
+    "continuing",
+    "continued",
+    "keep on",
+    "go on",
+    "keep going",
+    "carry on",
+    "继续下去",
+    "繼續下去"
+  ],
+  "sign.cn:stop": [
+    "停",
+    "停下",
+    "停一下",
+    "停下来",
+    "停下來",
+    "停止了",
+    "stop it",
+    "stopped",
+    "stopping"
+  ],
+  "sign.divorce": [
+    "離婚",
+    "离婚了",
+    "divorced"
+  ],
+  "sign.excuseMe": [
+    "打擾一下",
+    "借过一下",
+    "借過一下",
+    "劳驾",
+    "勞駕",
+    "pardon me"
+  ],
+  "sign.out": [
+    "出來",
+    "出来了",
+    "come out",
+    "out of"
+  ],
+  "sign.price": [
+    "價錢",
+    "价钱",
+    "售價",
+    "售价",
+    "價格",
+    "费用",
+    "費用",
+    "prices",
+    "cost",
+    "fee",
+    "fees"
+  ],
+  "sign.separate": [
+    "分開",
+    "分开来",
+    "分開來",
+    "apart",
+    "separated"
+  ],
+  "sign.sheep": [
+    "綿羊",
+    "小绵羊",
+    "小綿羊"
+  ],
+  "sign.singlePerson": [
+    "單身",
+    "单身的",
+    "單身的",
+    "unmarried"
+  ],
+  "sign.tall": [
+    "高個子",
+    "个子高",
+    "個子高",
+    "高大的"
+  ],
+  "sign.rain": [
+    "下着雨",
+    "下著雨",
+    "正下雨",
+    "下雨了",
+    "下雨啦",
+    "在下雨",
+    "raining",
+    "it rains",
+    "it is raining",
+    "it’s raining"
+  ],
+  "sign.snow": [
+    "下着雪",
+    "在下雪",
+    "下雪了",
+    "snowing",
+    "it is snowing"
+  ],
+  "sign.not": [
+    "并不",
+    "並不",
+    "do not",
+    "don’t",
+    "did not",
+    "does not",
+    "doesn’t"
+  ],
+  "sign.cn:rain": [
+    "下着雨",
+    "下著雨",
+    "正下雨",
+    "下雨了",
+    "下雨啦",
+    "在下雨",
+    "raining",
+    "it rains",
+    "it is raining",
+    "it’s raining"
+  ],
+  "sign.cn:snow": [
+    "下着雪",
+    "在下雪",
+    "下雪了",
+    "snowing",
+    "it is snowing"
+  ],
+  "sign.cn:not": [
+    "并不",
+    "並不",
+    "do not",
+    "don’t",
+    "did not",
+    "does not",
+    "doesn’t"
+  ],
+  "sign.happen": [
+    "發生",
+    "发生了",
+    "發生了",
+    "发生过",
+    "發生過",
+    "happens",
+    "happened",
+    "happening",
+    "occur",
+    "occurs",
+    "occurred",
+    "occurring"
+  ]
+}

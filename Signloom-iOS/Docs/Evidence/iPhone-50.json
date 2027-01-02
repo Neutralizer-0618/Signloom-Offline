@@ -1,0 +1,2016 @@
+[
+  {
+    "expression": true,
+    "avatars": [
+      {
+        "value": "woman",
+        "ok": true
+      },
+      {
+        "value": "man",
+        "ok": true
+      },
+      {
+        "value": "woman",
+        "ok": true
+      }
+    ],
+    "viewasl": {
+      "ms": 12936,
+      "ids": [
+        "me",
+        "hope",
+        "you",
+        "can",
+        "descend",
+        "come",
+        "continue"
+      ],
+      "p50": 17,
+      "fps": 60,
+      "query": "我希望你可以不停地下来",
+      "p95": 18,
+      "max": 21,
+      "angle": "view",
+      "over50": 0,
+      "frames": 775,
+      "lang": "asl",
+      "seen": 7,
+      "whole": true,
+      "tokens": 7,
+      "pixels": {
+        "left": 16791,
+        "bottom": 19794,
+        "top": 13809,
+        "glError": 0,
+        "lost": false,
+        "right": 16812
+      },
+      "finished": true
+    },
+    "start": {
+      "lost": false,
+      "right": 40254,
+      "top": 31602,
+      "glError": 0,
+      "left": 37092,
+      "bottom": 45744
+    },
+    "faceasl": {
+      "pixels": {
+        "lost": false,
+        "bottom": 27285,
+        "top": 17532,
+        "glError": 0,
+        "left": 22402,
+        "right": 22415
+      },
+      "fps": 60,
+      "ids": [
+        "me",
+        "hope",
+        "can",
+        "rain",
+        "continue"
+      ],
+      "p50": 17,
+      "query": "我希望雨可以不停的下",
+      "p95": 18,
+      "max": 21,
+      "angle": "face",
+      "over50": 0,
+      "frames": 576,
+      "seen": 5,
+      "ms": 9624,
+      "lang": "asl",
+      "finished": true,
+      "tokens": 5,
+      "whole": true
+    },
+    "paircsl": {
+      "lang": "csl",
+      "ids": [
+        "cn:me",
+        "cn:hope",
+        "cn:you",
+        "cn:can",
+        "cn:descend",
+        "cn:come",
+        "cn:continue"
+      ],
+      "p50": 17,
+      "fps": 60,
+      "query": "我希望你可以不停地下来",
+      "p95": 18,
+      "max": 21,
+      "angle": "pair",
+      "over50": 0,
+      "frames": 802,
+      "tokens": 7,
+      "seen": 7,
+      "ms": 13387,
+      "finished": true,
+      "pixels": {
+        "right": 17122,
+        "lost": false,
+        "top": 17055,
+        "glError": 0,
+        "left": 16949,
+        "bottom": 17016
+      },
+      "whole": true
+    },
+    "locales": {
+      "hant": true,
+      "es": true
+    },
+    "checks": [
+      {
+        "ms": 1,
+        "query": "我希望雨不停的下",
+        "kind": "wish",
+        "ok": true,
+        "lang": "asl"
+      },
+      {
+        "ms": 1,
+        "kind": "wish",
+        "query": "我想你明天来",
+        "ok": true,
+        "lang": "asl"
+      },
+      {
+        "ms": 0,
+        "query": "我希望雨停下来",
+        "kind": "wish",
+        "ok": true,
+        "lang": "asl"
+      },
+      {
+        "ms": 1,
+        "query": "What would you like to drink tomorrow?",
+        "lang": "asl",
+        "ok": true,
+        "kind": "wh"
+      },
+      {
+        "ms": 0,
+        "query": "你明天想喝什么？",
+        "lang": "asl",
+        "ok": true,
+        "kind": "wh"
+      },
+      {
+        "ms": 0,
+        "query": "我不希望明天下雨",
+        "lang": "asl",
+        "ok": true,
+        "kind": "negative"
+      },
+      {
+        "ms": 1,
+        "kind": "negative",
+        "lang": "asl",
+        "ok": true,
+        "query": "我希望明天不下雨"
+      },
+      {
+        "ms": 0,
+        "kind": "time",
+        "query": "明天我想买白鞋",
+        "lang": "asl",
+        "ok": true
+      },
+      {
+        "ms": 1,
+        "query": "我希望雨不停的下",
+        "lang": "csl",
+        "ok": true,
+        "kind": "wish"
+      },
+      {
+        "ms": 0,
+        "query": "我想你明天来",
+        "lang": "csl",
+        "ok": true,
+        "kind": "wish"
+      },
+      {
+        "ms": 0,
+        "query": "我希望雨停下来",
+        "lang": "csl",
+        "ok": true,
+        "kind": "wish"
+      },
+      {
+        "ms": 1,
+        "kind": "wh",
+        "lang": "csl",
+        "ok": true,
+        "query": "What would you like to drink tomorrow?"
+      },
+      {
+        "ms": 0,
+        "query": "你明天想喝什么？",
+        "kind": "wh",
+        "ok": true,
+        "lang": "csl"
+      },
+      {
+        "ms": 1,
+        "kind": "negative",
+        "lang": "csl",
+        "ok": true,
+        "query": "我不希望明天下雨"
+      },
+      {
+        "ms": 0,
+        "query": "我希望明天不下雨",
+        "kind": "negative",
+        "lang": "csl",
+        "ok": true
+      },
+      {
+        "ms": 0,
+        "query": "明天我想买白鞋",
+        "lang": "csl",
+        "ok": true,
+        "kind": "time"
+      }
+    ],
+    "size": [
+      816,
+      564
+    ],
+    "viewcsl": {
+      "seen": 4,
+      "ids": [
+        "cn:me",
+        "cn:hope",
+        "cn:rain",
+        "cn:stop"
+      ],
+      "fps": 60,
+      "p50": 17,
+      "query": "我希望雨停下来",
+      "p95": 18,
+      "max": 22,
+      "angle": "view",
+      "over50": 0,
+      "frames": 463,
+      "tokens": 4,
+      "whole": true,
+      "ms": 7730,
+      "finished": true,
+      "pixels": {
+        "bottom": 19649,
+        "lost": false,
+        "top": 30411,
+        "glError": 0,
+        "left": 38426,
+        "right": 11634
+      },
+      "lang": "csl"
+    },
+    "switches": {
+      "checked": 24,
+      "passed": 24,
+      "ms": 3525,
+      "glError": 0,
+      "lost": false
+    },
+    "newChecks": [
+      {
+        "ms": 5,
+        "query": "我希望你可以不停地下来",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "come",
+          "continue"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望你可以不停的下来",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "come",
+          "continue"
+        ]
+      },
+      {
+        "ms": 3,
+        "query": "我希望你可以不停地下来表示这个意思",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "come",
+          "continue"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望雨可以不停地下",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "can",
+          "rain",
+          "continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望雨可以不停地下来",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "can",
+          "rain",
+          "continue"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望你可以不停地下去",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "go",
+          "continue"
+        ]
+      },
+      {
+        "ms": 5,
+        "query": "先别走，等我一下。",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "first",
+          "not",
+          "walk",
+          "wait",
+          "me"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望你不能下来",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "not",
+          "can",
+          "descend",
+          "come"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望你可以不下来",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "not",
+          "descend",
+          "come"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望你能不停地学手语",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "learn",
+          "sign",
+          "continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "I hope you can keep coming down.",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "come",
+          "continue"
+        ]
+      },
+      {
+        "ms": 7,
+        "query": "小林想吃麻辣烫",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "@X",
+          "@I",
+          "@A",
+          "@O",
+          "@L",
+          "@I",
+          "@N",
+          "want",
+          "eat",
+          "@M",
+          "@A",
+          "@L",
+          "@A",
+          "@T",
+          "@A",
+          "@N",
+          "@G"
+        ]
+      },
+      {
+        "ms": 6,
+        "query": "我希望你可以不停地下来，给我带一盒杨梅",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "come",
+          "continue",
+          "giveMe",
+          "@D",
+          "@A",
+          "@I",
+          "digit1",
+          "@H",
+          "@E",
+          "@B",
+          "@A",
+          "@Y",
+          "@B",
+          "@E",
+          "@R",
+          "@R",
+          "@Y"
+        ]
+      },
+      {
+        "ms": 3,
+        "query": "小区旁边有家螺蛳粉",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "@R",
+          "@E",
+          "@S",
+          "@I",
+          "@D",
+          "@E",
+          "@N",
+          "@T",
+          "@I",
+          "@A",
+          "@L",
+          "@A",
+          "@R",
+          "@E",
+          "@A",
+          "near",
+          "have",
+          "home",
+          "@L",
+          "@U",
+          "@O",
+          "@S",
+          "@I",
+          "@F",
+          "@E",
+          "@N"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我想学习天体物理学",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "want",
+          "learn",
+          "@A",
+          "@S",
+          "@T",
+          "@R",
+          "@O",
+          "@P",
+          "@H",
+          "@Y",
+          "@S",
+          "@I",
+          "@C",
+          "@S"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "明天一点半见",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "tomorrow",
+          "time",
+          "digit1",
+          "digit3",
+          "digit0",
+          "meet"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "I like jasmine tea.",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "like",
+          "@J",
+          "@A",
+          "@S",
+          "@M",
+          "@I",
+          "@N",
+          "@E",
+          "tea"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "Meet at 9:41.",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "meet",
+          "@A",
+          "@T",
+          "time",
+          "digit9",
+          "digit4",
+          "digit1"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我想喝茉莉奶绿",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "want",
+          "drink",
+          "@J",
+          "@A",
+          "@S",
+          "@M",
+          "@I",
+          "@N",
+          "@E",
+          "@M",
+          "@I",
+          "@L",
+          "@K",
+          "@T",
+          "@E",
+          "@A"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "龘齉𠮷",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "@D",
+          "@A",
+          "@N",
+          "@A",
+          "@N",
+          "@G",
+          "@J",
+          "@I"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我想喝水",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "want",
+          "drink",
+          "water"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望你可以不停地下来",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:come",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "我希望你可以不停的下来",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:come",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望你可以不停地下来表示这个意思",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:come",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望雨可以不停地下",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:can",
+          "cn:rain",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "我希望雨可以不停地下来",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:can",
+          "cn:rain",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望你可以不停地下去",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:go",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "先别走，等我一下。",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:first",
+          "cn:not",
+          "cn:walk",
+          "cn:wait",
+          "cn:me"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "我希望你不能下来",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:not",
+          "cn:can",
+          "cn:descend",
+          "cn:come"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望你可以不下来",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:not",
+          "cn:descend",
+          "cn:come"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "我希望你能不停地学手语",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:learn",
+          "cn:sign",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "I hope you can keep coming down.",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:come",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "小林想吃麻辣烫",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:@X",
+          "cn:@I",
+          "cn:@A",
+          "cn:@O",
+          "cn:@L",
+          "cn:@I",
+          "cn:@N",
+          "cn:want",
+          "cn:eat",
+          "cn:@M",
+          "cn:@A",
+          "cn:@L",
+          "cn:@A",
+          "cn:@T",
+          "cn:@A",
+          "cn:@NG"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望你可以不停地下来，给我带一盒杨梅",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:come",
+          "cn:continue",
+          "cn:give",
+          "cn:me",
+          "cn:@D",
+          "cn:@A",
+          "cn:@I",
+          "cn:digit1",
+          "cn:@Y",
+          "cn:@A",
+          "cn:@NG",
+          "cn:@M",
+          "cn:@E",
+          "cn:@I"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "小区旁边有家螺蛳粉",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:small",
+          "cn:@Q",
+          "cn:@UE",
+          "cn:@P",
+          "cn:@A",
+          "cn:@NG",
+          "cn:@B",
+          "cn:@I",
+          "cn:@A",
+          "cn:@N",
+          "cn:have",
+          "cn:home",
+          "cn:@L",
+          "cn:@U",
+          "cn:@O",
+          "cn:@S",
+          "cn:@I",
+          "cn:@F",
+          "cn:@E",
+          "cn:@N"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我想学习天体物理学",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:want",
+          "cn:learn",
+          "cn:day",
+          "cn:@T",
+          "cn:@I",
+          "cn:@W",
+          "cn:@U",
+          "cn:@L",
+          "cn:@I",
+          "cn:@X",
+          "cn:@UE",
+          "cn:@E"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "明天一点半见",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:tomorrow",
+          "cn:time",
+          "cn:digit1",
+          "cn:digit3",
+          "cn:digit0",
+          "cn:meetOnce"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "I like jasmine tea.",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:like",
+          "cn:@J",
+          "cn:@A",
+          "cn:@S",
+          "cn:@M",
+          "cn:@I",
+          "cn:@N",
+          "cn:@E",
+          "cn:tea"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "Meet at 9:41.",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:meet",
+          "cn:@A",
+          "cn:@T",
+          "cn:time",
+          "cn:digit9",
+          "cn:digit4",
+          "cn:digit1"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我想喝茉莉奶绿",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:want",
+          "cn:drink",
+          "cn:@M",
+          "cn:@O",
+          "cn:@L",
+          "cn:@I",
+          "cn:@N",
+          "cn:@A",
+          "cn:@I",
+          "cn:@L",
+          "cn:@UE"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "龘齉𠮷",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:@D",
+          "cn:@A",
+          "cn:@N",
+          "cn:@A",
+          "cn:@NG",
+          "cn:@J",
+          "cn:@I"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "我想喝水",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:want",
+          "cn:drink",
+          "cn:water"
+        ]
+      }
+    ]
+  },
+  {
+    "viewasl": {
+      "finished": true,
+      "ids": [
+        "me",
+        "hope",
+        "rain",
+        "stop"
+      ],
+      "p50": 17,
+      "fps": 60,
+      "query": "我希望雨停下来",
+      "p95": 18,
+      "max": 21,
+      "angle": "view",
+      "over50": 0,
+      "frames": 456,
+      "ms": 7613,
+      "tokens": 4,
+      "lang": "asl",
+      "seen": 4,
+      "pixels": {
+        "left": 36573,
+        "lost": false,
+        "top": 17306,
+        "glError": 0,
+        "right": 48963,
+        "bottom": 68230
+      },
+      "whole": true
+    },
+    "expression": true,
+    "avatars": [
+      {
+        "value": "woman",
+        "ok": true
+      },
+      {
+        "value": "man",
+        "ok": true
+      },
+      {
+        "value": "woman",
+        "ok": true
+      }
+    ],
+    "start": {
+      "left": 37092,
+      "bottom": 45744,
+      "top": 31602,
+      "glError": 0,
+      "lost": false,
+      "right": 40254
+    },
+    "locales": {
+      "hant": true,
+      "es": true
+    },
+    "paircsl": {
+      "seen": 7,
+      "fps": 59.9,
+      "p50": 17,
+      "ids": [
+        "cn:me",
+        "cn:hope",
+        "cn:you",
+        "cn:can",
+        "cn:descend",
+        "cn:go",
+        "cn:continue"
+      ],
+      "query": "我希望你可以不停地下去",
+      "p95": 18,
+      "max": 27,
+      "angle": "pair",
+      "over50": 0,
+      "frames": 801,
+      "ms": 13382,
+      "tokens": 7,
+      "whole": true,
+      "finished": true,
+      "pixels": {
+        "bottom": 17016,
+        "left": 16949,
+        "top": 17055,
+        "glError": 0,
+        "lost": false,
+        "right": 17122
+      },
+      "lang": "csl"
+    },
+    "checks": [
+      {
+        "ms": 1,
+        "query": "我希望雨不停的下",
+        "lang": "asl",
+        "kind": "wish",
+        "ok": true
+      },
+      {
+        "ms": 0,
+        "query": "我想你明天来",
+        "lang": "asl",
+        "ok": true,
+        "kind": "wish"
+      },
+      {
+        "ms": 1,
+        "query": "我希望雨停下来",
+        "kind": "wish",
+        "ok": true,
+        "lang": "asl"
+      },
+      {
+        "ms": 0,
+        "query": "What would you like to drink tomorrow?",
+        "lang": "asl",
+        "kind": "wh",
+        "ok": true
+      },
+      {
+        "ms": 0,
+        "query": "你明天想喝什么？",
+        "lang": "asl",
+        "kind": "wh",
+        "ok": true
+      },
+      {
+        "ms": 1,
+        "query": "我不希望明天下雨",
+        "lang": "asl",
+        "ok": true,
+        "kind": "negative"
+      },
+      {
+        "ms": 0,
+        "query": "我希望明天不下雨",
+        "kind": "negative",
+        "lang": "asl",
+        "ok": true
+      },
+      {
+        "ms": 1,
+        "kind": "time",
+        "lang": "asl",
+        "ok": true,
+        "query": "明天我想买白鞋"
+      },
+      {
+        "ms": 0,
+        "query": "我希望雨不停的下",
+        "lang": "csl",
+        "ok": true,
+        "kind": "wish"
+      },
+      {
+        "ms": 1,
+        "query": "我想你明天来",
+        "lang": "csl",
+        "kind": "wish",
+        "ok": true
+      },
+      {
+        "ms": 0,
+        "query": "我希望雨停下来",
+        "lang": "csl",
+        "ok": true,
+        "kind": "wish"
+      },
+      {
+        "ms": 0,
+        "kind": "wh",
+        "query": "What would you like to drink tomorrow?",
+        "ok": true,
+        "lang": "csl"
+      },
+      {
+        "ms": 1,
+        "kind": "wh",
+        "lang": "csl",
+        "ok": true,
+        "query": "你明天想喝什么？"
+      },
+      {
+        "ms": 0,
+        "query": "我不希望明天下雨",
+        "lang": "csl",
+        "ok": true,
+        "kind": "negative"
+      },
+      {
+        "ms": 1,
+        "query": "我希望明天不下雨",
+        "kind": "negative",
+        "ok": true,
+        "lang": "csl"
+      },
+      {
+        "ms": 0,
+        "kind": "time",
+        "lang": "csl",
+        "ok": true,
+        "query": "明天我想买白鞋"
+      }
+    ],
+    "size": [
+      816,
+      564
+    ],
+    "switches": {
+      "checked": 24,
+      "ms": 3527,
+      "passed": 24,
+      "glError": 0,
+      "lost": false
+    },
+    "facecsl": {
+      "lang": "csl",
+      "fps": 60,
+      "p50": 17,
+      "ids": [
+        "cn:me",
+        "cn:hope",
+        "cn:can",
+        "cn:rain",
+        "cn:continue"
+      ],
+      "query": "我希望雨可以不停地下",
+      "p95": 18,
+      "max": 21,
+      "angle": "face",
+      "over50": 0,
+      "frames": 582,
+      "tokens": 5,
+      "seen": 5,
+      "ms": 9719,
+      "finished": true,
+      "pixels": {
+        "bottom": 16752,
+        "right": 17840,
+        "top": 17438,
+        "glError": 0,
+        "left": 16350,
+        "lost": false
+      },
+      "whole": true
+    },
+    "newChecks": [
+      {
+        "ms": 5,
+        "query": "我希望你可以不停地下来",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "come",
+          "continue"
+        ]
+      },
+      {
+        "ms": 3,
+        "query": "我希望你可以不停的下来",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "come",
+          "continue"
+        ]
+      },
+      {
+        "ms": 3,
+        "query": "我希望你可以不停地下来表示这个意思",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "come",
+          "continue"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望雨可以不停地下",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "can",
+          "rain",
+          "continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望雨可以不停地下来",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "can",
+          "rain",
+          "continue"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望你可以不停地下去",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "go",
+          "continue"
+        ]
+      },
+      {
+        "ms": 5,
+        "query": "先别走，等我一下。",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "first",
+          "not",
+          "walk",
+          "wait",
+          "me"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望你不能下来",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "not",
+          "can",
+          "descend",
+          "come"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望你可以不下来",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "not",
+          "descend",
+          "come"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望你能不停地学手语",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "learn",
+          "sign",
+          "continue"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "I hope you can keep coming down.",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "come",
+          "continue"
+        ]
+      },
+      {
+        "ms": 7,
+        "query": "小林想吃麻辣烫",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "@X",
+          "@I",
+          "@A",
+          "@O",
+          "@L",
+          "@I",
+          "@N",
+          "want",
+          "eat",
+          "@M",
+          "@A",
+          "@L",
+          "@A",
+          "@T",
+          "@A",
+          "@N",
+          "@G"
+        ]
+      },
+      {
+        "ms": 4,
+        "query": "我希望你可以不停地下来，给我带一盒杨梅",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "hope",
+          "you",
+          "can",
+          "descend",
+          "come",
+          "continue",
+          "giveMe",
+          "@D",
+          "@A",
+          "@I",
+          "digit1",
+          "@H",
+          "@E",
+          "@B",
+          "@A",
+          "@Y",
+          "@B",
+          "@E",
+          "@R",
+          "@R",
+          "@Y"
+        ]
+      },
+      {
+        "ms": 3,
+        "query": "小区旁边有家螺蛳粉",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "@R",
+          "@E",
+          "@S",
+          "@I",
+          "@D",
+          "@E",
+          "@N",
+          "@T",
+          "@I",
+          "@A",
+          "@L",
+          "@A",
+          "@R",
+          "@E",
+          "@A",
+          "near",
+          "have",
+          "home",
+          "@L",
+          "@U",
+          "@O",
+          "@S",
+          "@I",
+          "@F",
+          "@E",
+          "@N"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我想学习天体物理学",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "want",
+          "learn",
+          "@A",
+          "@S",
+          "@T",
+          "@R",
+          "@O",
+          "@P",
+          "@H",
+          "@Y",
+          "@S",
+          "@I",
+          "@C",
+          "@S"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "明天一点半见",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "tomorrow",
+          "time",
+          "digit1",
+          "digit3",
+          "digit0",
+          "meet"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "I like jasmine tea.",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "like",
+          "@J",
+          "@A",
+          "@S",
+          "@M",
+          "@I",
+          "@N",
+          "@E",
+          "tea"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "Meet at 9:41.",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "meet",
+          "@A",
+          "@T",
+          "time",
+          "digit9",
+          "digit4",
+          "digit1"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我想喝茉莉奶绿",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "want",
+          "drink",
+          "@J",
+          "@A",
+          "@S",
+          "@M",
+          "@I",
+          "@N",
+          "@E",
+          "@M",
+          "@I",
+          "@L",
+          "@K",
+          "@T",
+          "@E",
+          "@A"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "龘齉𠮷",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "@D",
+          "@A",
+          "@N",
+          "@A",
+          "@N",
+          "@G",
+          "@J",
+          "@I"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我想喝水",
+        "lang": "asl",
+        "ok": true,
+        "ids": [
+          "me",
+          "want",
+          "drink",
+          "water"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望你可以不停地下来",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:come",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望你可以不停的下来",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:come",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "我希望你可以不停地下来表示这个意思",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:come",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望雨可以不停地下",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:can",
+          "cn:rain",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "我希望雨可以不停地下来",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:can",
+          "cn:rain",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望你可以不停地下去",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:go",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "先别走，等我一下。",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:first",
+          "cn:not",
+          "cn:walk",
+          "cn:wait",
+          "cn:me"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "我希望你不能下来",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:not",
+          "cn:can",
+          "cn:descend",
+          "cn:come"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我希望你可以不下来",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:not",
+          "cn:descend",
+          "cn:come"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "我希望你能不停地学手语",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:learn",
+          "cn:sign",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "I hope you can keep coming down.",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:come",
+          "cn:continue"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "小林想吃麻辣烫",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:@X",
+          "cn:@I",
+          "cn:@A",
+          "cn:@O",
+          "cn:@L",
+          "cn:@I",
+          "cn:@N",
+          "cn:want",
+          "cn:eat",
+          "cn:@M",
+          "cn:@A",
+          "cn:@L",
+          "cn:@A",
+          "cn:@T",
+          "cn:@A",
+          "cn:@NG"
+        ]
+      },
+      {
+        "ms": 2,
+        "query": "我希望你可以不停地下来，给我带一盒杨梅",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:hope",
+          "cn:you",
+          "cn:can",
+          "cn:descend",
+          "cn:come",
+          "cn:continue",
+          "cn:give",
+          "cn:me",
+          "cn:@D",
+          "cn:@A",
+          "cn:@I",
+          "cn:digit1",
+          "cn:@Y",
+          "cn:@A",
+          "cn:@NG",
+          "cn:@M",
+          "cn:@E",
+          "cn:@I"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "小区旁边有家螺蛳粉",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:small",
+          "cn:@Q",
+          "cn:@UE",
+          "cn:@P",
+          "cn:@A",
+          "cn:@NG",
+          "cn:@B",
+          "cn:@I",
+          "cn:@A",
+          "cn:@N",
+          "cn:have",
+          "cn:home",
+          "cn:@L",
+          "cn:@U",
+          "cn:@O",
+          "cn:@S",
+          "cn:@I",
+          "cn:@F",
+          "cn:@E",
+          "cn:@N"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "我想学习天体物理学",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:want",
+          "cn:learn",
+          "cn:day",
+          "cn:@T",
+          "cn:@I",
+          "cn:@W",
+          "cn:@U",
+          "cn:@L",
+          "cn:@I",
+          "cn:@X",
+          "cn:@UE",
+          "cn:@E"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "明天一点半见",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:tomorrow",
+          "cn:time",
+          "cn:digit1",
+          "cn:digit3",
+          "cn:digit0",
+          "cn:meetOnce"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "I like jasmine tea.",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:like",
+          "cn:@J",
+          "cn:@A",
+          "cn:@S",
+          "cn:@M",
+          "cn:@I",
+          "cn:@N",
+          "cn:@E",
+          "cn:tea"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "Meet at 9:41.",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:meet",
+          "cn:@A",
+          "cn:@T",
+          "cn:time",
+          "cn:digit9",
+          "cn:digit4",
+          "cn:digit1"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我想喝茉莉奶绿",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:want",
+          "cn:drink",
+          "cn:@M",
+          "cn:@O",
+          "cn:@L",
+          "cn:@I",
+          "cn:@N",
+          "cn:@A",
+          "cn:@I",
+          "cn:@L",
+          "cn:@UE"
+        ]
+      },
+      {
+        "ms": 0,
+        "query": "龘齉𠮷",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:@D",
+          "cn:@A",
+          "cn:@N",
+          "cn:@A",
+          "cn:@NG",
+          "cn:@J",
+          "cn:@I"
+        ]
+      },
+      {
+        "ms": 1,
+        "query": "我想喝水",
+        "lang": "csl",
+        "ok": true,
+        "ids": [
+          "cn:me",
+          "cn:want",
+          "cn:drink",
+          "cn:water"
+        ]
+      }
+    ],
+    "pairasl": {
+      "ms": 12938,
+      "ids": [
+        "me",
+        "hope",
+        "you",
+        "can",
+        "descend",
+        "come",
+        "continue"
+      ],
+      "fps": 60,
+      "p50": 17,
+      "query": "我希望你可以不停地下来",
+      "p95": 18,
+      "max": 22,
+      "angle": "pair",
+      "over50": 0,
+      "frames": 775,
+      "lang": "asl",
+      "tokens": 7,
+      "seen": 7,
+      "whole": true,
+      "pixels": {
+        "lost": false,
+        "left": 35842,
+        "top": 29776,
+        "glError": 0,
+        "right": 35867,
+        "bottom": 41933
+      },
+      "finished": true
+    }
+  }
+]

@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Signloom · iPhone 试用手册</title>
+<link rel="icon" href="Evidence/AppIcon.png">
+<style>
+:root{--pine:#145943;--ink:#123931;--muted:#51675e;--leaf:#d6efab;--line:#d5ded2;--paper:#f6f7f1;--wash:#e6efe2;--amber:#8a4218}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding:16px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--pine);text-underline-offset:4px;text-decoration-thickness:1px}
+button,input,select,textarea{color:inherit;font:inherit}
+:focus-visible{outline:3px solid #cf762a;outline-offset:4px}
+#try{row-gap:24px}
+.field-notes{grid-column:1/-1;background:var(--wash);padding:16px clamp(16px,3vw,25px);border-radius:21px}
+.field-notes>.topline{margin:0;gap:12px}
+.field-notes p{margin-top:4px;color:var(--muted);font-size:14px}
+.noteGrid{display:grid;gap:14px 18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,232px),1fr));margin:18px 0}
+.noteGrid label{display:flex;flex-direction:column;font-size:14px;font-weight:600;gap:4px}
+.noteGrid .full{grid-column:1/-1}
+.noteGrid :is(input,select,textarea){min-height:44px;border-radius:10px;font-size:16px;font-weight:400;width:100%;background:white;border:1px solid #9cb4a7;padding:8px 10px}
+.noteGrid textarea{resize:vertical;min-height:94px}
+.noteActions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.noteActions output{font-size:14px}
+.noteActions button{background:var(--pine);color:white}
+button,summary{cursor:pointer}
+button,.cta{border:0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 17px;border-radius:14px;font-weight:600;color:var(--pine);background:white;box-shadow:0 0 0 1px var(--line);line-height:1.45}
+button:hover,.cta:hover{background:#eef6e9}
+button[aria-pressed=true],.cta{background:var(--pine);color:white;box-shadow:none}
+.cta{gap:20px;text-decoration:none;min-height:49px}
+.cta:hover,button[aria-pressed=true]:hover{background:var(--ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #cf762a;outline-offset:4px}
+h1,h2,h3,p,figure,ul{margin:0}
+h1,h2,h3{line-height:1.28;text-wrap:balance}
+h1{font-size:clamp(38px,4.2vw,57px);letter-spacing:-.04em;font-weight:750;margin:10px 0 17px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.03em}
+h3{font-size:20px}
+.wrap{width:min(1080px,91%);margin:auto}
+header,header nav,.brand,.topline,.actions,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{min-height:92px;border-bottom:1px solid var(--line)}
+header nav{gap:clamp(16px,3.4vw,38px)}
+nav a,.brand{color:inherit;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+.brand{font:bold 30px/1 Georgia,serif;letter-spacing:-1px;gap:10px}
+.brand img{width:39px;height:39px;border-radius:11px}
+.eyebrow{display:block;font-size:12px;letter-spacing:2px;font-weight:700;color:var(--pine);margin-bottom:12px}
+.hero{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(310px,1fr);align-items:center;gap:clamp(34px,6vw,82px);padding:44px 0 50px}
+.lead{font-size:17px;color:var(--muted);max-width:32em}
+.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:24px 0 21px}
+.choice{font-size:15px;padding-inline:8px}
+.guide{min-height:124px;background:var(--wash);padding:19px 22px;border-radius:20px}
+.guide p{font-size:15px;margin-top:6px;color:#325446}
+.actions{justify-content:flex-start;margin-top:25px;flex-wrap:wrap;gap:20px}
+.device{display:grid;justify-items:center;position:relative;gap:15px;padding:18px;isolation:isolate}
+.device:before{content:'';z-index:-1;position:absolute;inset:0;border-radius:42px;background:radial-gradient(ellipse at 93% 8%,#396b59,transparent 72%),var(--ink)}
+.device a{width:min(257px,100%);margin-top:10px}
+.device img{display:block;width:100%;aspect-ratio:0.46;object-fit:contain;background:var(--paper);box-shadow:0 0 0 6px #11201f,0 20px 38px #081d1870;border-radius:36px}
+.device figcaption{color:#e5f2dc;font-size:13px;letter-spacing:.04em;margin-top:3px}
+section+section{border-top:1px solid var(--line);padding:54px 0}
+.split{display:grid;gap:26px;grid-template-columns:1.15fr 1fr}
+.title p{color:var(--muted);margin-top:10px;max-width:37em}
+ul{padding:0;list-style:none}
+.numbers{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:25px}
+.stat{display:flex;flex-direction:column;background:white;border:1px solid var(--line);border-radius:21px;padding:16px 19px}
+.stat strong{font:600 36px/1.3 Georgia,serif;color:var(--pine);font-variant-numeric:tabular-nums}
+.stat small{color:var(--muted);font-size:14px}
+.panel{background:var(--ink);color:white;padding:clamp(20px,3.2vw,32px);border-radius:26px}
+.panel .eyebrow,.panel a,.panel b{color:var(--leaf)}
+.panel li{display:flex;gap:12px;border-bottom:1px solid #ffffff30;padding:14px 0;justify-content:space-between;align-items:center}
+.panel li b{white-space:nowrap}
+.panel small{color:#daeadb}
+.panel p{font-size:14px;margin:18px 0 0;color:#e3efea}
+.panel .actions{font-size:15px}
+.topline{flex-wrap:wrap;margin-bottom:24px}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:19px;background:white;max-height:470px}
+table{width:100%;border-spacing:0;text-align:left;line-height:1.5;font-size:15px}
+td,th{border-bottom:1px solid var(--line);padding:13px 18px}
+tr:last-child td{border:0}
+th{position:sticky;top:0;font-size:14px;background:var(--wash)}
+td:first-child,summary span{font:italic 19px/1.4 Georgia;color:var(--pine)}
+td:nth-child(2){font-weight:620}
+td:nth-child(n+3),th:nth-child(n+3){white-space:nowrap}
+td small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.spelling{color:var(--amber);font-weight:620}
+#themes{margin-top:36px;padding-top:26px;border-top:1px dashed #a2b9a9}
+#themes>.topline{margin-bottom:16px}
+#themes .title p{font-size:15px;max-width:45em}
+#themes article{border-radius:18px;background:white;border:1px solid var(--line);padding:15px 18px;break-inside:avoid}
+#themes h3{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;font-size:17px}
+#themes h3 small{color:var(--muted);font-weight:500;font-size:13px}
+#themes article div{font-size:14px;margin:6px 0 8px;color:var(--muted)}
+#themes article b{color:var(--pine)}
+#themes article p{padding:9px 12px;background:var(--paper);border-radius:11px;font-size:15px}
+#topicList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:12px}
+#topicList article:last-child:nth-child(3n+1){grid-column:auto/-1}
+@media (min-width:967px){#topicList article:last-child:nth-child(3n+1){grid-column:1/-1}}
+.hint{color:var(--muted);font-size:14px;margin-top:15px}
+details{border-top:1px solid var(--line)}
+details[open]{padding-bottom:18px}
+summary{display:flex;align-items:baseline;gap:18px;font-weight:640;line-height:1.45;list-style:none;padding:18px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";margin-left:auto;align-self:center;font-weight:400;font-size:23px;line-height:1}
+details[open] summary:after{content:"−"}
+details>div{display:grid;gap:10px;overflow-wrap:anywhere;max-width:880px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 24px;line-height:1.8;color:#395449}
+details b{color:var(--ink);margin-right:7px}
+#q{width:min(260px,100%);min-height:44px;padding:10px 15px;border-radius:13px;border:1px solid #a9bbaa;outline-offset:0}
+.checklist{margin:15px 0 8px}
+.checklist label{display:flex;align-items:flex-start;cursor:pointer;gap:13px;padding:13px 0;line-height:1.55;border-bottom:1px solid var(--line);color:#3b594e}
+.checklist strong{display:block;color:var(--ink);margin-bottom:2px}
+.checklist input{margin:2px 0 0;width:21px;height:21px;accent-color:var(--pine);flex-shrink:0}
+.checklist input:checked+span strong{color:var(--pine)}
+.groupbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px;padding-top:7px}
+.groupbar output{color:var(--pine);font-weight:640}
+.groupbar button{font-size:14px;padding:6px 15px}
+input::placeholder{color:#63746a}
+.steps{padding-left:1.4em}
+.steps li{padding:8px 0}
+.steps strong{display:block}
+footer{padding:22px 0 35px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;flex-wrap:wrap}
+@media(max-width:830px){
+ .hero{gap:24px;grid-template-columns:minmax(0,1fr) minmax(240px,.84fr)}
+ .split{grid-template-columns:1fr}
+ .lead{font-size:16px}
+ .choice{font-size:14px;padding-inline:6px}
+ .guide{min-height:unset}
+ .actions{gap:14px}
+ h1{font-size:38px}
+}
+@media(max-width:665px){
+ header{flex-wrap:wrap;min-height:0;gap:14px;padding:19px 0 13px}
+ header nav{width:100%;font-size:14px;gap:10px}
+ .brand{font-size:26px}
+ .brand img{width:32px;height:32px}
+ .hero{display:flex;flex-direction:column;align-items:stretch;padding:30px 0}
+ h1{font-size:clamp(31px,8.3vw,44px)}
+ .choices{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:22px 0 16px}
+ .choice{font-size:14px;padding:7px 2px}
+ .actions{font-size:14px}
+ .guide{padding:16px 17px}
+ .device:before{border-radius:28px}
+ .hero>div{display:contents}
+ .hero{gap:0}
+ .device{margin-top:7px}
+ .guide,.hero .actions{order:2;margin-top:16px}
+ section+section{padding:35px 0}
+ .topline{gap:15px}
+ .stat{padding:14px}
+ .stat strong{font-size:31px}
+ table,td small,th{font-size:13px}
+ td,th{padding:10px 6px}
+ th:first-child,td:first-child{display:none}
+ .panel{padding:20px}
+ .panel b{font-size:14px}
+ details>div{padding:16px}
+ summary{font-size:15px;gap:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header id="home">
+  <a class="brand" href="#home"><img alt="" src="Evidence/AppIcon.png">Signloom</a>
+  <nav aria-label="手册"><a href="#try">真机试用</a><a href="#check">测试结果</a><a href="#daily">日常对话</a><a href="#history">迭代记录</a></nav>
+</header>
+<main>
+<section class="hero" aria-label="iPhone 画面预览">
+  <div>
+    <span class="eyebrow">SIGNLOOM &nbsp; / &nbsp; IPHONE 试用手册</span>
+    <h1>约朋友喝咖啡，<br>怎么聊近况？</h1>
+    <p class="lead">用三个短语练一整句。切换前两张模拟器截图，看「下午」「一起喝咖啡」「聊最近的事」分别从哪里开始。</p>
+    <div class="choices" aria-label="选择场景">{{--SCENES--}}</div>
+    <div class="guide" aria-live="polite"><h3 id="caption">{{--TITLE--}}</h3><p id="body">{{--INTRO--}}</p></div>
+    <div class="actions"><a class="cta" href="#try">在 iPhone 上试用 <span aria-hidden="true">↓</span></a><a href="#history">看全部 {{--N--}} 轮更新</a></div>
+  </div>
+  <figure class="device">
+    <a target="_blank" id="enlarge" href="Evidence/{{--DEFAULT--}}.png" rel="noopener"><img id="preview" src="Evidence/{{--DEFAULT--}}.png" alt="{{--TITLE--}}"></a>
+    <figcaption>模拟器截图 · 点图查看大图</figcaption>
+  </figure>
+</section>
+<section class="split" id="try">
+  <div class="title">
+    <span class="eyebrow">01 &nbsp; / &nbsp; 安装</span>
+    <h2>在 Xcode 里运行</h2>
+    <p>解压工程，打开 <strong>Signloom.xcodeproj</strong>，选 Signloom。使用 iPhone 模拟器时，选择机型后按 ⌘R 即可。</p>
+    <ol class="steps">
+      <li>真机试用时，在 Xcode 的 Apple Accounts 中添加自己的 Apple 账户。</li>
+      <li>选择 Signloom 应用目标，在 Signing &amp; Capabilities 中开启自动签名，选择自己的 Team。标识冲突时再改 Bundle Identifier。</li>
+      <li>连接并解锁 iPhone，按系统提示配对、信任电脑并启用开发者模式。选中手机，按 ⌘R。</li>
+    </ol>
+    <a href="https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices" target="_blank" rel="noopener">Apple 真机运行说明 ↗</a>
+  </div>
+  <div>
+    <span class="eyebrow">02 &nbsp; / &nbsp; 十分钟试用</span>
+    <h2>先试这五件事</h2>
+    <ul class="checklist">
+      <li><label><input type="checkbox"><span><strong>切换意思再换句</strong>输入「什么时候可以出去转一转」，先选「一起出去玩」，再点「出去走走」。换成「我想喝水」，检查是否保留了上句的提示。</span></label></li>
+      <li><label><input type="checkbox"><span><strong>换个角度看「水」</strong>切到逐词练习，点最后一个词，再选同步对照。调至半速，在两个视角核对同一帧。</span></label></li>
+      <li><label><input type="checkbox"><span><strong>回答朋友的问题</strong>从探索里选双人对话，再去复习辨认语气。试着只看眉眼，答完以后对比同一刻的陈述与提问。</span></label></li>
+      <li><label><input type="checkbox"><span><strong>把同一组换个方向再练</strong>从「复习」进入双向回忆。看手势猜意思，揭晓后自评。完成一轮后选另一方向，读句子，自己打。</span></label></li>
+      <li><label><input type="checkbox"><span><strong>临时给朋友看</strong>打出 “Gate B12 at 4:30?”，点大字按钮，请朋友回复。结束后清空对话。用飞行模式再试一次。</span></label></li>
+    </ul>
+    <div class="groupbar"><output id="count" aria-live="polite">已试 0 / 5 项</output><button type="button" id="reset">取消勾选</button></div>
+  </div>
+  <div class="field-notes">
+    <div class="topline">
+      <div><h3>试用时哪里不顺手？</h3><p>在电脑上边试边记，勾选和文字都只留在本页。关闭前可自行导出文本。</p></div>
+      <button type="button" id="addNotes" aria-controls="notes" aria-expanded="false">记录试用反馈</button>
+    </div>
+    <form id="notes" hidden autocomplete="off">
+      <div class="noteGrid">
+        <label>机型与系统<input id="model" placeholder="例如 iPhone 17e · iOS 26.5" maxlength="80"></label>
+        <label>手语<select id="dialect"><option>美国手语 ASL</option><option>中国手语 CSL</option><option>两种手语</option><option>与手语语种无关</option></select></label>
+        <label>试用环节<select id="part"><option>搜词换句</option><option>手势与视角</option><option>表情与时机</option><option>双人对话</option><option>辨认与复习</option><option>大字交流</option><option>安装与运行</option><option>其他</option></select></label>
+        <label class="full">当时怎么操作的？<input id="reproduce" maxlength="450" placeholder="例如「你想喝水吗？」→ 同步对照 → 0.5× → 水"></label>
+        <label class="full">看到了什么？希望怎样改？<textarea id="note" rows="3" placeholder="可以记录手势、朝向或表情变化的时间点。请使用示例句，避开真实姓名、聊天、地址和联系方式。"></textarea></label>
+      </div>
+      <div class="noteActions"><button type="submit">导出本地文本</button><output id="noteSaved" aria-live="polite">不会自动上传或发送。</output></div>
+    </form>
+  </div>
+</section>
+<section class="split" id="check">
+  <div class="title">
+    <span class="eyebrow">03 &nbsp; / &nbsp; 质量核对</span>
+    <h2>哪些已经验证？</h2>
+    <p>本轮复测 37 句小聚邀约和 15 句容易误解的说法。37 句中，ASL 有 31 句不含指拼，CSL 有 20 句。画面抽样检查了动作是否可见、词条和步骤是否正确。手形、语法、表情是否自然，还需要聋人教师和熟练使用者评估。</p>
+    <div class="numbers">
+      <a class="stat" href="Evidence/catalogue.json"><strong>{{--PLANS--}}</strong><small>离线课程加载</small></a>
+      <a class="stat" href="Evidence/Sweep.csv"><strong>{{--FRAMES--}}</strong><small>手势关键帧</small></a>
+      <a class="stat" href="Evidence/contrasts.json"><strong>31 + 10</strong><small>ASL 与 CSL 语气对照组</small></a>
+      <a class="stat" href="Evidence/everyday.json"><strong>120</strong><small>日常例句加载</small></a>
+    </div>
+  </div>
+  <aside class="panel">
+    <span class="eyebrow">XCODE &nbsp; / &nbsp; 自动化测试</span>
+    <ul><li><span>iPhone 17 Pro 模拟器<br><small>iOS 26.5 · 第 52 轮</small></span><b>73 项通过</b></li></ul>
+    <p>本轮的离线练习检查涵盖 291 次查询。点「练习说明」查看哪些表达还需要指拼。</p>
+    <div class="actions"><a href="Coffee.md">练习说明</a><a href="Evidence/CoffeeChecks.json">分句检查</a></div>
+    <div class="actions"><a href="Evidence/Run52.json">逐项结果</a><a href="Verification.md">验证说明</a></div>
+  </aside>
+</section>
+<section id="daily">
+  <div class="topline">
+    <div class="title"><span class="eyebrow">04 &nbsp; / &nbsp; 衣食住行</span><h2>30 句日常交流</h2>
+      <p>从约饭、购物、出行和朋友聊天中选取的测试样本。ASL 有 28 句无需指拼，中国手语有 26 句。可以单独查看需要拆成字母练习的内容。</p></div>
+    <button type="button" aria-pressed="false" id="filter">只看含指拼的句子</button>
+  </div>
+  <div tabindex="0" aria-label="可滚动的日常例句表" class="tablewrap">
+    <table>
+      <thead><tr><th scope="col">序号</th><th scope="col">中英文原句</th><th scope="col">ASL</th><th scope="col">中国手语</th></tr></thead>
+      <tbody>{{--EXAMPLES--}}</tbody>
+    </table>
+  </div>
+  <p class="hint"><span id="rowCount" aria-live="polite">显示 30 句</span> · 组合动作也计入「无需指拼」。<a href="Everyday.md">查看自由输入与缺词情况</a></p>
+  <div id="themes">
+    <div class="topline">
+      <div class="title"><h2>一问一答，先从哪里练？</h2><p>在「探索 → 日常对话」里可练 100 组问答。问题和回答都无需指拼的，ASL 有 83 组，CSL 有 74 组，其中 65 组两边都满足。下方每个场景各挑了一个两边都可以直接试的例子。</p></div>
+      <button type="button" id="expandTopics" aria-expanded="false" aria-controls="topicList">查看 10 个场景</button>
+    </div>
+    <div id="topicList" hidden>{{--TOPICS--}}</div>
+    <p class="hint"><a href="Evidence/Conversations.csv" download>下载 100 组中英文问答与核对表</a> · 每个问句和答句分别标明是否含指拼，留有手形、表情与语义的复核栏。</p>
+  </div>
+</section>
+<section id="history">
+  <div class="topline">
+    <div class="title"><span class="eyebrow">05 &nbsp; / &nbsp; 从初版开始</span><h2>{{--N--}} 轮发现、改动和复测</h2><p>从最近的改动往回看，也可以按关键词查找。<a href="Evidence/00-base.png" target="_blank" rel="noopener">查看初版截图</a></p></div>
+    <input id="q" type="search" placeholder="查找表情、语速、指拼…" aria-label="查找迭代记录">
+  </div>
+  <p hidden id="nothing">没有找到对应记录，试试缩短关键词。</p>
+  <div id="entries">{{--LOG--}}</div>
+</section>
+</main>
+<footer><span>Signloom · iPhone 本地试用版 &nbsp; / &nbsp; iOS 17+</span><a href="#home">回到顶部 ↑</a></footer>
+</div>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const checks=[...document.querySelectorAll('.checklist input')];
+function progress(){
+  const n=checks.filter(c=>c.checked).length;
+  el('count').textContent='已试 '+n+' / '+checks.length+' 项';
+  el('reset').hidden=n===0;
+}
+checks.forEach(c=>c.addEventListener('change',progress));
+el('reset').addEventListener('click',()=>{checks.forEach(c=>c.checked=false);progress();checks[0].focus({preventScroll:true})});
+window.addEventListener('pageshow',progress);
+progress();
+el('addNotes').addEventListener('click',()=>{
+  const show=el('notes').hidden;
+  el('notes').hidden=!show;
+  el('addNotes').setAttribute('aria-expanded',String(show));
+  el('addNotes').textContent=show?'收起记录':'记录试用反馈';
+  if(show) el('model').focus();
+});
+el('notes').addEventListener('submit',event=>{
+  event.preventDefault();
+  const value=id=>el(id).value.trim()||'未填写';
+  const lines=['Signloom · iPhone 试用反馈 · 第 {{--N--}} 轮',new Date().toLocaleString(), '',
+     '机型与系统    '+value('model'),'手语    '+value('dialect'),'试用环节    '+value('part'),'',
+     '操作步骤',value('reproduce'),'','观察和建议',value('note'),'','试用清单',
+     ...checks.map(box=>(box.checked?'[x] ':'[ ] ')+box.nextElementSibling.querySelector('strong').textContent)];
+  const blob=new Blob(['\ufeff',lines.join('\n')+'\n'],{type:'text/plain;charset=utf-8'});
+  const download=document.createElement('a');
+  const url=URL.createObjectURL(blob);
+  download.href=url;
+  download.download='Signloom-notes-'+new Date().toISOString().slice(0,19).replace(/:/g,'-')+'.txt';
+  document.body.appendChild(download);
+  download.click();
+  download.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  el('noteSaved').textContent='已请求下载。请在浏览器下载列表查看文本。';
+});
+const choices=[...document.querySelectorAll('.choice')];
+for(const btn of choices)btn.addEventListener('click',()=>{
+  choices.forEach(c=>c.setAttribute('aria-pressed',c===btn?'true':'false'));
+  const {caption,body,shot}=btn.dataset;
+  el('caption').textContent=caption;
+  el('body').textContent=body;
+  el('preview').alt=caption;
+  el('preview').src=el('enlarge').href='Evidence/'+shot+'.png';
+});
+el('filter').addEventListener('click',()=>{
+  const enabled=el('filter').getAttribute('aria-pressed')!=='true';
+  el('filter').setAttribute('aria-pressed',String(enabled));
+  el('filter').textContent=enabled?'显示全部句子':'只看含指拼的句子';
+  let count=0;
+  document.querySelectorAll('tbody tr').forEach(r=>{r.hidden=enabled&&r.dataset.spell!=='1';if(!r.hidden)count++;});
+  document.querySelector('.tablewrap').scrollTop=0;
+  el('rowCount').textContent='显示 '+count+' 句';
+});
+el('expandTopics').addEventListener('click',()=>{
+  const show=el('topicList').hidden;
+  el('topicList').hidden=!show;
+  el('expandTopics').setAttribute('aria-expanded',String(show));
+  el('expandTopics').textContent=show?'收起场景':'查看 10 个场景';
+});
+el('q').addEventListener('input',()=>{
+  const query=el('q').value.trim().toLowerCase();
+  let count=0;
+  document.querySelectorAll('details').forEach(s=>{s.hidden=!s.textContent.toLowerCase().includes(query); if(!s.hidden)count++;});
+  el('nothing').hidden=count>0;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,682 @@
+{
+  "plans": 4168,
+  "bySection": {
+    "sign": 1368,
+    "scene": 800,
+    "daily": 976,
+    "menu": 660,
+    "sample": 192,
+    "face": 172
+  },
+  "failures": [],
+  "spellingMismatch": [],
+  "translationMismatch": [],
+  "cueMismatch": [
+    {
+      "key": "turn.15",
+      "lang": "asl",
+      "zh": "我喜欢猫，也喜欢狗。",
+      "en": "I like cats and dogs.",
+      "zhCue": "split/-1/-1",
+      "enCue": "other/-1/-1",
+      "ids": [
+        "me",
+        "like",
+        "cat",
+        "like",
+        "dog"
+      ]
+    },
+    {
+      "key": "turn.24",
+      "lang": "asl",
+      "zh": "请慢一点，可以吗？",
+      "en": "Could you slow down a bit?",
+      "zhCue": "split/-1/-1",
+      "enCue": "raise/3/3",
+      "ids": [
+        "please",
+        "slow",
+        "little",
+        "can"
+      ]
+    },
+    {
+      "key": "turn.28",
+      "lang": "asl",
+      "zh": "视频有字幕吗？",
+      "en": "Does the video have captions?",
+      "zhCue": "raise/2/2",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "video",
+        "have",
+        "captions"
+      ]
+    },
+    {
+      "key": "turn.32",
+      "lang": "asl",
+      "zh": "你在干嘛？",
+      "en": "What are you doing?",
+      "zhCue": "check/-1/-1",
+      "enCue": "wh/1/1",
+      "ids": [
+        "you",
+        "whatDo"
+      ]
+    },
+    {
+      "key": "turn.40",
+      "lang": "asl",
+      "zh": "你累不累？",
+      "en": "Are you tired?",
+      "zhCue": "check/-1/-1",
+      "enCue": "raise/1/1",
+      "ids": [
+        "you",
+        "tired"
+      ]
+    },
+    {
+      "key": "turn.63",
+      "lang": "asl",
+      "zh": "我在学手语，想和你聊天。",
+      "en": "I'm learning to sign so I can chat with you.",
+      "zhCue": "split/-1/-1",
+      "enCue": "other/-1/-1",
+      "ids": [
+        "me",
+        "learn",
+        "sign",
+        "want",
+        "you",
+        "chat"
+      ]
+    },
+    {
+      "key": "turn.64",
+      "lang": "asl",
+      "zh": "你想见面聊吗？",
+      "en": "Want to meet and chat?",
+      "zhCue": "raise/3/3",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "you",
+        "want",
+        "meet",
+        "chat"
+      ]
+    },
+    {
+      "key": "turn.68",
+      "lang": "asl",
+      "zh": "今天晚上一起吃饭吗？",
+      "en": "Shall we have dinner together tonight?",
+      "zhCue": "raise/3/3",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "today",
+        "night",
+        "together",
+        "eat"
+      ]
+    },
+    {
+      "key": "turn.80",
+      "lang": "asl",
+      "zh": "你想喝奶茶吗？",
+      "en": "Want some milk tea?",
+      "zhCue": "raise/4/4",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "you",
+        "want",
+        "drink",
+        "milk",
+        "tea"
+      ]
+    },
+    {
+      "key": "turn.99",
+      "lang": "asl",
+      "zh": "我要一份蛋炒饭。",
+      "en": "One order of egg fried rice, please.",
+      "zhCue": "partial/-1/-1",
+      "enCue": "split/-1/-1",
+      "ids": [
+        "me",
+        "want",
+        "digit1",
+        "egg",
+        "@S",
+        "@T",
+        "@I",
+        "@R",
+        "@F",
+        "@R",
+        "@Y",
+        "rice"
+      ]
+    },
+    {
+      "key": "turn.118",
+      "lang": "asl",
+      "zh": "我们坐公交车吗？",
+      "en": "Should we take the bus?",
+      "zhCue": "raise/1/1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "we",
+        "bus"
+      ]
+    },
+    {
+      "key": "turn.128",
+      "lang": "asl",
+      "zh": "到家给我发个消息，好吗？",
+      "en": "Will you text me when you get home?",
+      "zhCue": "split/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "arrive",
+        "home",
+        "textMessage",
+        "me",
+        "good"
+      ]
+    },
+    {
+      "key": "turn.132",
+      "lang": "asl",
+      "zh": "我在学校等你，好吗？",
+      "en": "Shall I wait for you at school?",
+      "zhCue": "split/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "me",
+        "school",
+        "wait",
+        "you",
+        "good"
+      ]
+    },
+    {
+      "key": "turn.136",
+      "lang": "asl",
+      "zh": "周末一起去买菜吗？",
+      "en": "Shall we shop for groceries this weekend?",
+      "zhCue": "raise/4/4",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "weekend",
+        "together",
+        "go",
+        "buy",
+        "vegetable"
+      ]
+    },
+    {
+      "key": "turn.140",
+      "lang": "asl",
+      "zh": "家里还有牛奶吗？",
+      "en": "Is there any milk at home?",
+      "zhCue": "raise/3/3",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "home",
+        "still",
+        "have",
+        "milk"
+      ]
+    },
+    {
+      "key": "turn.146",
+      "lang": "asl",
+      "zh": "苹果贵吗？",
+      "en": "Are apples expensive?",
+      "zhCue": "raise/1/1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "apple",
+        "expensive"
+      ]
+    },
+    {
+      "key": "turn.160",
+      "lang": "asl",
+      "zh": "这条裤子贵吗？",
+      "en": "Are these pants expensive?",
+      "zhCue": "raise/2/2",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "this",
+        "pants",
+        "expensive"
+      ]
+    },
+    {
+      "key": "turn.174",
+      "lang": "asl",
+      "zh": "家里还有米饭吗？",
+      "en": "Is there any rice left at home?",
+      "zhCue": "raise/3/3",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "home",
+        "still",
+        "have",
+        "rice"
+      ]
+    },
+    {
+      "key": "turn.188",
+      "lang": "asl",
+      "zh": "今晚一起看电影吗？",
+      "en": "Want to watch a movie tonight?",
+      "zhCue": "raise/4/4",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "today",
+        "night",
+        "together",
+        "see",
+        "movie"
+      ]
+    },
+    {
+      "key": "turn.192",
+      "lang": "asl",
+      "zh": "打篮球吗？",
+      "en": "Want to play basketball?",
+      "zhCue": "raise/1/1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "want",
+        "basketball"
+      ]
+    },
+    {
+      "key": "turn.194",
+      "lang": "asl",
+      "zh": "一起玩游戏吗？",
+      "en": "Want to play a game together?",
+      "zhCue": "raise/2/2",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "together",
+        "play",
+        "game"
+      ]
+    },
+    {
+      "key": "turn.196",
+      "lang": "asl",
+      "zh": "周末一起去图书馆吗？",
+      "en": "Shall we go to the library this weekend?",
+      "zhCue": "raise/3/3",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "weekend",
+        "together",
+        "go",
+        "library"
+      ]
+    },
+    {
+      "key": "sample.34",
+      "lang": "asl",
+      "zh": "我不明白",
+      "en": "I don’t understand.",
+      "zhCue": "checkNo/-1/-1",
+      "enCue": "no/1/2",
+      "ids": [
+        "me",
+        "not",
+        "understand"
+      ]
+    },
+    {
+      "key": "sample.47",
+      "lang": "asl",
+      "zh": "我累了，想睡觉",
+      "en": "I’m tired and want to sleep.",
+      "zhCue": "split/-1/-1",
+      "enCue": "other/-1/-1",
+      "ids": [
+        "me",
+        "tired",
+        "want",
+        "sleep"
+      ]
+    },
+    {
+      "key": "contrast.waterWant.0",
+      "lang": "asl",
+      "zh": "你想要水。",
+      "en": "You want water.",
+      "zhCue": "other/-1/-1",
+      "enCue": "statement/-1/-1",
+      "ids": [
+        "you",
+        "want",
+        "water"
+      ]
+    },
+    {
+      "key": "turn.15",
+      "lang": "csl",
+      "zh": "我喜欢猫，也喜欢狗。",
+      "en": "I like cats and dogs.",
+      "zhCue": "split/-1/-1",
+      "enCue": "other/-1/-1",
+      "ids": [
+        "cn:me",
+        "cn:like",
+        "cn:cat",
+        "cn:also",
+        "cn:like",
+        "cn:dog"
+      ]
+    },
+    {
+      "key": "turn.24",
+      "lang": "csl",
+      "zh": "请慢一点，可以吗？",
+      "en": "Could you slow down a bit?",
+      "zhCue": "split/-1/-1",
+      "enCue": "checkCSL/-1/-1",
+      "ids": [
+        "cn:please",
+        "cn:slow",
+        "cn:little",
+        "cn:can"
+      ]
+    },
+    {
+      "key": "turn.32",
+      "lang": "csl",
+      "zh": "你在干嘛？",
+      "en": "What are you doing?",
+      "zhCue": "check/-1/-1",
+      "enCue": "cslWh/2/2",
+      "ids": [
+        "cn:you",
+        "cn:do",
+        "cn:what"
+      ]
+    },
+    {
+      "key": "turn.40",
+      "lang": "csl",
+      "zh": "你累不累？",
+      "en": "Are you tired?",
+      "zhCue": "check/-1/-1",
+      "enCue": "checkCSL/-1/-1",
+      "ids": [
+        "cn:you",
+        "cn:tired"
+      ]
+    },
+    {
+      "key": "turn.63",
+      "lang": "csl",
+      "zh": "我在学手语，想和你聊天。",
+      "en": "I'm learning to sign so I can chat with you.",
+      "zhCue": "split/-1/-1",
+      "enCue": "other/-1/-1",
+      "ids": [
+        "cn:me",
+        "cn:learn",
+        "cn:sign",
+        "cn:want",
+        "cn:you",
+        "cn:chat"
+      ]
+    },
+    {
+      "key": "turn.64",
+      "lang": "csl",
+      "zh": "你想见面聊吗？",
+      "en": "Want to meet and chat?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:you",
+        "cn:want",
+        "cn:meetOnce",
+        "cn:chat"
+      ]
+    },
+    {
+      "key": "turn.68",
+      "lang": "csl",
+      "zh": "今天晚上一起吃饭吗？",
+      "en": "Shall we have dinner together tonight?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:today",
+        "cn:evening",
+        "cn:together",
+        "cn:eat"
+      ]
+    },
+    {
+      "key": "turn.80",
+      "lang": "csl",
+      "zh": "你想喝奶茶吗？",
+      "en": "Want some milk tea?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:you",
+        "cn:want",
+        "cn:drink",
+        "cn:milk",
+        "cn:tea"
+      ]
+    },
+    {
+      "key": "turn.99",
+      "lang": "csl",
+      "zh": "我要一份蛋炒饭。",
+      "en": "One order of egg fried rice, please.",
+      "zhCue": "partial/-1/-1",
+      "enCue": "split/-1/-1",
+      "ids": [
+        "cn:me",
+        "cn:want",
+        "cn:digit1",
+        "cn:egg",
+        "cn:@CH",
+        "cn:@A",
+        "cn:@O",
+        "cn:rice"
+      ]
+    },
+    {
+      "key": "turn.128",
+      "lang": "csl",
+      "zh": "到家给我发个消息，好吗？",
+      "en": "Will you text me when you get home?",
+      "zhCue": "split/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:arrive",
+        "cn:home",
+        "cn:textMessage",
+        "cn:me",
+        "cn:good"
+      ]
+    },
+    {
+      "key": "turn.132",
+      "lang": "csl",
+      "zh": "我在学校等你，好吗？",
+      "en": "Shall I wait for you at school?",
+      "zhCue": "split/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:me",
+        "cn:school",
+        "cn:wait",
+        "cn:you",
+        "cn:good"
+      ]
+    },
+    {
+      "key": "turn.140",
+      "lang": "csl",
+      "zh": "家里还有牛奶吗？",
+      "en": "Is there any milk at home?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:home",
+        "cn:still",
+        "cn:have",
+        "cn:milk"
+      ]
+    },
+    {
+      "key": "turn.146",
+      "lang": "csl",
+      "zh": "苹果贵吗？",
+      "en": "Are apples expensive?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:apple",
+        "cn:expensive"
+      ]
+    },
+    {
+      "key": "turn.160",
+      "lang": "csl",
+      "zh": "这条裤子贵吗？",
+      "en": "Are these pants expensive?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:pants",
+        "cn:expensive"
+      ]
+    },
+    {
+      "key": "turn.174",
+      "lang": "csl",
+      "zh": "家里还有米饭吗？",
+      "en": "Is there any rice left at home?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:home",
+        "cn:still",
+        "cn:have",
+        "cn:rice"
+      ]
+    },
+    {
+      "key": "turn.188",
+      "lang": "csl",
+      "zh": "今晚一起看电影吗？",
+      "en": "Want to watch a movie tonight?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:today",
+        "cn:evening",
+        "cn:together",
+        "cn:look",
+        "cn:movie"
+      ]
+    },
+    {
+      "key": "turn.192",
+      "lang": "csl",
+      "zh": "打篮球吗？",
+      "en": "Want to play basketball?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:want",
+        "cn:basketball"
+      ]
+    },
+    {
+      "key": "turn.194",
+      "lang": "csl",
+      "zh": "一起玩游戏吗？",
+      "en": "Want to play a game together?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:together",
+        "cn:playGame"
+      ]
+    },
+    {
+      "key": "turn.196",
+      "lang": "csl",
+      "zh": "周末一起去图书馆吗？",
+      "en": "Shall we go to the library this weekend?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:weekend",
+        "cn:together",
+        "cn:go",
+        "cn:library"
+      ]
+    },
+    {
+      "key": "sample.2",
+      "lang": "csl",
+      "zh": "你好吗",
+      "en": "How are you?",
+      "zhCue": "checkCSL/-1/-1",
+      "enCue": "check/-1/-1",
+      "ids": [
+        "cn:you",
+        "cn:good"
+      ]
+    },
+    {
+      "key": "sample.47",
+      "lang": "csl",
+      "zh": "我累了，想睡觉",
+      "en": "I’m tired and want to sleep.",
+      "zhCue": "split/-1/-1",
+      "enCue": "partial/-1/-1",
+      "ids": [
+        "cn:me",
+        "cn:tired",
+        "cn:@X",
+        "cn:@I",
+        "cn:@A",
+        "cn:@NG",
+        "cn:@SH",
+        "cn:@U",
+        "cn:@I",
+        "cn:@J",
+        "cn:@UE",
+        "cn:@E"
+      ]
+    },
+    {
+      "key": "contrast.waterWant.0",
+      "lang": "csl",
+      "zh": "你想要水。",
+      "en": "You want water.",
+      "zhCue": "other/-1/-1",
+      "enCue": "statement/-1/-1",
+      "ids": [
+        "cn:you",
+        "cn:want",
+        "cn:water"
+      ]
+    }
+  ],
+  "errors": []
+}

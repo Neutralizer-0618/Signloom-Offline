@@ -1,0 +1,262 @@
+[
+  {
+    "q": "I need to grab my keys before I head out.",
+    "expected": "other",
+    "why": "出门前取钥匙。"
+  },
+  {
+    "q": "You free this afternoon for a cup of coffee? I'd love to hear what you've been up to.",
+    "expected": "coffeeCatch",
+    "why": "两句共同表达喝咖啡、聊近况。"
+  },
+  {
+    "q": "Could you grab my coffee off the counter and bring it here?",
+    "expected": "other",
+    "why": "请人把现成的咖啡拿过来。"
+  },
+  {
+    "q": "Over coffee tomorrow, can we talk about what happened last night?",
+    "expected": "coffeeCatch",
+    "why": "约咖啡讨论昨晚的事。"
+  },
+  {
+    "q": "¿Qué tal si quedamos para un café y hablamos de lo que pasó ayer?",
+    "expected": "coffeeCatch",
+    "why": "西语约喝咖啡谈昨天发生的事。"
+  },
+  {
+    "q": "Want to grab a bite before the movie?",
+    "expected": "meal",
+    "why": "看电影前吃点东西。"
+  },
+  {
+    "q": "¿Te apetece ir a tomar un café mañana?",
+    "expected": "coffee",
+    "why": "西语明天喝咖啡。"
+  },
+  {
+    "q": "Let's grab a quick coffee before the train comes.",
+    "expected": "coffee",
+    "why": "赶车前喝咖啡。"
+  },
+  {
+    "q": "Let's grab a cab to the coffee shop.",
+    "expected": "other",
+    "why": "打车去咖啡店。"
+  },
+  {
+    "q": "Let's skip coffee and just catch up over the phone.",
+    "expected": "other",
+    "why": "跳过咖啡，改用电话。"
+  },
+  {
+    "q": "Wanna grab a latte and tell me what's been going on lately?",
+    "expected": "coffeeCatch",
+    "why": "拿铁属于咖啡，关心最近的事情。"
+  },
+  {
+    "q": "晚点一起去吃个便饭吧。",
+    "expected": "meal",
+    "why": "中文随意约饭。"
+  },
+  {
+    "q": "It's been forever! Let's get coffee and fill each other in.",
+    "expected": "coffeeCatch",
+    "why": "久别后喝咖啡交换近况。"
+  },
+  {
+    "q": "You down to get an iced coffee with me?",
+    "expected": "coffee",
+    "why": "随口邀请喝冰咖啡。"
+  },
+  {
+    "q": "How about we catch up over dinner instead?",
+    "expected": "meal",
+    "why": "叙旧场景是晚餐。"
+  },
+  {
+    "q": "Let's grab some tacos on the way home.",
+    "expected": "meal",
+    "why": "回家路上吃墨西哥卷。"
+  },
+  {
+    "q": "We should do coffee sometime and catch up on life.",
+    "expected": "coffeeCatch",
+    "why": "相约喝咖啡聊生活近况。"
+  },
+  {
+    "q": "Can we grab coffee after work and catch up?",
+    "expected": "coffeeCatch",
+    "why": "下班后喝咖啡叙旧。"
+  },
+  {
+    "q": "Could we meet for coffee later and go over what went down this morning?",
+    "expected": "coffeeCatch",
+    "why": "口语表达回顾今天早上的事。"
+  },
+  {
+    "q": "Gracias, pero hoy no puedo quedar para tomar café.",
+    "expected": "other",
+    "why": "西语婉拒今天喝咖啡。"
+  },
+  {
+    "q": "Can you grab a bag of coffee beans at the store?",
+    "expected": "other",
+    "why": "购买咖啡豆。"
+  },
+  {
+    "q": "好久沒見啦，找天喝咖啡敘敘舊吧！",
+    "expected": "coffeeCatch",
+    "why": "繁体中文邀约叙旧。"
+  },
+  {
+    "q": "要不下午找个地方喝杯咖啡，聊聊最近的事？",
+    "expected": "coffeeCatch",
+    "why": "中文口语邀请并提到最近。"
+  },
+  {
+    "q": "If you're around, let's grab an iced coffee and swap life updates.",
+    "expected": "coffeeCatch",
+    "why": "有空喝冰咖啡交换近况。"
+  },
+  {
+    "q": "Let’s catch up over a couple of cappuccinos after class.",
+    "expected": "coffeeCatch",
+    "why": "课后边喝卡布奇诺边叙旧。"
+  },
+  {
+    "q": "Want to meet for coffee and plan our trip?",
+    "expected": "coffee",
+    "why": "约喝咖啡聊未来计划。"
+  },
+  {
+    "q": "Can we talk about what happened recently without meeting for coffee?",
+    "expected": "other",
+    "why": "想谈近况但不约咖啡。"
+  },
+  {
+    "q": "¿Vamos a comer algo después de clase?",
+    "expected": "meal",
+    "why": "西语下课后吃点东西。"
+  },
+  {
+    "q": "Coffee after class?",
+    "expected": "coffee",
+    "why": "简短的咖啡提议。"
+  },
+  {
+    "q": "等会儿一起去喝杯美式呗。",
+    "expected": "coffee",
+    "why": "美式咖啡的简称。"
+  },
+  {
+    "q": "We can grab coffee after I catch up on my emails.",
+    "expected": "coffee",
+    "why": "赶完邮件再喝咖啡，非叙旧。"
+  },
+  {
+    "q": "Let's catch up on the reading before tomorrow's quiz.",
+    "expected": "other",
+    "why": "补上阅读任务。"
+  },
+  {
+    "q": "How about a cup of joe on the way to work?",
+    "expected": "coffee",
+    "why": "美式口语咖啡别称。"
+  },
+  {
+    "q": "Maybe we could get together for coffee Friday and you could catch me up on the latest.",
+    "expected": "coffeeCatch",
+    "why": "周五喝咖啡了解最新动态。"
+  },
+  {
+    "q": "No thanks, I'll pass on coffee this time.",
+    "expected": "other",
+    "why": "明确婉拒咖啡。"
+  },
+  {
+    "q": "Grab the coffee mug before it falls!",
+    "expected": "other",
+    "why": "接住要掉下来的杯子。"
+  },
+  {
+    "q": "Wanna get a bite to eat at the coffee shop?",
+    "expected": "meal",
+    "why": "咖啡店是地点，目的是吃饭。"
+  },
+  {
+    "q": "Did you catch what she said about the coffee machine?",
+    "expected": "other",
+    "why": "询问是否听清关于机器的话。"
+  },
+  {
+    "q": "下班後要不要去喝拿鐵？",
+    "expected": "coffee",
+    "why": "繁体中文下班喝拿铁。"
+  },
+  {
+    "q": "I'm starving. Let's get something to eat.",
+    "expected": "meal",
+    "why": "饿了相约吃东西。"
+  },
+  {
+    "q": "I don't want to grab coffee or talk about what happened.",
+    "expected": "other",
+    "why": "否定喝咖啡及交谈。"
+  },
+  {
+    "q": "I could really go for a latte right now.",
+    "expected": "coffee",
+    "why": "个人想喝拿铁。"
+  },
+  {
+    "q": "How about catching up over coffee one of these days?",
+    "expected": "coffeeCatch",
+    "why": "先提叙旧，再约咖啡。"
+  },
+  {
+    "q": "謝謝，今天就不去喝咖啡了，改天吧。",
+    "expected": "other",
+    "why": "繁体中文推辞今天的邀约。"
+  },
+  {
+    "q": "Got time for coffee around three to talk about everything that's happened lately?",
+    "expected": "coffeeCatch",
+    "why": "具体时间加回顾最近发生的事。"
+  },
+  {
+    "q": "I'd love to sit down with you over coffee and hear how things have been.",
+    "expected": "coffeeCatch",
+    "why": "想喝咖啡听对方聊近况。"
+  },
+  {
+    "q": "Coffee and a little catch-up this weekend?",
+    "expected": "coffeeCatch",
+    "why": "省略谓语的叙旧邀请。"
+  },
+  {
+    "q": "Got time for a quick lunch?",
+    "expected": "meal",
+    "why": "约吃简餐。"
+  },
+  {
+    "q": "¿Nos tomamos un café esta tarde y nos ponemos al día?",
+    "expected": "coffeeCatch",
+    "why": "西语约喝咖啡交流近况。"
+  },
+  {
+    "q": "Let's get coffee and talk about the new apartment.",
+    "expected": "coffee",
+    "why": "约咖啡聊房子，未指定近况。"
+  },
+  {
+    "q": "帮我拿一下桌上那杯咖啡，谢啦。",
+    "expected": "other",
+    "why": "取物请求。"
+  },
+  {
+    "q": "I’d love to, but I can’t make it for coffee today.",
+    "expected": "other",
+    "why": "礼貌婉拒今天的邀约。"
+  }
+]

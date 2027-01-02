@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "face.0",
+    "zh": "你想喝水。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want drink water",
+        "ok": true,
+        "pose": "still",
+        "kind": "statement",
+        "start": -1,
+        "last": -1,
+        "fraction": 841.6
+      },
+      {
+        "ui": "zh",
+        "signs": "you want drink water",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 841.6
+      },
+      {
+        "ui": "en",
+        "signs": "you want drink water",
+        "ok": true,
+        "pose": "still",
+        "kind": "statement",
+        "start": -1,
+        "last": -1,
+        "fraction": 841.6
+      },
+      {
+        "ui": "en",
+        "signs": "you want drink water",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 841.6
+      }
+    ]
+  },
+  {
+    "id": "face.0",
+    "zh": "你想喝水。",
+    "lang": "csl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:drink cn:water",
+        "ok": true,
+        "pose": "still",
+        "kind": "statement",
+        "start": -1,
+        "last": -1,
+        "fraction": 849
+      },
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:drink cn:water",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 3,
+        "fraction": 849
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:drink cn:water",
+        "ok": true,
+        "pose": "still",
+        "kind": "statement",
+        "start": -1,
+        "last": -1,
+        "fraction": 849
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:drink cn:water",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 3,
+        "fraction": 849
+      }
+    ]
+  },
+  {
+    "id": "contrast.tea.0",
+    "zh": "你想喝茶。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want drink tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 871.5
+      },
+      {
+        "ui": "zh",
+        "signs": "you want drink tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 871.5
+      },
+      {
+        "ui": "en",
+        "signs": "you want drink tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 871.5
+      },
+      {
+        "ui": "en",
+        "signs": "you want drink tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 871.5
+      }
+    ]
+  },
+  {
+    "id": "contrast.tea.0",
+    "zh": "你想喝茶。",
+    "lang": "csl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:drink cn:tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 879
+      },
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:drink cn:tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 3,
+        "fraction": 879
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:drink cn:tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 879
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:drink cn:tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 3,
+        "fraction": 879
+      }
+    ]
+  },
+  {
+    "id": "contrast.coffee.0",
+    "zh": "你喜欢咖啡。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you like coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 818.8
+      },
+      {
+        "ui": "zh",
+        "signs": "you like coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 818.8
+      },
+      {
+        "ui": "en",
+        "signs": "you like coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 818.8
+      },
+      {
+        "ui": "en",
+        "signs": "you like coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 818.8
+      }
+    ]
+  },
+  {
+    "id": "contrast.coffee.0",
+    "zh": "你喜欢咖啡。",
+    "lang": "csl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:like cn:coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 813.5
+      },
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:like cn:coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 2,
+        "fraction": 813.5
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:like cn:coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 813.5
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:like cn:coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 2,
+        "fraction": 813.5
+      }
+    ]
+  },
+  {
+    "id": "contrast.apple.0",
+    "zh": "你想吃苹果。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want eat apple",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 844.6
+      },
+      {
+        "ui": "zh",
+        "signs": "you want eat apple",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 844.6
+      },
+      {
+        "ui": "en",
+        "signs": "you want eat apple",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 844.6
+      },
+      {
+        "ui": "en",
+        "signs": "you want eat apple",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 844.6
+      }
+    ]
+  },
+  {
+    "id": "contrast.rice.0",
+    "zh": "你喜欢米饭。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you like rice",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 824
+      },
+      {
+        "ui": "zh",
+        "signs": "you like rice",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 824
+      },
+      {
+        "ui": "en",
+        "signs": "you like rice",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 824
+      },
+      {
+        "ui": "en",
+        "signs": "you like rice",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 824
+      }
+    ]
+  },
+  {
+    "id": "contrast.noodles.0",
+    "zh": "你想吃面条。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want eat noodles",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 877
+      },
+      {
+        "ui": "zh",
+        "signs": "you want eat noodles",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 877
+      },
+      {
+        "ui": "en",
+        "signs": "you want eat noodles",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 877
+      },
+      {
+        "ui": "en",
+        "signs": "you want eat noodles",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 877
+      }
+    ]
+  },
+  {
+    "id": "contrast.milk.0",
+    "zh": "你想喝牛奶。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want drink milk",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 875.9
+      },
+      {
+        "ui": "zh",
+        "signs": "you want drink milk",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 875.9
+      },
+      {
+        "ui": "en",
+        "signs": "you want drink milk",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 875.9
+      },
+      {
+        "ui": "en",
+        "signs": "you want drink milk",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 875.9
+      }
+    ]
+  },
+  {
+    "id": "contrast.burger.0",
+    "zh": "你想吃汉堡。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want eat hamburger",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 860.8
+      },
+      {
+        "ui": "zh",
+        "signs": "you want eat hamburger",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 860.8
+      },
+      {
+        "ui": "en",
+        "signs": "you want eat hamburger",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 860.8
+      },
+      {
+        "ui": "en",
+        "signs": "you want eat hamburger",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 860.8
+      }
+    ]
+  },
+  {
+    "id": "contrast.home.0",
+    "zh": "你想回家。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want go home",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 867.5
+      },
+      {
+        "ui": "zh",
+        "signs": "you want go home",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 867.5
+      },
+      {
+        "ui": "en",
+        "signs": "you want go home",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 867.5
+      },
+      {
+        "ui": "en",
+        "signs": "you want go home",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 867.5
+      }
+    ]
+  },
+  {
+    "id": "contrast.today.0",
+    "zh": "你今天上班。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "today you work",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 827.2
+      },
+      {
+        "ui": "zh",
+        "signs": "today you work",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 827.2
+      },
+      {
+        "ui": "en",
+        "signs": "today you work",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 827.2
+      },
+      {
+        "ui": "en",
+        "signs": "today you work",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 827.2
+      }
+    ]
+  },
+  {
+    "id": "contrast.tomorrow.0",
+    "zh": "你明天去学校。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "tomorrow you go school",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 869.4
+      },
+      {
+        "ui": "zh",
+        "signs": "tomorrow you go school",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 869.4
+      },
+      {
+        "ui": "en",
+        "signs": "tomorrow you go school",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 869.4
+      },
+      {
+        "ui": "en",
+        "signs": "tomorrow you go school",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 869.4
+      }
+    ]
+  },
+  {
+    "id": "contrast.film.0",
+    "zh": "你想看电影。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want see movie",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 875.9
+      },
+      {
+        "ui": "zh",
+        "signs": "you want see movie",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 875.9
+      },
+      {
+        "ui": "en",
+        "signs": "you want see movie",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 875.9
+      },
+      {
+        "ui": "en",
+        "signs": "you want see movie",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 875.9
+      }
+    ]
+  },
+  {
+    "id": "contrast.walking.0",
+    "zh": "你喜欢走路。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you like walk",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 818.8
+      },
+      {
+        "ui": "zh",
+        "signs": "you like walk",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 818.8
+      },
+      {
+        "ui": "en",
+        "signs": "you like walk",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 818.8
+      },
+      {
+        "ui": "en",
+        "signs": "you like walk",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 818.8
+      }
+    ]
+  },
+  {
+    "id": "contrast.friend.0",
+    "zh": "你是我的朋友。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you my friend",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 795.7
+      },
+      {
+        "ui": "zh",
+        "signs": "you my friend",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 795.7
+      },
+      {
+        "ui": "en",
+        "signs": "you my friend",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 795.7
+      },
+      {
+        "ui": "en",
+        "signs": "you my friend",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 795.7
+      }
+    ]
+  },
+  {
+    "id": "contrast.happy.0",
+    "zh": "你很开心。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you happy",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 724.3
+      },
+      {
+        "ui": "zh",
+        "signs": "you happy",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 1,
+        "last": 1,
+        "fraction": 724.3
+      },
+      {
+        "ui": "en",
+        "signs": "you happy",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 724.3
+      },
+      {
+        "ui": "en",
+        "signs": "you happy",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 1,
+        "last": 1,
+        "fraction": 724.3
+      }
+    ]
+  },
+  {
+    "id": "contrast.tired.0",
+    "zh": "你累了。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you tired",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 733.1
+      },
+      {
+        "ui": "zh",
+        "signs": "you tired",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 1,
+        "last": 1,
+        "fraction": 733.1
+      },
+      {
+        "ui": "en",
+        "signs": "you tired",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 733.1
+      },
+      {
+        "ui": "en",
+        "signs": "you tired",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 1,
+        "last": 1,
+        "fraction": 733.1
+      }
+    ]
+  },
+  {
+    "id": "contrast.hungry.0",
+    "zh": "你饿了。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you hungry",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 733.1
+      },
+      {
+        "ui": "zh",
+        "signs": "you hungry",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 1,
+        "last": 1,
+        "fraction": 733.1
+      },
+      {
+        "ui": "en",
+        "signs": "you hungry",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 733.1
+      },
+      {
+        "ui": "en",
+        "signs": "you hungry",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 1,
+        "last": 1,
+        "fraction": 733.1
+      }
+    ]
+  },
+  {
+    "id": "contrast.busy.0",
+    "zh": "你今天很忙。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "today you busy",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 827.2
+      },
+      {
+        "ui": "zh",
+        "signs": "today you busy",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 827.2
+      },
+      {
+        "ui": "en",
+        "signs": "today you busy",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 827.2
+      },
+      {
+        "ui": "en",
+        "signs": "today you busy",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 827.2
+      }
+    ]
+  },
+  {
+    "id": "contrast.help.0",
+    "zh": "你需要帮助。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you need help",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 822
+      },
+      {
+        "ui": "zh",
+        "signs": "you need help",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 822
+      },
+      {
+        "ui": "en",
+        "signs": "you need help",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 822
+      },
+      {
+        "ui": "en",
+        "signs": "you need help",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 822
+      }
+    ]
+  },
+  {
+    "id": "contrast.learn.0",
+    "zh": "你想学手语。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want learn sign",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 825.6
+      },
+      {
+        "ui": "zh",
+        "signs": "you want learn sign",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 825.6
+      },
+      {
+        "ui": "en",
+        "signs": "you want learn sign",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 825.6
+      },
+      {
+        "ui": "en",
+        "signs": "you want learn sign",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 825.6
+      }
+    ]
+  },
+  {
+    "id": "contrast.teacher.0",
+    "zh": "你是老师。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you teacher",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 699.1
+      },
+      {
+        "ui": "zh",
+        "signs": "you teacher",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 1,
+        "last": 1,
+        "fraction": 699.1
+      },
+      {
+        "ui": "en",
+        "signs": "you teacher",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 699.1
+      },
+      {
+        "ui": "en",
+        "signs": "you teacher",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 1,
+        "last": 1,
+        "fraction": 699.1
+      }
+    ]
+  },
+  {
+    "id": "contrast.book.0",
+    "zh": "你喜欢看书。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you like read book",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 869.5
+      },
+      {
+        "ui": "zh",
+        "signs": "you like read book",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 869.5
+      },
+      {
+        "ui": "en",
+        "signs": "you like read book",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 869.5
+      },
+      {
+        "ui": "en",
+        "signs": "you like read book",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 869.5
+      }
+    ]
+  },
+  {
+    "id": "contrast.sign.0",
+    "zh": "你喜欢手语。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you like sign",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 755.2
+      },
+      {
+        "ui": "zh",
+        "signs": "you like sign",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 755.2
+      },
+      {
+        "ui": "en",
+        "signs": "you like sign",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 755.2
+      },
+      {
+        "ui": "en",
+        "signs": "you like sign",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 755.2
+      }
+    ]
+  },
+  {
+    "id": "contrast.understand.0",
+    "zh": "你明白了。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you understand",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 739.4
+      },
+      {
+        "ui": "zh",
+        "signs": "you understand",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 1,
+        "last": 1,
+        "fraction": 739.4
+      },
+      {
+        "ui": "en",
+        "signs": "you understand",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 739.4
+      },
+      {
+        "ui": "en",
+        "signs": "you understand",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 1,
+        "last": 1,
+        "fraction": 739.4
+      }
+    ]
+  },
+  {
+    "id": "contrast.coffeeWant.0",
+    "zh": "你想喝咖啡。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want drink coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 867.1
+      },
+      {
+        "ui": "zh",
+        "signs": "you want drink coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 867.1
+      },
+      {
+        "ui": "en",
+        "signs": "you want drink coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 867.1
+      },
+      {
+        "ui": "en",
+        "signs": "you want drink coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 867.1
+      }
+    ]
+  },
+  {
+    "id": "contrast.coffeeWant.0",
+    "zh": "你想喝咖啡。",
+    "lang": "csl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:drink cn:coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 854.6
+      },
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:drink cn:coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 3,
+        "fraction": 854.6
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:drink cn:coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 854.6
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:drink cn:coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 3,
+        "fraction": 854.6
+      }
+    ]
+  },
+  {
+    "id": "contrast.teaLike.0",
+    "zh": "你喜欢茶。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you like tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 824
+      },
+      {
+        "ui": "zh",
+        "signs": "you like tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 824
+      },
+      {
+        "ui": "en",
+        "signs": "you like tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 824
+      },
+      {
+        "ui": "en",
+        "signs": "you like tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 824
+      }
+    ]
+  },
+  {
+    "id": "contrast.teaLike.0",
+    "zh": "你喜欢茶。",
+    "lang": "csl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:like cn:tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 841.7
+      },
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:like cn:tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 2,
+        "fraction": 841.7
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:like cn:tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 841.7
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:like cn:tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 2,
+        "fraction": 841.7
+      }
+    ]
+  },
+  {
+    "id": "contrast.youHelp.0",
+    "zh": "你可以帮我。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you can help me",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 889.9
+      },
+      {
+        "ui": "zh",
+        "signs": "you can help me",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 889.9
+      },
+      {
+        "ui": "en",
+        "signs": "you can help me",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 889.9
+      },
+      {
+        "ui": "en",
+        "signs": "you can help me",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 889.9
+      }
+    ]
+  },
+  {
+    "id": "contrast.youHelp.0",
+    "zh": "你可以帮我。",
+    "lang": "csl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:can cn:help cn:me",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 881.3
+      },
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:can cn:help cn:me",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 3,
+        "fraction": 881.3
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:can cn:help cn:me",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 881.3
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:can cn:help cn:me",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 3,
+        "fraction": 881.3
+      }
+    ]
+  },
+  {
+    "id": "contrast.iHelp.0",
+    "zh": "我可以帮你。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "me can help you",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 889.9
+      },
+      {
+        "ui": "zh",
+        "signs": "me can help you",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 889.9
+      },
+      {
+        "ui": "en",
+        "signs": "me can help you",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 889.9
+      },
+      {
+        "ui": "en",
+        "signs": "me can help you",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 3,
+        "last": 3,
+        "fraction": 889.9
+      }
+    ]
+  },
+  {
+    "id": "contrast.iHelp.0",
+    "zh": "我可以帮你。",
+    "lang": "csl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "cn:me cn:can cn:help cn:you",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 881.3
+      },
+      {
+        "ui": "zh",
+        "signs": "cn:me cn:can cn:help cn:you",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 3,
+        "fraction": 881.3
+      },
+      {
+        "ui": "en",
+        "signs": "cn:me cn:can cn:help cn:you",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 881.3
+      },
+      {
+        "ui": "en",
+        "signs": "cn:me cn:can cn:help cn:you",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 3,
+        "fraction": 881.3
+      }
+    ]
+  },
+  {
+    "id": "contrast.waterWant.0",
+    "zh": "你想要水。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want water",
+        "ok": true,
+        "pose": "still",
+        "kind": "statement",
+        "start": -1,
+        "last": -1,
+        "fraction": 787.7
+      },
+      {
+        "ui": "zh",
+        "signs": "you want water",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 787.7
+      },
+      {
+        "ui": "en",
+        "signs": "you want water",
+        "ok": true,
+        "pose": "still",
+        "kind": "statement",
+        "start": -1,
+        "last": -1,
+        "fraction": 787.7
+      },
+      {
+        "ui": "en",
+        "signs": "you want water",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 787.7
+      }
+    ]
+  },
+  {
+    "id": "contrast.waterWant.0",
+    "zh": "你想要水。",
+    "lang": "csl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:water",
+        "ok": true,
+        "pose": "still",
+        "kind": "statement",
+        "start": -1,
+        "last": -1,
+        "fraction": 797.2
+      },
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:water",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 2,
+        "fraction": 797.2
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:water",
+        "ok": true,
+        "pose": "still",
+        "kind": "statement",
+        "start": -1,
+        "last": -1,
+        "fraction": 797.2
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:water",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 2,
+        "fraction": 797.2
+      }
+    ]
+  },
+  {
+    "id": "contrast.teaWant.0",
+    "zh": "你想要茶。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 828.1
+      },
+      {
+        "ui": "zh",
+        "signs": "you want tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 828.1
+      },
+      {
+        "ui": "en",
+        "signs": "you want tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 828.1
+      },
+      {
+        "ui": "en",
+        "signs": "you want tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 828.1
+      }
+    ]
+  },
+  {
+    "id": "contrast.teaWant.0",
+    "zh": "你想要茶。",
+    "lang": "csl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 837.5
+      },
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 2,
+        "fraction": 837.5
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:tea",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 837.5
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:tea",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 2,
+        "fraction": 837.5
+      }
+    ]
+  },
+  {
+    "id": "contrast.cafeWant.0",
+    "zh": "你想要咖啡。",
+    "lang": "asl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "you want coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 823
+      },
+      {
+        "ui": "zh",
+        "signs": "you want coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 823
+      },
+      {
+        "ui": "en",
+        "signs": "you want coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 823
+      },
+      {
+        "ui": "en",
+        "signs": "you want coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "raise",
+        "start": 2,
+        "last": 2,
+        "fraction": 823
+      }
+    ]
+  },
+  {
+    "id": "contrast.cafeWant.0",
+    "zh": "你想要咖啡。",
+    "lang": "csl",
+    "verified": true,
+    "shots": [
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 809
+      },
+      {
+        "ui": "zh",
+        "signs": "cn:you cn:want cn:coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 2,
+        "fraction": 809
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:coffee",
+        "ok": true,
+        "pose": "still",
+        "kind": "other",
+        "start": -1,
+        "last": -1,
+        "fraction": 809
+      },
+      {
+        "ui": "en",
+        "signs": "cn:you cn:want cn:coffee",
+        "ok": true,
+        "pose": "raise",
+        "kind": "cslYes",
+        "start": 0,
+        "last": 2,
+        "fraction": 809
+      }
+    ]
+  }
+]

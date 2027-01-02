@@ -1,0 +1,93 @@
+{
+  "platform": "Offline desktop Chromium",
+  "runs": [
+    {
+      "lang": "asl",
+      "camera": "view",
+      "query": "let's grab a coffee in the afternoon to talk about what happened recently.",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "seen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "elapsed": 15.8,
+      "total": 15.8,
+      "glLost": false,
+      "glError": 0,
+      "count": 8
+    },
+    {
+      "lang": "csl",
+      "camera": "pair",
+      "query": "let's grab a coffee in the afternoon to talk about what happened recently.",
+      "ids": [
+        "cn:afternoon",
+        "cn:we",
+        "cn:together",
+        "cn:drink",
+        "cn:coffee",
+        "cn:chat",
+        "cn:recent"
+      ],
+      "seen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "elapsed": 14.9,
+      "total": 14.9,
+      "glLost": false,
+      "glError": 0,
+      "count": 7
+    },
+    {
+      "lang": "asl",
+      "camera": "face",
+      "query": "let's grab a coffee in the afternoon to talk about what happened recently.",
+      "ids": [
+        "afternoon",
+        "we",
+        "together",
+        "drink",
+        "coffee",
+        "chat",
+        "recent",
+        "happen"
+      ],
+      "seen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "elapsed": 15.8,
+      "total": 15.8,
+      "glLost": false,
+      "glError": 0,
+      "count": 8
+    }
+  ]
+}

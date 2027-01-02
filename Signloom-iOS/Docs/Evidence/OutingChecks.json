@@ -1,0 +1,1986 @@
+{
+  "requests": 326,
+  "cases": [
+    {
+      "q": "咱俩啥时候能出去溜达溜达呀？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "什么时候咱们能一块儿出去转转？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "你哪天有空一起出去走走？",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "free",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "我跟朋友什么时候能出去玩一会儿？",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "can",
+        "friend",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "我們什麼時候可以一起出去逛逛？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "咱们出去聚聚，哪天方便？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "free",
+        "meet",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "meet",
+      "choices": [],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "什么时候可以跟你一起出去转一转啊",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "can",
+        "you",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "咱们什么时候能出去 hang out 一下？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "meet"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "When can we hang out again?",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "again",
+        "meet",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "meet",
+      "choices": [
+        "meet",
+        "social"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "What day can we go out together?",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "¿Cuándo podemos salir juntos?",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "¿Cuándo quedamos para dar una vuelta?",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "什么时候可以出去转一转？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "啥时候能出去透透气啊？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "我什么时候能出去走走？",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "can",
+        "go",
+        "walk",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "walk",
+      "choices": [
+        "walk",
+        "social"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "什么时候能出门溜达一下呢",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "我想问一下，什么时候可以出去逛一逛？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "什麼時候可以出去轉一轉呀？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "几点可以出去散步？",
+      "lang": "asl",
+      "ids": [
+        "can",
+        "go",
+        "walk",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "walk",
+      "choices": [],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "When can I go out for a walk?",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "can",
+        "go",
+        "walk",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "walk",
+      "choices": [],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "¿Cuándo puedo salir a pasear?",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "can",
+        "go",
+        "walk",
+        "when"
+      ],
+      "kind": "wh",
+      "meaning": "walk",
+      "choices": [],
+      "cue": "wh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "今晚有空吗？要不要一起出去转转？",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "night",
+        "you",
+        "free",
+        "want",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [],
+      "cue": "raise",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "下班后一起出去走走吧。",
+      "lang": "asl",
+      "ids": [
+        "work",
+        "after",
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "plain",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "other",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "咱俩周末去逛逛怎么样？",
+      "lang": "asl",
+      "ids": [
+        "weekend",
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "raise",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "要不咱们出去透口气？",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "raise",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "想不想跟我出去玩？",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "want",
+        "me",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "raise",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "一块儿出去溜达一圈呗",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "plain",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "other",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "有空一起 hang out 吗？",
+      "lang": "asl",
+      "ids": [
+        "free",
+        "together",
+        "meet"
+      ],
+      "kind": "polar",
+      "meaning": "meet",
+      "choices": [
+        "meet",
+        "social"
+      ],
+      "cue": "raise",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "Wanna hang out this weekend?",
+      "lang": "asl",
+      "ids": [
+        "weekend",
+        "you",
+        "want",
+        "meet"
+      ],
+      "kind": "polar",
+      "meaning": "meet",
+      "choices": [
+        "meet",
+        "social"
+      ],
+      "cue": "raise",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "Let's go for a walk together.",
+      "lang": "asl",
+      "ids": [
+        "we",
+        "together",
+        "go",
+        "walk"
+      ],
+      "kind": "plain",
+      "meaning": "walk",
+      "choices": [],
+      "cue": "other",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "¿Te apetece salir a dar una vuelta?",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "want",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "raise",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "¿Salimos juntos mañana?",
+      "lang": "asl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "raise",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "好呀，明天下午一起出去转转。",
+      "lang": "asl",
+      "ids": [
+        "good",
+        "tomorrow",
+        "afternoon",
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "compound",
+      "cue": "split",
+      "loops": 0,
+      "expected": "other"
+    },
+    {
+      "q": "行，那就周六见！",
+      "lang": "asl",
+      "ids": [
+        "@X",
+        "@I",
+        "@N",
+        "@G",
+        "saturday",
+        "@N",
+        "@A",
+        "@J",
+        "@I",
+        "@U",
+        "meet"
+      ],
+      "cue": "split",
+      "loops": 3,
+      "expected": "other"
+    },
+    {
+      "q": "今天不行，改天吧。",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "not",
+        "can",
+        "@G",
+        "@A",
+        "@I",
+        "@T",
+        "@I",
+        "@A",
+        "@N"
+      ],
+      "cue": "split",
+      "loops": 1,
+      "expected": "other"
+    },
+    {
+      "q": "我不想出去转一转，我想在家待着。",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "not",
+        "want",
+        "go",
+        "walk",
+        "me",
+        "want",
+        "home",
+        "@D",
+        "@A",
+        "@I",
+        "@Z",
+        "@H",
+        "@E"
+      ],
+      "kind": "compound",
+      "cue": "split",
+      "loops": 2,
+      "expected": "other"
+    },
+    {
+      "q": "我今天没空跟你出去玩。",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "me",
+        "not",
+        "free",
+        "you",
+        "together",
+        "go"
+      ],
+      "kind": "negative",
+      "meaning": "social",
+      "choices": [],
+      "cue": "checkNo",
+      "loops": 0,
+      "expected": "other"
+    },
+    {
+      "q": "别约我出去走走了。",
+      "lang": "asl",
+      "ids": [
+        "not",
+        "@Y",
+        "@U",
+        "@E",
+        "me",
+        "@G",
+        "@O",
+        "@O",
+        "@U",
+        "@T",
+        "walk"
+      ],
+      "cue": "partial",
+      "loops": 2,
+      "expected": "other"
+    },
+    {
+      "q": "我不知道什么时候可以出去转转。",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "not",
+        "know",
+        "can",
+        "when",
+        "@G",
+        "@O",
+        "@O",
+        "@U",
+        "@T",
+        "@Z",
+        "@H",
+        "@U",
+        "@A",
+        "@N",
+        "@Z",
+        "@H",
+        "@U",
+        "@A",
+        "@N"
+      ],
+      "cue": "partial",
+      "loops": 2,
+      "expected": "other"
+    },
+    {
+      "q": "等雨停了我就自己出去散步。",
+      "lang": "asl",
+      "ids": [
+        "wait",
+        "rain",
+        "stop",
+        "me",
+        "@J",
+        "@I",
+        "@U",
+        "@S",
+        "@E",
+        "@L",
+        "@F",
+        "@G",
+        "@O",
+        "@O",
+        "@U",
+        "@T",
+        "go",
+        "walk"
+      ],
+      "cue": "partial",
+      "loops": 3,
+      "expected": "other"
+    },
+    {
+      "q": "昨天跟朋友出去转了一圈。",
+      "lang": "asl",
+      "ids": [
+        "yesterday",
+        "friend",
+        "together",
+        "go"
+      ],
+      "kind": "time",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "other",
+      "loops": 0,
+      "expected": "other"
+    },
+    {
+      "q": "把杯子转一转，我想看背面。",
+      "lang": "asl",
+      "ids": [
+        "@B",
+        "@A",
+        "cup",
+        "@R",
+        "@O",
+        "@T",
+        "@A",
+        "@T",
+        "@E",
+        "me",
+        "want",
+        "see",
+        "@B",
+        "@E",
+        "@I",
+        "@M",
+        "@I",
+        "@A",
+        "@N"
+      ],
+      "kind": "compound",
+      "cue": "split",
+      "loops": 3,
+      "expected": "other"
+    },
+    {
+      "q": "你把手腕转一转，放松一下。",
+      "lang": "asl",
+      "ids": [
+        "you",
+        "@B",
+        "@A",
+        "@W",
+        "@R",
+        "@I",
+        "@S",
+        "@T",
+        "@R",
+        "@O",
+        "@T",
+        "@A",
+        "@T",
+        "@E",
+        "relax"
+      ],
+      "kind": "compound",
+      "cue": "split",
+      "loops": 3,
+      "expected": "other"
+    },
+    {
+      "q": "出去以后在路口右转。",
+      "lang": "asl",
+      "ids": [
+        "@G",
+        "@O",
+        "@O",
+        "@U",
+        "@T",
+        "after",
+        "@Z",
+        "@A",
+        "@I",
+        "@I",
+        "@N",
+        "@T",
+        "@E",
+        "@R",
+        "@S",
+        "@E",
+        "@C",
+        "@T",
+        "@I",
+        "@O",
+        "@N",
+        "@T",
+        "@U",
+        "@R",
+        "@N",
+        "@R",
+        "@I",
+        "@G",
+        "@H",
+        "@T"
+      ],
+      "cue": "partial",
+      "loops": 4,
+      "expected": "other"
+    },
+    {
+      "q": "我去楼下转一转就回来。",
+      "lang": "asl",
+      "ids": [
+        "me",
+        "go",
+        "@D",
+        "@O",
+        "@W",
+        "@N",
+        "@S",
+        "@T",
+        "@A",
+        "@I",
+        "@R",
+        "@S",
+        "walk",
+        "@J",
+        "@I",
+        "@U",
+        "@C",
+        "@O",
+        "@M",
+        "@E",
+        "@B",
+        "@A",
+        "@C",
+        "@K"
+      ],
+      "kind": "compound",
+      "cue": "partial",
+      "loops": 3,
+      "expected": "other"
+    },
+    {
+      "q": "I can't hang out tonight.",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "night",
+        "me",
+        "not",
+        "can",
+        "meet"
+      ],
+      "kind": "negative",
+      "meaning": "meet",
+      "choices": [],
+      "cue": "checkNo",
+      "loops": 0,
+      "expected": "other"
+    },
+    {
+      "q": "Please hang out the laundry.",
+      "lang": "asl",
+      "ids": [
+        "please",
+        "@H",
+        "@A",
+        "@N",
+        "@G",
+        "out",
+        "laundry"
+      ],
+      "cue": "partial",
+      "loops": 1,
+      "expected": "other"
+    },
+    {
+      "q": "No puedo salir contigo hoy.",
+      "lang": "asl",
+      "ids": [
+        "today",
+        "me",
+        "not",
+        "can",
+        "you",
+        "together",
+        "go"
+      ],
+      "kind": "negative",
+      "meaning": "social",
+      "choices": [],
+      "cue": "checkNo",
+      "loops": 0,
+      "expected": "other"
+    },
+    {
+      "q": "咱俩啥时候能出去溜达溜达呀？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "什么时候咱们能一块儿出去转转？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "你哪天有空一起出去走走？",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "have",
+        "time",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "我跟朋友什么时候能出去玩一会儿？",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "can",
+        "friend",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "我們什麼時候可以一起出去逛逛？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "咱们出去聚聚，哪天方便？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "have",
+        "time",
+        "meetOnce",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "meet",
+      "choices": [],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "什么时候可以跟你一起出去转一转啊",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "can",
+        "you",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "咱们什么时候能出去 hang out 一下？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "meet"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "When can we hang out again?",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "again",
+        "meetOnce",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "meet",
+      "choices": [
+        "meet",
+        "social"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "What day can we go out together?",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "¿Cuándo podemos salir juntos?",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "¿Cuándo quedamos para dar una vuelta?",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenTogether"
+    },
+    {
+      "q": "什么时候可以出去转一转？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "啥时候能出去透透气啊？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "我什么时候能出去走走？",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "can",
+        "go",
+        "walk",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "walk",
+      "choices": [
+        "walk",
+        "social"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "什么时候能出门溜达一下呢",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "我想问一下，什么时候可以出去逛一逛？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "什麼時候可以出去轉一轉呀？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "can",
+        "together",
+        "go",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "几点可以出去散步？",
+      "lang": "csl",
+      "ids": [
+        "can",
+        "go",
+        "walk",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "walk",
+      "choices": [],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "When can I go out for a walk?",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "can",
+        "go",
+        "walk",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "walk",
+      "choices": [],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "¿Cuándo puedo salir a pasear?",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "can",
+        "go",
+        "walk",
+        "what",
+        "time"
+      ],
+      "kind": "wh",
+      "meaning": "walk",
+      "choices": [],
+      "cue": "cslWh",
+      "loops": 0,
+      "expected": "whenOut"
+    },
+    {
+      "q": "今晚有空吗？要不要一起出去转转？",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "evening",
+        "you",
+        "have",
+        "time",
+        "want",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [],
+      "cue": "checkCSL",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "下班后一起出去走走吧。",
+      "lang": "csl",
+      "ids": [
+        "work",
+        "@H",
+        "@O",
+        "@U",
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "plain",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "partial",
+      "loops": 1,
+      "expected": "invite"
+    },
+    {
+      "q": "咱俩周末去逛逛怎么样？",
+      "lang": "csl",
+      "ids": [
+        "weekend",
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "checkCSL",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "要不咱们出去透口气？",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "checkCSL",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "想不想跟我出去玩？",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "want",
+        "me",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "checkCSL",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "一块儿出去溜达一圈呗",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "plain",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "other",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "有空一起 hang out 吗？",
+      "lang": "csl",
+      "ids": [
+        "have",
+        "time",
+        "together",
+        "meetOnce"
+      ],
+      "kind": "polar",
+      "meaning": "meet",
+      "choices": [
+        "meet",
+        "social"
+      ],
+      "cue": "checkCSL",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "Wanna hang out this weekend?",
+      "lang": "csl",
+      "ids": [
+        "weekend",
+        "you",
+        "want",
+        "meetOnce"
+      ],
+      "kind": "polar",
+      "meaning": "meet",
+      "choices": [
+        "meet",
+        "social"
+      ],
+      "cue": "checkCSL",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "Let's go for a walk together.",
+      "lang": "csl",
+      "ids": [
+        "we",
+        "together",
+        "go",
+        "walk"
+      ],
+      "kind": "plain",
+      "meaning": "walk",
+      "choices": [],
+      "cue": "other",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "¿Te apetece salir a dar una vuelta?",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "want",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "checkCSL",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "¿Salimos juntos mañana?",
+      "lang": "csl",
+      "ids": [
+        "tomorrow",
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "polar",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "checkCSL",
+      "loops": 0,
+      "expected": "invite"
+    },
+    {
+      "q": "好呀，明天下午一起出去转转。",
+      "lang": "csl",
+      "ids": [
+        "good",
+        "tomorrow",
+        "afternoon",
+        "we",
+        "together",
+        "go"
+      ],
+      "kind": "compound",
+      "cue": "split",
+      "loops": 0,
+      "expected": "other"
+    },
+    {
+      "q": "行，那就周六见！",
+      "lang": "csl",
+      "ids": [
+        "@X",
+        "@I",
+        "@NG",
+        "@N",
+        "@A",
+        "@J",
+        "@I",
+        "@U",
+        "saturday",
+        "meetOnce"
+      ],
+      "cue": "split",
+      "loops": 3,
+      "expected": "other"
+    },
+    {
+      "q": "今天不行，改天吧。",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "not",
+        "can",
+        "@G",
+        "@A",
+        "@I",
+        "day"
+      ],
+      "cue": "split",
+      "loops": 1,
+      "expected": "other"
+    },
+    {
+      "q": "我不想出去转一转，我想在家待着。",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "not",
+        "want",
+        "go",
+        "walk",
+        "me",
+        "want",
+        "home",
+        "@D",
+        "@A",
+        "@I",
+        "@ZH",
+        "@E"
+      ],
+      "kind": "compound",
+      "cue": "split",
+      "loops": 2,
+      "expected": "other"
+    },
+    {
+      "q": "我今天没空跟你出去玩。",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "me",
+        "not",
+        "have",
+        "time",
+        "you",
+        "together",
+        "go"
+      ],
+      "kind": "negative",
+      "meaning": "social",
+      "choices": [],
+      "cue": "cslNo",
+      "loops": 0,
+      "expected": "other"
+    },
+    {
+      "q": "别约我出去走走了。",
+      "lang": "csl",
+      "ids": [
+        "not",
+        "@Y",
+        "@UE",
+        "@E",
+        "me",
+        "@CH",
+        "@U",
+        "go",
+        "walk",
+        "@L",
+        "@E"
+      ],
+      "cue": "partial",
+      "loops": 3,
+      "expected": "other"
+    },
+    {
+      "q": "我不知道什么时候可以出去转转。",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "dontUnderstand",
+        "what",
+        "time",
+        "can",
+        "@CH",
+        "@U",
+        "go",
+        "@ZH",
+        "@U",
+        "@A",
+        "@N",
+        "@ZH",
+        "@U",
+        "@A",
+        "@N"
+      ],
+      "cue": "partial",
+      "loops": 2,
+      "expected": "other"
+    },
+    {
+      "q": "等雨停了我就自己出去散步。",
+      "lang": "csl",
+      "ids": [
+        "wait",
+        "rain",
+        "stop",
+        "me",
+        "@J",
+        "@I",
+        "@U",
+        "@Z",
+        "@I",
+        "@J",
+        "@I",
+        "go",
+        "walk"
+      ],
+      "cue": "partial",
+      "loops": 2,
+      "expected": "other"
+    },
+    {
+      "q": "昨天跟朋友出去转了一圈。",
+      "lang": "csl",
+      "ids": [
+        "yesterday",
+        "friend",
+        "together",
+        "go"
+      ],
+      "kind": "time",
+      "meaning": "social",
+      "choices": [
+        "social",
+        "walk"
+      ],
+      "cue": "other",
+      "loops": 0,
+      "expected": "other"
+    },
+    {
+      "q": "把杯子转一转，我想看背面。",
+      "lang": "csl",
+      "ids": [
+        "@B",
+        "@A",
+        "@B",
+        "@E",
+        "@I",
+        "@Z",
+        "@I",
+        "@ZH",
+        "@U",
+        "@A",
+        "@N",
+        "me",
+        "want",
+        "look",
+        "@B",
+        "@E",
+        "@I",
+        "@M",
+        "@I",
+        "@A",
+        "@N"
+      ],
+      "kind": "compound",
+      "cue": "split",
+      "loops": 5,
+      "expected": "other"
+    },
+    {
+      "q": "你把手腕转一转，放松一下。",
+      "lang": "csl",
+      "ids": [
+        "you",
+        "@B",
+        "@A",
+        "@SH",
+        "@O",
+        "@U",
+        "@W",
+        "@A",
+        "@N",
+        "@ZH",
+        "@U",
+        "@A",
+        "@N",
+        "rest"
+      ],
+      "kind": "compound",
+      "cue": "split",
+      "loops": 3,
+      "expected": "other"
+    },
+    {
+      "q": "出去以后在路口右转。",
+      "lang": "csl",
+      "ids": [
+        "@CH",
+        "@U",
+        "go",
+        "@Y",
+        "@I",
+        "@H",
+        "@O",
+        "@U",
+        "@Z",
+        "@A",
+        "@I",
+        "@L",
+        "@U",
+        "@K",
+        "@O",
+        "@U",
+        "@Y",
+        "@O",
+        "@U",
+        "@ZH",
+        "@U",
+        "@A",
+        "@N"
+      ],
+      "cue": "partial",
+      "loops": 5,
+      "expected": "other"
+    },
+    {
+      "q": "我去楼下转一转就回来。",
+      "lang": "csl",
+      "ids": [
+        "me",
+        "go",
+        "@L",
+        "@O",
+        "@U",
+        "@X",
+        "@I",
+        "@A",
+        "walk",
+        "@J",
+        "@I",
+        "@U",
+        "@H",
+        "@U",
+        "@I",
+        "@L",
+        "@A",
+        "@I"
+      ],
+      "kind": "compound",
+      "cue": "partial",
+      "loops": 3,
+      "expected": "other"
+    },
+    {
+      "q": "I can't hang out tonight.",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "evening",
+        "me",
+        "not",
+        "can",
+        "meetOnce"
+      ],
+      "kind": "negative",
+      "meaning": "meet",
+      "choices": [],
+      "cue": "cslNo",
+      "loops": 0,
+      "expected": "other"
+    },
+    {
+      "q": "Please hang out the laundry.",
+      "lang": "csl",
+      "ids": [
+        "please",
+        "@H",
+        "@A",
+        "@N",
+        "@G",
+        "@O",
+        "@U",
+        "@T",
+        "@X",
+        "@I",
+        "@Y",
+        "@I",
+        "@F",
+        "@U"
+      ],
+      "cue": "partial",
+      "loops": 2,
+      "expected": "other"
+    },
+    {
+      "q": "No puedo salir contigo hoy.",
+      "lang": "csl",
+      "ids": [
+        "today",
+        "me",
+        "not",
+        "can",
+        "you",
+        "together",
+        "go"
+      ],
+      "kind": "negative",
+      "meaning": "social",
+      "choices": [],
+      "cue": "cslNo",
+      "loops": 0,
+      "expected": "other"
+    }
+  ],
+  "issues": [],
+  "errors": []
+}

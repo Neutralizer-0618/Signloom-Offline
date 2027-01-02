@@ -1,0 +1,95 @@
+{
+  "target": "iPhone arm64",
+  "sdk": "27.3",
+  "minimum": "17.0",
+  "bundle": "com.chrisnocaps.signloom.practice",
+  "version": "1.0",
+  "totalFileBytes": 33243854,
+  "appAndTestsSourceSHA256": "2e0f3951b1233712f220508071fb63513b81c3462dcbf4da0c48b5184fb9684f",
+  "signed": false,
+  "trackingDeclared": false,
+  "arm64SectionsSHA256": {
+    "__TEXT.__text": "4816c17a038b9bef125068a72001f0ba70acc61a20d82c9625de0ff75c4e1e76",
+    "__TEXT.__stubs": "91ee59029b198cdffc14f7f80edb6c9f9ab1b858b531ecffc9824a3ea79dd224",
+    "__TEXT.__objc_stubs": "21d8509715ce7955beac0ea8d0d7edd1c02b2aa06e324fa93d1897ef902ad852",
+    "__TEXT.__objc_methlist": "da8f3165ec86421602c3a9e8522db57fab2a5ad6535a9c69e5ddbd984acbf869",
+    "__TEXT.__const": "155c2222a999f959b4aa8719efcc127aae8ae49a601efaf736eb49b12cdcf37f",
+    "__TEXT.__constg_swiftt": "5fafde5b1a43f5599372c10a1e1082c21c7f790832da1dbe136a756689944e50",
+    "__TEXT.__swift5_typeref": "630c8c4b70c5032b5d01793c1256670b43cde3b4d5752b9cf9acd29aa0fff8fe",
+    "__TEXT.__objc_classname": "b502670dfde0c2d681766a0c740b00e3c682a107131f714fc29c472247ee07fa",
+    "__TEXT.__objc_methname": "ef3f9fe38bdd641413d539b4da28f8dacf4abe518e4dd39d8ab9b4068d7d4807",
+    "__TEXT.__swift5_reflstr": "2ba61c7f472d60df912c843d215c8154ae4fb18d48b338256eb74fbc66a2cee4",
+    "__TEXT.__swift5_fieldmd": "828ba3ae818a898a951f35636b82fb81718a46ccfb0ae61dcdc7c030640cd24c",
+    "__TEXT.__swift5_assocty": "2a71eaac88eff8bbe13189d26dbe01a3524f32fc4476555a4b4afb6b1f5b65c5",
+    "__TEXT.__cstring": "a33913978513d9770ad2fe44a82c80578a3591741e8eb1dfbd7e24bd090b7d27",
+    "__TEXT.__swift5_builtin": "a0e55900cca61b6756a951f9966b1c80a673c88f88a805e4aa34885619fbeadd",
+    "__TEXT.__swift5_proto": "fb6615638b84762afd66580d5ff84e006934b87a0a2e6328d7d9448a0d1a1887",
+    "__TEXT.__swift5_types": "1b50c62fb6c94ac517c4084d5d1a9dfbaa6d4966022b597298649c0bccce7e09",
+    "__TEXT.__objc_methtype": "006010bcdc985283615b196bb1ac770c57f58f699108baa03efb7f30aef5fc60",
+    "__TEXT.__swift5_capture": "86ea2138344027d7f7ecb96839ca9c2f2b9742c6ae16c22bd9b4189dfe20d52f",
+    "__TEXT.__swift_as_entry": "d5dbd93295e69a246d117abeb8edc6992b739e260d5da53f4eb4554ceedd7e06",
+    "__TEXT.__swift_as_ret": "e8786b75d8375320d44675c095237d6e2a74e7d7d53f2e7597684717c2e31c87",
+    "__TEXT.__swift_as_cont": "6f37d0b3ef14c5e623d0d9b183cc6c3d26f2a7e0d7eaea65b1aff9c00e80ffae",
+    "__TEXT.__swift5_entry": "b70c0775351ed04015471196b86c8b589815677bda4a520ad27ffcc0baabdb9b",
+    "__TEXT.__unwind_info": "2e0680b68f9eb23f5692e1bc102d5345c6dcb308f7849ed96d3bb1e4ec710fac",
+    "__TEXT.__eh_frame": "9ed57e7a35dc93911e6ef38c3bf7dc21c0271ba948b8840c3be7ad8ecc682f23",
+    "__TEXT.__oslogstring": "5ba95a9097410e747e8d25d06a331f8db6c5d2fbc005df23f2fc005be745bb68",
+    "__DATA_CONST.__const": "fe3f316d34fec133db2f976a94b052705e257d6bf3f10ec62da7eb7278a023ca",
+    "__DATA_CONST.__objc_classlist": "770c8ce461bd4d44bdea4256e6ad90733807818157ec55975a4f459644280fe2",
+    "__DATA_CONST.__objc_protolist": "df9e6cf0bc9930ba0957ce533bc7f44e35af33c0bb14ac725ab036ea1c3c9723",
+    "__DATA_CONST.__objc_imageinfo": "7408fcdda372aaed9b8d62d262bd8e7ad4da66abeb61efb31e7c98020b1321ce",
+    "__DATA_CONST.__got": "aa6dcfe012216878918a9bd1c4cc4aff9cb8e848c88350070009828c6263681d",
+    "__DATA.__objc_const": "187b93b47b53a095a569180c9ace16e3816d77dea5fabe509ec83b88b79264ac",
+    "__DATA.__objc_selrefs": "85490a692d159aac84d5d1c4f1cba985d9fd9a45d6c0497b705f6b85674db2f3",
+    "__DATA.__objc_protorefs": "e6fc3aa52ac1b3bcaf7ba75a7e8bcae6234548a68d93be85cc713da9cca4a277",
+    "__DATA.__objc_classrefs": "3b0d34ad0ddf02f002e8e45e95f1577acbd3b0dc843f00556d7dce77c71231fa",
+    "__DATA.__objc_data": "4d5396f8a694405ae249663a307c21912a64f3d3e5209185ec73035e75e78e4c",
+    "__DATA.__data": "a9e79bd54524083504bb1506051e618027a20e05e64d31ea4e153eb7a0668d54"
+  },
+  "compiledAssetsSHA256": "a1e7c3e68de64ccfd8b870520fc63cfaf4a38f0b426d0e78e1d9517f079bbea9",
+  "otherFilesSHA256": {
+    "AppIcon60x60@2x.png": "a1041a573cc4e2623dce4adda020151156d0405ca5caf18ee9d6a79b3caefc98",
+    "AppIcon76x76@2x~ipad.png": "87ada62c480ee0ff0ccad1255c4d747193a58650f2ca2bfbfe4f81ab178ba251",
+    "Info.plist": "cfcf847b58d6d3e39573a0b6ee6afaf91eff7c817c7878722675fde4dd193de1",
+    "PkgInfo": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0",
+    "PrivacyInfo.xcprivacy": "a6763c553b3313b31ab4e93f32a2b49e2366839a7af468a72a5ee9382af8e6fc"
+  },
+  "matchingAssets": {
+    "Bridge.js": {
+      "bytes": 14418,
+      "sha256": "3c6fd34d99747fa5323731c98153ddd5efda1eda325108b36a7baec488e11ab7"
+    },
+    "Contrasts.json": {
+      "bytes": 16101,
+      "sha256": "eaf9435324125fea098bae40c248f2edad7bb3e12981b7f649f7e3578862d003"
+    },
+    "Library.json": {
+      "bytes": 289612,
+      "sha256": "037edb6e909fe9ba4141ff458a0c28123f33b63333d503fc6cc366cd587dcefe"
+    },
+    "Mobile.css": {
+      "bytes": 5591,
+      "sha256": "822ad8e8ffcad63b1c3d19107c41bb1c508c002a477780a016f269b2e068905d"
+    },
+    "PracticeAdjustments.json": {
+      "bytes": 1518,
+      "sha256": "04d22efb5fef5d5045d136a8f70fe07a9c6b88a41dabc0862e638e468b63ce4e"
+    },
+    "SITE-LICENSE.txt": {
+      "bytes": 1362,
+      "sha256": "6c2ae439b93abd173bf82b8667842498e365926e613081c119576059b79c0a5d"
+    },
+    "SearchMap.json": {
+      "bytes": 7489,
+      "sha256": "d38500a4d1bf6aa5e7b54359d96db0aa6fa167424e0b8af4c42364337c3e179a"
+    },
+    "Signloom-Hands.html": {
+      "bytes": 14669247,
+      "sha256": "bad5a5ea514ff893c9716b71372f3b14d964aa5b7b749adb073d53848e76ed2f"
+    },
+    "Signloom.html": {
+      "bytes": 12366988,
+      "sha256": "85d553e4f5794db4828bb58bd3130903be7cee7fdfd266aaa57e67bd3b9c2d36"
+    }
+  }
+}

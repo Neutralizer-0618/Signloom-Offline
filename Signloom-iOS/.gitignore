@@ -1,0 +1,16 @@
+# Local Xcode state, test runs, derived products and signing material
+.DS_Store
+.qa/
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcresult
+*.xcarchive
+*.ipa
+*.mobileprovision
+*.p12
+*.cer
+*.dSYM
+*.zip
+__pycache__/

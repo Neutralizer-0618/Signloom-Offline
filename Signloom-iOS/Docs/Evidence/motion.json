@@ -1,0 +1,271 @@
+{
+  "solo": [
+    {
+      "entry": "cn:textMessage",
+      "camera": "view",
+      "count": 25,
+      "minimum": 0.09148316414146904,
+      "maximum": 0.19000934721648588,
+      "valid": true
+    },
+    {
+      "entry": "cn:chat",
+      "camera": "view",
+      "count": 25,
+      "minimum": 0.12627437341042974,
+      "maximum": 0.15224007129969785,
+      "valid": true
+    },
+    {
+      "entry": "cn:white",
+      "camera": "view",
+      "count": 25,
+      "minimum": 0.11366650001086885,
+      "maximum": 0.14300154337760582,
+      "valid": true
+    },
+    {
+      "entry": "cn:teach",
+      "camera": "view",
+      "count": 25,
+      "minimum": 0.1102971545334,
+      "maximum": 0.16190248462056822,
+      "valid": true
+    },
+    {
+      "entry": "cn:cola",
+      "camera": "view",
+      "count": 25,
+      "minimum": 0.1338064908810295,
+      "maximum": 0.251201008629872,
+      "valid": true
+    },
+    {
+      "entry": "cn:hospital",
+      "camera": "view",
+      "count": 25,
+      "minimum": 0.08394017781449035,
+      "maximum": 0.13629545899180487,
+      "valid": true
+    },
+    {
+      "entry": "cn:gohome",
+      "camera": "view",
+      "count": 25,
+      "minimum": 0.1186335673760407,
+      "maximum": 0.12996978457926656,
+      "valid": true
+    },
+    {
+      "entry": "cn:textMessage",
+      "camera": "face",
+      "count": 25,
+      "minimum": 0.08377714496880638,
+      "maximum": 0.1819555246396974,
+      "valid": true
+    },
+    {
+      "entry": "cn:chat",
+      "camera": "face",
+      "count": 25,
+      "minimum": 0.12999152229202443,
+      "maximum": 0.17106493054800773,
+      "valid": true
+    },
+    {
+      "entry": "cn:white",
+      "camera": "face",
+      "count": 25,
+      "minimum": 0.11973132187031281,
+      "maximum": 0.14447970784514053,
+      "valid": true
+    },
+    {
+      "entry": "cn:teach",
+      "camera": "face",
+      "count": 25,
+      "minimum": 0.08951590113688238,
+      "maximum": 0.21160576484142338,
+      "valid": true
+    },
+    {
+      "entry": "cn:cola",
+      "camera": "face",
+      "count": 25,
+      "minimum": 0.10762341586418277,
+      "maximum": 0.22894159076581963,
+      "valid": true
+    },
+    {
+      "entry": "cn:hospital",
+      "camera": "face",
+      "count": 25,
+      "minimum": 0.07942960241723365,
+      "maximum": 0.14783818446623045,
+      "valid": true
+    },
+    {
+      "entry": "cn:gohome",
+      "camera": "face",
+      "count": 25,
+      "minimum": 0.124959241788579,
+      "maximum": 0.13468686824772297,
+      "valid": true
+    },
+    {
+      "entry": "cn:textMessage",
+      "camera": "pair",
+      "count": 25,
+      "minimum": 0.07050486240430374,
+      "maximum": 0.153023484378233,
+      "valid": true
+    },
+    {
+      "entry": "cn:chat",
+      "camera": "pair",
+      "count": 25,
+      "minimum": 0.10473567142561556,
+      "maximum": 0.12593109869646182,
+      "valid": true
+    },
+    {
+      "entry": "cn:white",
+      "camera": "pair",
+      "count": 25,
+      "minimum": 0.09565745913511277,
+      "maximum": 0.11577953651975999,
+      "valid": true
+    },
+    {
+      "entry": "cn:teach",
+      "camera": "pair",
+      "count": 25,
+      "minimum": 0.07541899441340782,
+      "maximum": 0.13654821022139457,
+      "valid": true
+    },
+    {
+      "entry": "cn:cola",
+      "camera": "pair",
+      "count": 25,
+      "minimum": 0.09047175667287399,
+      "maximum": 0.19276329402027725,
+      "valid": true
+    },
+    {
+      "entry": "cn:hospital",
+      "camera": "pair",
+      "count": 25,
+      "minimum": 0.0861524932753983,
+      "maximum": 0.15251913925098282,
+      "valid": true
+    },
+    {
+      "entry": "cn:gohome",
+      "camera": "pair",
+      "count": 25,
+      "minimum": 0.09905855576246637,
+      "maximum": 0.10932650527622595,
+      "valid": true
+    }
+  ],
+  "sentences": [
+    {
+      "entry": "好，我们用手语聊。",
+      "camera": "view",
+      "count": 61,
+      "minimum": 0.1264917505380084,
+      "maximum": 0.27334086907375604,
+      "valid": true
+    },
+    {
+      "entry": "我给你发短信",
+      "camera": "view",
+      "count": 61,
+      "minimum": 0.09186357411473164,
+      "maximum": 0.22773514770775818,
+      "valid": true
+    },
+    {
+      "entry": "我想回家",
+      "camera": "view",
+      "count": 61,
+      "minimum": 0.11849227224311458,
+      "maximum": 0.241473382170728,
+      "valid": true
+    },
+    {
+      "entry": "你能教我手语吗？",
+      "camera": "view",
+      "count": 61,
+      "minimum": 0.1181553376953677,
+      "maximum": 0.22773514770775818,
+      "valid": true
+    },
+    {
+      "entry": "好，我们用手语聊。",
+      "camera": "face",
+      "count": 61,
+      "minimum": 0.12999152229202443,
+      "maximum": 0.23479990435406387,
+      "valid": true
+    },
+    {
+      "entry": "我给你发短信",
+      "camera": "face",
+      "count": 61,
+      "minimum": 0.0838858335325957,
+      "maximum": 0.21917048888115992,
+      "valid": true
+    },
+    {
+      "entry": "我想回家",
+      "camera": "face",
+      "count": 61,
+      "minimum": 0.10056952807425602,
+      "maximum": 0.22280068691172314,
+      "valid": true
+    },
+    {
+      "entry": "你能教我手语吗？",
+      "camera": "face",
+      "count": 61,
+      "minimum": 0.08951590113688238,
+      "maximum": 0.2227137360606917,
+      "valid": true
+    },
+    {
+      "entry": "好，我们用手语聊。",
+      "camera": "pair",
+      "count": 61,
+      "minimum": 0.1047744672046348,
+      "maximum": 0.1975351748396441,
+      "valid": true
+    },
+    {
+      "entry": "我给你发短信",
+      "camera": "pair",
+      "count": 61,
+      "minimum": 0.07062124974136147,
+      "maximum": 0.17913304365818333,
+      "valid": true
+    },
+    {
+      "entry": "我想回家",
+      "camera": "pair",
+      "count": 61,
+      "minimum": 0.08448427477757087,
+      "maximum": 0.17949513759569624,
+      "valid": true
+    },
+    {
+      "entry": "你能教我手语吗？",
+      "camera": "pair",
+      "count": 61,
+      "minimum": 0.07541899441340782,
+      "maximum": 0.18041330436581834,
+      "valid": true
+    }
+  ],
+  "errors": []
+}

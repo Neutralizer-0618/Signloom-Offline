@@ -1,0 +1,116 @@
+{
+  "plans": 4168,
+  "bySection": {
+    "sign": 1368,
+    "scene": 800,
+    "daily": 976,
+    "menu": 660,
+    "sample": 192,
+    "face": 172
+  },
+  "failures": [],
+  "spellingMismatch": [],
+  "translationMismatch": [],
+  "cueMismatch": [],
+  "repeatedSignChecks": {
+    "asl": 296,
+    "csl": 144
+  },
+  "keptSeparate": [
+    {
+      "k": "daily.when / asl / zh",
+      "key": "[\"什么时候\",\"when\"]",
+      "equivalent": {
+        "ids": [
+          "when"
+        ],
+        "kind": "other/-1/-1",
+        "source": "sign.when"
+      },
+      "ids": [
+        "when"
+      ],
+      "kind": "wh/0/0"
+    },
+    {
+      "k": "daily.spell / asl / zh",
+      "key": "[\"指拼\",\"fingerspell\"]",
+      "equivalent": {
+        "ids": [
+          "spell"
+        ],
+        "kind": "other/-1/-1",
+        "source": "sign.spell"
+      },
+      "ids": [
+        "spell"
+      ],
+      "kind": "partial/-1/-1"
+    },
+    {
+      "k": "daily.when / asl / en",
+      "key": "[\"什么时候\",\"when\"]",
+      "equivalent": {
+        "ids": [
+          "when"
+        ],
+        "kind": "other/-1/-1",
+        "source": "sign.when"
+      },
+      "ids": [
+        "when"
+      ],
+      "kind": "wh/0/0"
+    },
+    {
+      "k": "daily.spell / asl / en",
+      "key": "[\"指拼\",\"fingerspell\"]",
+      "equivalent": {
+        "ids": [
+          "spell"
+        ],
+        "kind": "other/-1/-1",
+        "source": "sign.spell"
+      },
+      "ids": [
+        "spell"
+      ],
+      "kind": "partial/-1/-1"
+    },
+    {
+      "k": "daily.tell / csl / zh",
+      "key": "[\"告诉\",\"tell\"]",
+      "equivalent": {
+        "ids": [
+          "cn:tell"
+        ],
+        "kind": "other/-1/-1",
+        "source": "sign.cn:tell"
+      },
+      "ids": [
+        "cn:tell"
+      ],
+      "kind": "check/-1/-1"
+    },
+    {
+      "k": "daily.tell / csl / en",
+      "key": "[\"告诉\",\"tell\"]",
+      "equivalent": {
+        "ids": [
+          "cn:tell"
+        ],
+        "kind": "other/-1/-1",
+        "source": "sign.cn:tell"
+      },
+      "ids": [
+        "cn:tell"
+      ],
+      "kind": "check/-1/-1"
+    }
+  ],
+  "mergedChecks": {
+    "asl": 292,
+    "csl": 142
+  },
+  "errors": []
+}

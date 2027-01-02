@@ -1,0 +1,20 @@
+[
+  {
+    "speed": 1,
+    "duration": 7.8,
+    "seconds": 8,
+    "durationMS": 10804
+  },
+  {
+    "speed": 0.5,
+    "duration": 7.8,
+    "seconds": 16,
+    "durationMS": 18558
+  },
+  {
+    "speed": 0.25,
+    "duration": 7.8,
+    "seconds": 32,
+    "durationMS": 34058
+  }
+]

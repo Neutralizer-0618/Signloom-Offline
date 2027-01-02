@@ -1,0 +1,209 @@
+{
+  "platform": "iPhone 17e / iOS 26.5 Simulator",
+  "passed": 67,
+  "failed": 0,
+  "seconds": {
+    "EngineTests.testActiveBoundarySurvivesInterruption": [
+      1.183
+    ],
+    "EngineTests.testBothLanguagesAndAllFaceTypes": [
+      1.699
+    ],
+    "EngineTests.testColdStartLatestRequest": [
+      0.651
+    ],
+    "EngineTests.testCSLActiveHandFramingInWebKit": [
+      7.045
+    ],
+    "EngineTests.testEveryContrastOnDeviceEngine": [
+      4.153
+    ],
+    "EngineTests.testFlipSameCardsWithoutExtraReviewCredit": [
+      0.902
+    ],
+    "EngineTests.testFourLanguages": [
+      0.035
+    ],
+    "EngineTests.testFourTrackQueries": [
+      4.661
+    ],
+    "EngineTests.testGreetingExceptionAndAmbiguousPrompts": [
+      1.068
+    ],
+    "EngineTests.testImmediateRecallDuringColdStart": [
+      0.651
+    ],
+    "EngineTests.testInitialSetupNeverBecomesTheActiveLesson": [
+      0.596
+    ],
+    "EngineTests.testInputRecovery": [
+      0.81
+    ],
+    "EngineTests.testKeepSelectedSignAcrossQuizAndRetry": [
+      1.358
+    ],
+    "EngineTests.testMatchedIntentsDoNotChangeOriginalInput": [
+      1.884
+    ],
+    "EngineTests.testMultilingualLessonAndAvatar": [
+      1.332
+    ],
+    "EngineTests.testPrivatePracticeStaysOutOfHistory": [
+      0.744
+    ],
+    "EngineTests.testQuizRecovery": [
+      1.545
+    ],
+    "EngineTests.testQuizRemovesVisualClues": [
+      0.721
+    ],
+    "EngineTests.testRapidChangesAndLiteralInput": [
+      0.733
+    ],
+    "EngineTests.testRecallMissingSignsAndRecovery": [
+      1.468
+    ],
+    "EngineTests.testRecallNoImplicitGradeAndRestore": [
+      0.92
+    ],
+    "EngineTests.testRendererRecovery": [
+      1.541
+    ],
+    "EngineTests.testReturnFromQuizKeepsFirstPlayAndExcerpt": [
+      0.935
+    ],
+    "EngineTests.testSameSignsDifferentCues": [
+      0.854
+    ],
+    "EngineTests.testSentenceStructureAndRoles": [
+      1.534
+    ],
+    "EngineTests.testSmartSearchAndPolarity": [
+      1.921
+    ],
+    "EngineTests.testSpellJustTheMissingTerm": [
+      0.771
+    ],
+    "EngineTests.testSwitchLanguageWhereIAm": [
+      0.851
+    ],
+    "EngineTests.testTransportAndTransitions": [
+      1.041
+    ],
+    "LibraryTests.testAllEntries": [
+      0.009
+    ],
+    "LibraryTests.testExpandedSearchAndCoverage": [
+      0.094
+    ],
+    "LibraryTests.testSearch": [
+      0.034
+    ],
+    "LibraryTests.testSearchMergesOnlyProvenEquivalents": [
+      3.388
+    ],
+    "LibraryTests.testSearchPreservesCueVariantsAndReplies": [
+      0.073
+    ],
+    "PackageTests.testBundledRenderersExist": [
+      0.001
+    ],
+    "PackageTests.testCameraMatchesEmbeddedRenderer": [
+      0.012
+    ],
+    "PackageTests.testEngineAcceptsDevicePathAliasAndRejectsOtherPages": [
+      0.003
+    ],
+    "PackageTests.testIconsAndManifest": [
+      0.001
+    ],
+    "PackageTests.testPrivateVarSpellingWhenFileExists": [
+      0.001
+    ],
+    "ProgressTests.testBookmarkDoesNotCreateAScore": [
+      0.0
+    ],
+    "ProgressTests.testClearPracticePreservesPreferences": [
+      0.007
+    ],
+    "ProgressTests.testDeviceOnlyRoundTrip": [
+      0.004
+    ],
+    "ProgressTests.testEveryConversationInBothLanguages": [
+      0.017
+    ],
+    "ProgressTests.testMigrationWithoutErasingHistory": [
+      0.003
+    ],
+    "ProgressTests.testNeverOverwriteUnknownHistory": [
+      0.002
+    ],
+    "ProgressTests.testOneReviewCreditUntilDue": [
+      0.001
+    ],
+    "ProgressTests.testRecallPlanAndPrivateHistory": [
+      0.0
+    ],
+    "ProgressTests.testReplyFromPracticePreservesEachDraft": [
+      0.001
+    ],
+    "ProgressTests.testTemporaryConversation": [
+      0.0
+    ],
+    "ProgressTests.testUndoAndSeparateLists": [
+      0.0
+    ],
+    "StudioTests.testOriginalStudiosOnLetterAndSentence": [
+      4.163
+    ],
+    "FlowTests.testContinuousSearch": [
+      19.628
+    ],
+    "FlowTests.testEnglishPreview": [
+      6.369
+    ],
+    "FlowTests.testSmartMatchAndCompare": [
+      16.223
+    ],
+    "FlowTests.testSpanishDemonstrator": [
+      18.831
+    ],
+    "FlowTests.testStudyHandsAndFaceTogether": [
+      9.433,
+      9.289
+    ],
+    "FlowTests.testTraditionalChinese": [
+      13.003
+    ],
+    "FlowTests.testVisibleHandsOnScreen": [
+      7.534
+    ],
+    "FlowTests.testBothStudios": [
+      32.977
+    ],
+    "FlowTests.testDictionaryInCSL": [
+      13.431
+    ],
+    "FlowTests.testDistinctSearchOptions": [
+      16.57
+    ],
+    "FlowTests.testFaceTiming": [
+      7.512
+    ],
+    "FlowTests.testFirstLesson": [
+      8.178
+    ],
+    "FlowTests.testFoodLoop": [
+      17.046
+    ],
+    "FlowTests.testHandoffFromLesson": [
+      14.801
+    ],
+    "FlowTests.testMainTabs": [
+      12.156
+    ],
+    "FlowTests.testRecognition": [
+      19.858
+    ]
+  }
+}

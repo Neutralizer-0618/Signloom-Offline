@@ -1,0 +1,11 @@
+Lexicon.json
+This standalone dictionary data file is distributed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Source: CC-CEDICT, maintained by the CC-CEDICT community, published by MDBG.
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+https://cc-cedict.org/wiki/
+Referenced work: CEDICT – Copyright (C) 1997, 1998 Paul Andrew Denisowski.
+Original data release: 2027-01-01T10:04:34Z
+
+Changes by the Signloom project: filtered and indexed words by first character, normalized simplified forms and untoned pronunciation, retained a limited set of short English equivalents, and supplemented single character readings with system transliteration. The modified dictionary is included as a readable JSON file. Please retain attribution, identify further changes and share adaptations of this data under the same license. This license covers Lexicon.json, not the surrounding application or sign models. No endorsement is implied. No warranty is given.

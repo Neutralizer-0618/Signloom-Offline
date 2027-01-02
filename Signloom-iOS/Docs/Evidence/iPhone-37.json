@@ -1,0 +1,258 @@
+{
+  "model": "iPhone 17 Pro Max",
+  "system": "iOS 27.2.1",
+  "dateLocal": "2027-01-01",
+  "build": "Development-signed Debug with isolated in-memory practice data and temporary timing hooks",
+  "measurement": "1x, whole phrase, beside enabled. Count a requestAnimationFrame interval only if WebGL drew. Pixel counts are alpha > 125 at sample endpoints, no screenshots. Times in ms. Not a panel refresh counter.",
+  "runs": [
+    {
+      "sameRawFile": true,
+      "oldPolicyAllowed": false,
+      "fixedPolicyAllowed": true,
+      "playerReady": true,
+      "expressionCueActive": true,
+      "canvas": [
+        816,
+        564
+      ],
+      "firstPixels": {
+        "bottom": 45744,
+        "left": 37092,
+        "top": 31602,
+        "glError": 0,
+        "lost": false,
+        "right": 40254
+      },
+      "clips": [
+        {
+          "testPhrase": "你想喝水吗？",
+          "fps": 60,
+          "p50": 17,
+          "p95": 18,
+          "max": 22,
+          "angle": "view",
+          "over50": 0,
+          "frames": 466,
+          "seen": 4,
+          "ms": 7789,
+          "whole": true,
+          "tokens": 4,
+          "lang": "asl",
+          "pixels": {
+            "lost": false,
+            "right": 37149,
+            "top": 32156,
+            "glError": 0,
+            "left": 41221,
+            "bottom": 46214
+          }
+        },
+        {
+          "testPhrase": "我想学手语",
+          "fps": 60,
+          "p50": 17,
+          "p95": 17,
+          "max": 21,
+          "angle": "pair",
+          "over50": 0,
+          "frames": 508,
+          "lang": "asl",
+          "ms": 8492,
+          "seen": 4,
+          "whole": true,
+          "pixels": {
+            "bottom": 43209,
+            "right": 43883,
+            "top": 44023,
+            "glError": 0,
+            "left": 43349,
+            "lost": false
+          },
+          "tokens": 4
+        },
+        {
+          "testPhrase": "你想喝水吗？",
+          "fps": 59.9,
+          "p50": 17,
+          "p95": 18,
+          "max": 26,
+          "angle": "face",
+          "over50": 0,
+          "frames": 450,
+          "seen": 4,
+          "lang": "csl",
+          "ms": 7528,
+          "tokens": 4,
+          "pixels": {
+            "bottom": 46672,
+            "right": 27001,
+            "top": 17893,
+            "glError": 0,
+            "lost": false,
+            "left": 37564
+          },
+          "whole": true
+        },
+        {
+          "testPhrase": "今天晚上一起吃饭吗？",
+          "fps": 59.9,
+          "p50": 17,
+          "p95": 18,
+          "max": 27,
+          "angle": "pair",
+          "over50": 0,
+          "frames": 467,
+          "lang": "csl",
+          "tokens": 4,
+          "ms": 7813,
+          "whole": true,
+          "pixels": {
+            "bottom": 37252,
+            "lost": false,
+            "top": 33807,
+            "glError": 0,
+            "right": 34883,
+            "left": 36176
+          },
+          "seen": 4
+        }
+      ]
+    },
+    {
+      "sameRawFile": true,
+      "oldPolicyAllowed": false,
+      "fixedPolicyAllowed": true,
+      "playerReady": true,
+      "expressionCueActive": true,
+      "canvas": [
+        816,
+        564
+      ],
+      "firstPixels": {
+        "left": 37092,
+        "lost": false,
+        "top": 31602,
+        "glError": 0,
+        "right": 40254,
+        "bottom": 45744
+      },
+      "clips": [
+        {
+          "testPhrase": "我想喝水",
+          "fps": 59.9,
+          "p50": 17,
+          "p95": 17,
+          "max": 23,
+          "angle": "view",
+          "over50": 0,
+          "frames": 450,
+          "tokens": 4,
+          "whole": true,
+          "seen": 4,
+          "lang": "csl",
+          "pixels": {
+            "right": 38301,
+            "left": 32959,
+            "top": 22215,
+            "glError": 0,
+            "lost": false,
+            "bottom": 49045
+          },
+          "ms": 7525
+        },
+        {
+          "testPhrase": "我想学手语",
+          "fps": 60,
+          "p50": 17,
+          "p95": 18,
+          "max": 25,
+          "angle": "face",
+          "over50": 0,
+          "frames": 508,
+          "ms": 8491,
+          "whole": true,
+          "lang": "asl",
+          "seen": 4,
+          "pixels": {
+            "right": 23234,
+            "lost": false,
+            "top": 16347,
+            "glError": 0,
+            "left": 23137,
+            "bottom": 30024
+          },
+          "tokens": 4
+        },
+        {
+          "testPhrase": "我想喝水",
+          "fps": 59.9,
+          "p50": 17,
+          "p95": 18,
+          "max": 27,
+          "angle": "pair",
+          "over50": 0,
+          "frames": 466,
+          "seen": 4,
+          "tokens": 4,
+          "lang": "asl",
+          "whole": true,
+          "pixels": {
+            "right": 27992,
+            "bottom": 27153,
+            "top": 31581,
+            "glError": 0,
+            "left": 30742,
+            "lost": false
+          },
+          "ms": 7797
+        },
+        {
+          "testPhrase": "你想喝水吗？",
+          "fps": 59.9,
+          "p50": 17,
+          "p95": 17,
+          "max": 23,
+          "angle": "pair",
+          "over50": 0,
+          "frames": 450,
+          "tokens": 4,
+          "lang": "csl",
+          "ms": 7526,
+          "whole": true,
+          "pixels": {
+            "lost": false,
+            "right": 41524,
+            "top": 46515,
+            "glError": 0,
+            "left": 45688,
+            "bottom": 40697
+          },
+          "seen": 4
+        }
+      ],
+      "rapidSwitches": {
+        "checked": 24,
+        "passed": 24,
+        "ms": 3416,
+        "glError": 0,
+        "lost": false
+      }
+    }
+  ],
+  "normalLaunch": {
+    "build": "Development-signed Debug without measurement hooks",
+    "readyWithNoArguments": true,
+    "reopenedWithoutConsole": true
+  },
+  "total": {
+    "clips": 8,
+    "ms": 62961,
+    "frames": 3765,
+    "fpsRange": [
+      59.9,
+      60
+    ],
+    "maxGapMs": 27,
+    "gapsAbove50ms": 0
+  }
+}

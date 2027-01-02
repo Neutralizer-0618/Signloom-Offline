@@ -1,0 +1,16 @@
+[
+  {
+    "device": "iPhone 18 Pro",
+    "os": "27.3",
+    "platform": "iOS Simulator",
+    "duration": 799.02,
+    "passed": 73,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 0,
+    "result": "Passed",
+    "sessions": 2,
+    "initialFailures": 1,
+    "notice": "Unique cases after isolated retry. See Sessions-37.json and Cases.csv for all attempts."
+  }
+]

@@ -1,0 +1,675 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+
+};
+	objectVersion = 56;
+	objects = {
+	9EE6AC3728E7044DB6AFB959 = {
+	isa = PBXFileReference;
+	lastKnownFileType = folder.assetcatalog;
+	path = Assets.xcassets;
+	sourceTree = "<group>";
+};
+	1ECED06096515715C6E90FDF = {
+	isa = PBXBuildFile;
+	fileRef = 9EE6AC3728E7044DB6AFB959;
+};
+	7E35F56E9430DEEFB38C2EA8 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Content.swift;
+	sourceTree = "<group>";
+};
+	8F75A7ACD9DA312F954DEA67 = {
+	isa = PBXBuildFile;
+	fileRef = 7E35F56E9430DEEFB38C2EA8;
+};
+	D677F0C5FE120539CCEE6D9E = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Dialogues.swift;
+	sourceTree = "<group>";
+};
+	F982E8AA15102112F4270EBD = {
+	isa = PBXBuildFile;
+	fileRef = D677F0C5FE120539CCEE6D9E;
+};
+	99A16473234939781D4627AE = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Player.swift;
+	sourceTree = "<group>";
+};
+	60BF7688AC8E25EB0A1F66F1 = {
+	isa = PBXBuildFile;
+	fileRef = 99A16473234939781D4627AE;
+};
+	6724ABB630CCC844F587C4A2 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = PracticePage.swift;
+	sourceTree = "<group>";
+};
+	4314A1925679542F1BA55FD6 = {
+	isa = PBXBuildFile;
+	fileRef = 6724ABB630CCC844F587C4A2;
+};
+	171505634870C1A7F3830EB8 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Recall.swift;
+	sourceTree = "<group>";
+};
+	A83924F99B211959119B77C8 = {
+	isa = PBXBuildFile;
+	fileRef = 171505634870C1A7F3830EB8;
+};
+	BCFCC4310937B3E70BC00585 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Recognition.swift;
+	sourceTree = "<group>";
+};
+	AFDFB8C807434D6F570BF7FB = {
+	isa = PBXBuildFile;
+	fileRef = BCFCC4310937B3E70BC00585;
+};
+	2E347305C6ABD4E1A7CD3EA6 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Session.swift;
+	sourceTree = "<group>";
+};
+	76C984840DB093BAF52DE258 = {
+	isa = PBXBuildFile;
+	fileRef = 2E347305C6ABD4E1A7CD3EA6;
+};
+	710F291C7FBD0E29A117A1BC = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = TalkPad.swift;
+	sourceTree = "<group>";
+};
+	F10E9D2B624AE645B96D9D3C = {
+	isa = PBXBuildFile;
+	fileRef = 710F291C7FBD0E29A117A1BC;
+};
+	01FC5F7A3AE9668540E09BED = {
+	isa = PBXGroup;
+	children = ( 7E35F56E9430DEEFB38C2EA8, D677F0C5FE120539CCEE6D9E, 99A16473234939781D4627AE, 6724ABB630CCC844F587C4A2, 171505634870C1A7F3830EB8, BCFCC4310937B3E70BC00585, 2E347305C6ABD4E1A7CD3EA6, 710F291C7FBD0E29A117A1BC, );
+	path = Core;
+	sourceTree = "<group>";
+};
+	E8DF0CFB16949695B6F3F6D4 = {
+	isa = PBXFileReference;
+	lastKnownFileType = folder;
+	path = Engine;
+	sourceTree = "<group>";
+};
+	F5377E7E5F7CC95FCFCBED7D = {
+	isa = PBXBuildFile;
+	fileRef = E8DF0CFB16949695B6F3F6D4;
+};
+	5CFD041C650EB87A84978E8E = {
+	isa = PBXFileReference;
+	lastKnownFileType = text.plist.xml;
+	path = Info.plist;
+	sourceTree = "<group>";
+};
+	D3A7B2AF9133CC1F89FA23D8 = {
+	isa = PBXFileReference;
+	lastKnownFileType = text.xml;
+	path = PrivacyInfo.xcprivacy;
+	sourceTree = "<group>";
+};
+	0B07E7367EB0D884F8EBD377 = {
+	isa = PBXBuildFile;
+	fileRef = D3A7B2AF9133CC1F89FA23D8;
+};
+	D3C3D84BC63A8661A52A9ED3 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = SignloomApp.swift;
+	sourceTree = "<group>";
+};
+	9A8D0CEE4DB3A0F5540B1840 = {
+	isa = PBXBuildFile;
+	fileRef = D3C3D84BC63A8661A52A9ED3;
+};
+	316891E6F55251F4FF3C0EA5 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Conversation.swift;
+	sourceTree = "<group>";
+};
+	6C5BD4CEB58896B0AF55098B = {
+	isa = PBXBuildFile;
+	fileRef = 316891E6F55251F4FF3C0EA5;
+};
+	118D7D3838351A9064C75A46 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = DialogueView.swift;
+	sourceTree = "<group>";
+};
+	68A1E5EE3ADA81F40E810CDC = {
+	isa = PBXBuildFile;
+	fileRef = 118D7D3838351A9064C75A46;
+};
+	51D8CC74C61FAA54B0132594 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Discover.swift;
+	sourceTree = "<group>";
+};
+	A88A9BBA64AA9BC49E32D105 = {
+	isa = PBXBuildFile;
+	fileRef = 51D8CC74C61FAA54B0132594;
+};
+	BB187DD4F946D369E1F9A53D = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Lesson.swift;
+	sourceTree = "<group>";
+};
+	84EC388945B987285AF73C09 = {
+	isa = PBXBuildFile;
+	fileRef = BB187DD4F946D369E1F9A53D;
+};
+	B1DF2B6AC9DEAD0E1771F600 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = RecallView.swift;
+	sourceTree = "<group>";
+};
+	BDF3A43327EACD8C35CDA12E = {
+	isa = PBXBuildFile;
+	fileRef = B1DF2B6AC9DEAD0E1771F600;
+};
+	4550D529F6EB09689F1B8792 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = RecognitionView.swift;
+	sourceTree = "<group>";
+};
+	5F4345574BC8611D9420F313 = {
+	isa = PBXBuildFile;
+	fileRef = 4550D529F6EB09689F1B8792;
+};
+	996449AE9F4B806AB1106144 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Settings.swift;
+	sourceTree = "<group>";
+};
+	352C648DE92D68C43E08D0A4 = {
+	isa = PBXBuildFile;
+	fileRef = 996449AE9F4B806AB1106144;
+};
+	CABE4E7E2079287DC83BA2E1 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Stage.swift;
+	sourceTree = "<group>";
+};
+	B276A37199A5C7955E107271 = {
+	isa = PBXBuildFile;
+	fileRef = CABE4E7E2079287DC83BA2E1;
+};
+	3E75859BEE17B231886AB0B9 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Studios.swift;
+	sourceTree = "<group>";
+};
+	EEEAC84700DF168077C903DE = {
+	isa = PBXBuildFile;
+	fileRef = 3E75859BEE17B231886AB0B9;
+};
+	3321CA792236BD20D55D1AE2 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = Style.swift;
+	sourceTree = "<group>";
+};
+	849ECA7AC4531036F005BEA7 = {
+	isa = PBXBuildFile;
+	fileRef = 3321CA792236BD20D55D1AE2;
+};
+	60CCE756F72D3206387938A2 = {
+	isa = PBXGroup;
+	children = ( 316891E6F55251F4FF3C0EA5, 118D7D3838351A9064C75A46, 51D8CC74C61FAA54B0132594, BB187DD4F946D369E1F9A53D, B1DF2B6AC9DEAD0E1771F600, 4550D529F6EB09689F1B8792, 996449AE9F4B806AB1106144, CABE4E7E2079287DC83BA2E1, 3E75859BEE17B231886AB0B9, 3321CA792236BD20D55D1AE2, );
+	path = UI;
+	sourceTree = "<group>";
+};
+	4A0FF2DA955575C0861172B2 = {
+	isa = PBXGroup;
+	children = ( 9EE6AC3728E7044DB6AFB959, 01FC5F7A3AE9668540E09BED, E8DF0CFB16949695B6F3F6D4, 5CFD041C650EB87A84978E8E, D3A7B2AF9133CC1F89FA23D8, D3C3D84BC63A8661A52A9ED3, 60CCE756F72D3206387938A2, );
+	path = Signloom;
+	sourceTree = "<group>";
+};
+	838ED8C90F5A594A1F319E28 = {
+	isa = PBXSourcesBuildPhase;
+	files = ( 8F75A7ACD9DA312F954DEA67, F982E8AA15102112F4270EBD, 60BF7688AC8E25EB0A1F66F1, 4314A1925679542F1BA55FD6, A83924F99B211959119B77C8, AFDFB8C807434D6F570BF7FB, 76C984840DB093BAF52DE258, F10E9D2B624AE645B96D9D3C, 9A8D0CEE4DB3A0F5540B1840, 6C5BD4CEB58896B0AF55098B, 68A1E5EE3ADA81F40E810CDC, A88A9BBA64AA9BC49E32D105, 84EC388945B987285AF73C09, BDF3A43327EACD8C35CDA12E, 5F4345574BC8611D9420F313, 352C648DE92D68C43E08D0A4, B276A37199A5C7955E107271, EEEAC84700DF168077C903DE, 849ECA7AC4531036F005BEA7, );
+	buildActionMask = 2147483647;
+	runOnlyForDeploymentPostprocessing = 0;
+};
+	5CEFE4F845FCC6DC1DAECFAD = {
+	isa = PBXFrameworksBuildPhase;
+	files = ( );
+	buildActionMask = 2147483647;
+	runOnlyForDeploymentPostprocessing = 0;
+};
+	EA5C590CE38DBE4996AE98A4 = {
+	isa = PBXResourcesBuildPhase;
+	files = ( 1ECED06096515715C6E90FDF, F5377E7E5F7CC95FCFCBED7D, 0B07E7367EB0D884F8EBD377, );
+	buildActionMask = 2147483647;
+	runOnlyForDeploymentPostprocessing = 0;
+};
+	FCC4DB0C5CCD8D1DAEF00E38 = {
+	isa = PBXFileReference;
+	explicitFileType = wrapper.application;
+	includeInIndex = 0;
+	path = Signloom.app;
+	sourceTree = BUILT_PRODUCTS_DIR;
+};
+	202F816C2A260413F8E5BE85 = {
+	isa = XCBuildConfiguration;
+	name = Debug;
+	buildSettings = {
+	CODE_SIGN_STYLE = Automatic;
+	PRODUCT_BUNDLE_IDENTIFIER = com.chrisnocaps.signloom.practice;
+	PRODUCT_NAME = "$(TARGET_NAME)";
+	GENERATE_INFOPLIST_FILE = YES;
+	MARKETING_VERSION = 1.0;
+	CURRENT_PROJECT_VERSION = 1;
+	LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", );
+	INFOPLIST_FILE = "Signloom/Info.plist";
+	INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+	INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+	INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+	INFOPLIST_KEY_CFBundleDisplayName = Signloom;
+	INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.education;
+	ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+	ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+};
+};
+	68BEB8989B8E6E1EB3346A90 = {
+	isa = XCBuildConfiguration;
+	name = Release;
+	buildSettings = {
+	CODE_SIGN_STYLE = Automatic;
+	PRODUCT_BUNDLE_IDENTIFIER = com.chrisnocaps.signloom.practice;
+	PRODUCT_NAME = "$(TARGET_NAME)";
+	GENERATE_INFOPLIST_FILE = YES;
+	MARKETING_VERSION = 1.0;
+	CURRENT_PROJECT_VERSION = 1;
+	LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", );
+	INFOPLIST_FILE = "Signloom/Info.plist";
+	INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+	INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+	INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+	INFOPLIST_KEY_CFBundleDisplayName = Signloom;
+	INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.education;
+	ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+	ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+};
+};
+	B234BCBC88C19F9220EB2447 = {
+	isa = XCConfigurationList;
+	buildConfigurations = ( 202F816C2A260413F8E5BE85, 68BEB8989B8E6E1EB3346A90, );
+	defaultConfigurationIsVisible = 0;
+	defaultConfigurationName = Release;
+};
+	4E04EE4C327D502CFC575F70 = {
+	isa = PBXNativeTarget;
+	buildConfigurationList = B234BCBC88C19F9220EB2447;
+	buildPhases = ( 838ED8C90F5A594A1F319E28, 5CEFE4F845FCC6DC1DAECFAD, EA5C590CE38DBE4996AE98A4, );
+	buildRules = ( );
+	dependencies = ( );
+	name = Signloom;
+	productName = Signloom;
+	productReference = FCC4DB0C5CCD8D1DAEF00E38;
+	productType = com.apple.product-type.application;
+};
+	615B00242A2DCC26D16211D8 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = EngineTests.swift;
+	sourceTree = "<group>";
+};
+	0E4C624120AC37F8F99F587A = {
+	isa = PBXBuildFile;
+	fileRef = 615B00242A2DCC26D16211D8;
+};
+	E40B2C5BB7C39C415E8EF1B9 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = LibraryTests.swift;
+	sourceTree = "<group>";
+};
+	747E1CEF7A69DC5877166D7A = {
+	isa = PBXBuildFile;
+	fileRef = E40B2C5BB7C39C415E8EF1B9;
+};
+	B0EDB5199F45092611864776 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = PackageTests.swift;
+	sourceTree = "<group>";
+};
+	F0BB52F8ADDCF859D9700551 = {
+	isa = PBXBuildFile;
+	fileRef = B0EDB5199F45092611864776;
+};
+	C34C86C8A5869FCFF3429035 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = ProgressTests.swift;
+	sourceTree = "<group>";
+};
+	CFCD4C1EE3E23F5BE229E3F2 = {
+	isa = PBXBuildFile;
+	fileRef = C34C86C8A5869FCFF3429035;
+};
+	8CA56CB1406BB4F40FC96411 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = StudioTests.swift;
+	sourceTree = "<group>";
+};
+	A1A57A7EF337DA1F6EF985A1 = {
+	isa = PBXBuildFile;
+	fileRef = 8CA56CB1406BB4F40FC96411;
+};
+	770893B80CEC0B2FEA2EFAE1 = {
+	isa = PBXGroup;
+	children = ( 615B00242A2DCC26D16211D8, E40B2C5BB7C39C415E8EF1B9, B0EDB5199F45092611864776, C34C86C8A5869FCFF3429035, 8CA56CB1406BB4F40FC96411, );
+	path = SignloomTests;
+	sourceTree = "<group>";
+};
+	CA418CCCFC7AB82D88B943E3 = {
+	isa = PBXSourcesBuildPhase;
+	files = ( 0E4C624120AC37F8F99F587A, 747E1CEF7A69DC5877166D7A, F0BB52F8ADDCF859D9700551, CFCD4C1EE3E23F5BE229E3F2, A1A57A7EF337DA1F6EF985A1, );
+	buildActionMask = 2147483647;
+	runOnlyForDeploymentPostprocessing = 0;
+};
+	8567ECA7852B2A5BAEA9DCE7 = {
+	isa = PBXFrameworksBuildPhase;
+	files = ( );
+	buildActionMask = 2147483647;
+	runOnlyForDeploymentPostprocessing = 0;
+};
+	8AC8969BE71683096949AABB = {
+	isa = PBXResourcesBuildPhase;
+	files = ( );
+	buildActionMask = 2147483647;
+	runOnlyForDeploymentPostprocessing = 0;
+};
+	DBBCEC20BAFE24ED256641CF = {
+	isa = PBXFileReference;
+	explicitFileType = wrapper.cfbundle;
+	includeInIndex = 0;
+	path = SignloomTests.xctest;
+	sourceTree = BUILT_PRODUCTS_DIR;
+};
+	2B718B504534259C5268527C = {
+	isa = PBXContainerItemProxy;
+	containerPortal = DC76E9F0C0006E8F919E0C51;
+	proxyType = 1;
+	remoteGlobalIDString = 4E04EE4C327D502CFC575F70;
+	remoteInfo = Signloom;
+};
+	486260A953ACE01B3E01B6A0 = {
+	isa = PBXTargetDependency;
+	target = 4E04EE4C327D502CFC575F70;
+	targetProxy = 2B718B504534259C5268527C;
+};
+	CD3564B3C608D0297145097D = {
+	isa = XCBuildConfiguration;
+	name = Debug;
+	buildSettings = {
+	CODE_SIGN_STYLE = Automatic;
+	PRODUCT_BUNDLE_IDENTIFIER = com.chrisnocaps.signloom.practice.tests;
+	PRODUCT_NAME = "$(TARGET_NAME)";
+	GENERATE_INFOPLIST_FILE = YES;
+	MARKETING_VERSION = 1.0;
+	CURRENT_PROJECT_VERSION = 1;
+	LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+	TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Signloom.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Signloom";
+	BUNDLE_LOADER = "$(TEST_HOST)";
+};
+};
+	2699D468FB8D53D0A1E350C9 = {
+	isa = XCBuildConfiguration;
+	name = Release;
+	buildSettings = {
+	CODE_SIGN_STYLE = Automatic;
+	PRODUCT_BUNDLE_IDENTIFIER = com.chrisnocaps.signloom.practice.tests;
+	PRODUCT_NAME = "$(TARGET_NAME)";
+	GENERATE_INFOPLIST_FILE = YES;
+	MARKETING_VERSION = 1.0;
+	CURRENT_PROJECT_VERSION = 1;
+	LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+	TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Signloom.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Signloom";
+	BUNDLE_LOADER = "$(TEST_HOST)";
+};
+};
+	179DAB37BAA51A3369127E4D = {
+	isa = XCConfigurationList;
+	buildConfigurations = ( CD3564B3C608D0297145097D, 2699D468FB8D53D0A1E350C9, );
+	defaultConfigurationIsVisible = 0;
+	defaultConfigurationName = Release;
+};
+	3B7D2A610EE91AB64A74DAE3 = {
+	isa = PBXNativeTarget;
+	buildConfigurationList = 179DAB37BAA51A3369127E4D;
+	buildPhases = ( CA418CCCFC7AB82D88B943E3, 8567ECA7852B2A5BAEA9DCE7, 8AC8969BE71683096949AABB, );
+	buildRules = ( );
+	dependencies = ( 486260A953ACE01B3E01B6A0, );
+	name = SignloomTests;
+	productName = SignloomTests;
+	productReference = DBBCEC20BAFE24ED256641CF;
+	productType = com.apple.product-type.bundle.unit-test;
+};
+	EB18B11C96FD40979EB13597 = {
+	isa = PBXFileReference;
+	lastKnownFileType = sourcecode.swift;
+	path = FlowTests.swift;
+	sourceTree = "<group>";
+};
+	7F311F6F02A2E58AD0FAA451 = {
+	isa = PBXBuildFile;
+	fileRef = EB18B11C96FD40979EB13597;
+};
+	02C31ADFDB2B1C1122869B0A = {
+	isa = PBXGroup;
+	children = ( EB18B11C96FD40979EB13597, );
+	path = SignloomUITests;
+	sourceTree = "<group>";
+};
+	AEDB7E1003A6441C7CF81AB7 = {
+	isa = PBXSourcesBuildPhase;
+	files = ( 7F311F6F02A2E58AD0FAA451, );
+	buildActionMask = 2147483647;
+	runOnlyForDeploymentPostprocessing = 0;
+};
+	D5710F316708DFBCBF7DC72F = {
+	isa = PBXFrameworksBuildPhase;
+	files = ( );
+	buildActionMask = 2147483647;
+	runOnlyForDeploymentPostprocessing = 0;
+};
+	4CF13E77702EDD6C918A0ACC = {
+	isa = PBXResourcesBuildPhase;
+	files = ( );
+	buildActionMask = 2147483647;
+	runOnlyForDeploymentPostprocessing = 0;
+};
+	CAA2701812E60195BE1A94D5 = {
+	isa = PBXFileReference;
+	explicitFileType = wrapper.cfbundle;
+	includeInIndex = 0;
+	path = SignloomUITests.xctest;
+	sourceTree = BUILT_PRODUCTS_DIR;
+};
+	8E576FA136DC125CFF794A0B = {
+	isa = PBXContainerItemProxy;
+	containerPortal = DC76E9F0C0006E8F919E0C51;
+	proxyType = 1;
+	remoteGlobalIDString = 4E04EE4C327D502CFC575F70;
+	remoteInfo = Signloom;
+};
+	FDC8E22322D98B726F87A2F4 = {
+	isa = PBXTargetDependency;
+	target = 4E04EE4C327D502CFC575F70;
+	targetProxy = 8E576FA136DC125CFF794A0B;
+};
+	E66AF87BF16C038E491833A0 = {
+	isa = XCBuildConfiguration;
+	name = Debug;
+	buildSettings = {
+	CODE_SIGN_STYLE = Automatic;
+	PRODUCT_BUNDLE_IDENTIFIER = com.chrisnocaps.signloom.practice.ui;
+	PRODUCT_NAME = "$(TARGET_NAME)";
+	GENERATE_INFOPLIST_FILE = YES;
+	MARKETING_VERSION = 1.0;
+	CURRENT_PROJECT_VERSION = 1;
+	LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+	TEST_TARGET_NAME = Signloom;
+};
+};
+	A8D93E6F51D8C6828DC3C499 = {
+	isa = XCBuildConfiguration;
+	name = Release;
+	buildSettings = {
+	CODE_SIGN_STYLE = Automatic;
+	PRODUCT_BUNDLE_IDENTIFIER = com.chrisnocaps.signloom.practice.ui;
+	PRODUCT_NAME = "$(TARGET_NAME)";
+	GENERATE_INFOPLIST_FILE = YES;
+	MARKETING_VERSION = 1.0;
+	CURRENT_PROJECT_VERSION = 1;
+	LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+	TEST_TARGET_NAME = Signloom;
+};
+};
+	DFCDCD10495CFD497E9FDC67 = {
+	isa = XCConfigurationList;
+	buildConfigurations = ( E66AF87BF16C038E491833A0, A8D93E6F51D8C6828DC3C499, );
+	defaultConfigurationIsVisible = 0;
+	defaultConfigurationName = Release;
+};
+	80500E9EEEDFA555C75BBE94 = {
+	isa = PBXNativeTarget;
+	buildConfigurationList = DFCDCD10495CFD497E9FDC67;
+	buildPhases = ( AEDB7E1003A6441C7CF81AB7, D5710F316708DFBCBF7DC72F, 4CF13E77702EDD6C918A0ACC, );
+	buildRules = ( );
+	dependencies = ( FDC8E22322D98B726F87A2F4, );
+	name = SignloomUITests;
+	productName = SignloomUITests;
+	productReference = CAA2701812E60195BE1A94D5;
+	productType = com.apple.product-type.bundle.ui-testing;
+};
+	FBDC4F23F93125BBEEAE800C = {
+	isa = PBXGroup;
+	children = ( FCC4DB0C5CCD8D1DAEF00E38, DBBCEC20BAFE24ED256641CF, CAA2701812E60195BE1A94D5, );
+	name = Products;
+	sourceTree = "<group>";
+};
+	B28B7AF69320201D1CF206EB = {
+	isa = PBXGroup;
+	children = ( 4A0FF2DA955575C0861172B2, 770893B80CEC0B2FEA2EFAE1, 02C31ADFDB2B1C1122869B0A, FBDC4F23F93125BBEEAE800C, );
+	sourceTree = "<group>";
+};
+	89E1FD6268CC0F221A2BE178 = {
+	isa = XCBuildConfiguration;
+	name = Debug;
+	buildSettings = {
+	CLANG_ENABLE_MODULES = YES;
+	CLANG_ENABLE_OBJC_ARC = YES;
+	SDKROOT = iphoneos;
+	SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+	SUPPORTS_MACCATALYST = NO;
+	TARGETED_DEVICE_FAMILY = 1;
+	IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+	SWIFT_VERSION = 5.0;
+	SWIFT_EMIT_LOC_STRINGS = YES;
+	ALWAYS_SEARCH_USER_PATHS = NO;
+	ENABLE_USER_SCRIPT_SANDBOXING = YES;
+	ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+	DEBUG_INFORMATION_FORMAT = dwarf;
+	ENABLE_TESTABILITY = YES;
+	SWIFT_OPTIMIZATION_LEVEL = -Onone;
+	SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+	ONLY_ACTIVE_ARCH = YES;
+	GCC_OPTIMIZATION_LEVEL = 0;
+};
+};
+	E6DE6C99132752C914FEF632 = {
+	isa = XCBuildConfiguration;
+	name = Release;
+	buildSettings = {
+	CLANG_ENABLE_MODULES = YES;
+	CLANG_ENABLE_OBJC_ARC = YES;
+	SDKROOT = iphoneos;
+	SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+	SUPPORTS_MACCATALYST = NO;
+	TARGETED_DEVICE_FAMILY = 1;
+	IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+	SWIFT_VERSION = 5.0;
+	SWIFT_EMIT_LOC_STRINGS = YES;
+	ALWAYS_SEARCH_USER_PATHS = NO;
+	ENABLE_USER_SCRIPT_SANDBOXING = YES;
+	ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+	DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+	ENABLE_TESTABILITY = NO;
+	SWIFT_OPTIMIZATION_LEVEL = -O;
+	SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+	ONLY_ACTIVE_ARCH = NO;
+	GCC_OPTIMIZATION_LEVEL = s;
+	SWIFT_COMPILATION_MODE = wholemodule;
+	VALIDATE_PRODUCT = YES;
+};
+};
+	640DC9EFD529235A8D9E2727 = {
+	isa = XCConfigurationList;
+	buildConfigurations = ( 89E1FD6268CC0F221A2BE178, E6DE6C99132752C914FEF632, );
+	defaultConfigurationIsVisible = 0;
+	defaultConfigurationName = Release;
+};
+	DC76E9F0C0006E8F919E0C51 = {
+	isa = PBXProject;
+	attributes = {
+	BuildIndependentTargetsInParallel = YES;
+	LastSwiftUpdateCheck = 1620;
+	LastUpgradeCheck = 1620;
+	TargetAttributes = {
+	4E04EE4C327D502CFC575F70 = {
+	CreatedOnToolsVersion = 16.2;
+};
+	3B7D2A610EE91AB64A74DAE3 = {
+	CreatedOnToolsVersion = 16.2;
+	TestTargetID = 4E04EE4C327D502CFC575F70;
+};
+	80500E9EEEDFA555C75BBE94 = {
+	CreatedOnToolsVersion = 16.2;
+	TestTargetID = 4E04EE4C327D502CFC575F70;
+};
+};
+};
+	buildConfigurationList = 640DC9EFD529235A8D9E2727;
+	compatibilityVersion = "Xcode 14.0";
+	developmentRegion = en;
+	hasScannedForEncodings = 0;
+	knownRegions = ( en, zh-Hans, Base, );
+	mainGroup = B28B7AF69320201D1CF206EB;
+	productRefGroup = FBDC4F23F93125BBEEAE800C;
+	projectDirPath = "";
+	projectRoot = "";
+	targets = ( 4E04EE4C327D502CFC575F70, 3B7D2A610EE91AB64A74DAE3, 80500E9EEEDFA555C75BBE94, );
+};
+};
+	rootObject = DC76E9F0C0006E8F919E0C51;
+}

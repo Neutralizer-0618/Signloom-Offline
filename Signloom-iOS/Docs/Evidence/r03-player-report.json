@@ -1,0 +1,16 @@
+{
+  "plans": 4012,
+  "bySection": {
+    "sign": 1368,
+    "scene": 800,
+    "daily": 976,
+    "menu": 660,
+    "sample": 192,
+    "face": 16
+  },
+  "failures": [],
+  "spellingMismatch": [],
+  "translationMismatch": [],
+  "navigation": [],
+  "errors": []
+}

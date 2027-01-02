@@ -1,0 +1,26 @@
+[
+  {
+    "device": "iPhone 18 Pro",
+    "os": "27.3",
+    "platform": "iOS Simulator",
+    "duration": 594.67,
+    "passed": 70,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 0,
+    "result": "Passed",
+    "sessions": 7
+  },
+  {
+    "device": "iPhone 17e",
+    "os": "26.5",
+    "platform": "iOS Simulator",
+    "duration": 583.36,
+    "passed": 70,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 0,
+    "result": "Passed",
+    "sessions": 1
+  }
+]
