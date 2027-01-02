@@ -37,3 +37,9 @@ Use **Give feedback** in the player to respond privately, or leave a public comm
 - 基于 [Signloom Offline](../README.md) 的词库与文本处理。保留原项目及素材作者的署名。手模基于 [WillItBlender 的 3D Human Hand Model](https://willitblender.dev/assets/1fda09d0-bcdd-4696-a555-aff3022443ea)（CC0 1.0），网页使用 Three.js。词库参考与许可可在练习页的说明中查看。
 - 本页演示 ASL 和 CSL 的手部动作，并为部分短句提供表情提示。部分词会使用指拼。整句由词库动作串联，可能缺少自然手语的语法、表情和身体定位，仍需使用者与老师校核。
 - The player links practice signs with rule-based face cues for selected examples. These cues await review by Deaf teachers. It does not capture all grammar, facial expressions or body cues. The original studio and its support for BSL remain available separately.
+
+## Rebuilding the web player
+
+The standalone 3D page includes the lesson planner and additional hand movements from [the iOS project at 1eb0880](https://github.com/Neutralizer-0618/Signloom-Offline/tree/1eb0880ce75571e7f5cd6332b8d034a89447aa30/Signloom-iOS). It keeps the web controls and marks unmatched terms for review. The native app separately supports pronunciation lookup. A phrase may use multiple signs or English fingerspelling when an exact movement is unavailable.
+
+From the repository root, run `python3 tools/build-hands.py /path/to/Signloom-iOS` with that checkout. Run `python3 face-cues/sync.py --check`, `node tests/studio-asl.cjs` and `node tests/hands-asl.cjs`. The last test needs Playwright and local Chrome. The generated page works offline without any of these tools.

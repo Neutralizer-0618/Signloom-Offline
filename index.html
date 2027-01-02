@@ -11679,6 +11679,30 @@ window.LOCAL_EXAMPLES=[
     Object.values(buckets).forEach((a) => a.sort((x, y) => y.key.length - x.key.length));
     return (cache[target] = { by, english, buckets, rows: [...by.values()] });
   }
+  // Match only a complete weather clause. In 雨一直下, 下 describes
+  // precipitation, not movement down. Uncovered terms use English glosses.
+  function aslWeather(value, flags) {
+    const question = /[吗嗎呢]$/u.test(value);
+    const clause = value.replace(/\s/g, '').replace(/[吗嗎呢]$/u, '');
+    const wish = /^([我你他她]?)(?:真的?|好|多么|多麼|很)?(不?)(希望|但愿|但願|盼望)/u.exec(clause);
+    const rest = clause.slice(wish?.[0].length || 0).replace(/[啊呀啦哦吧]+$/u, '');
+    const forward = /^(?:这场|這場)?([雨雪])(不能|不可以|能[够夠]?|可以)?((?:一直在?|[继繼][续續]|不停[的地]?|[还還]在)下(?:下去)?|下[个個]?不停|[别別]停)$/u.exec(rest);
+    const reverse = /^(不能|不可以|能[够夠]?|可以)?(一直在?|[继繼][续續]|不停[的地]?|[还還]在)下([雨雪])$/u.exec(rest);
+    if (!forward && !reverse) return;
+    const [, weather, modal, duration] = forward || ['', reverse[3], reverse[1], reverse[2]];
+    const words = [];
+    if (wish) {
+      if (wish[1]) words.push({ id: { 我: 'me', 你: 'you', 他: 'third', 她: 'third' }[wish[1]], raw: wish[1] });
+      if (wish[2]) words.push({ id: 'not', raw: wish[2] });
+      words.push({ raw: wish[3], gloss: 'hope' });
+    }
+    if (modal?.startsWith('不')) words.push({ id: 'not', raw: '不' });
+    if (modal) words.push({ id: 'can', raw: modal.replace(/^不/, '') });
+    words.push({ raw: weather, gloss: weather === '雨' ? 'rain' : 'snow' }, { raw: duration, gloss: 'continue' });
+    if (question) words.push({ id: '?', raw: value.at(-1) });
+    addFlag(flags, 'weatherGloss');
+    return words;
+  }
   function tokenise(value, target, ctx) {
     const { buckets, english, by } = ctx,
       s = value.replace(/[A-Z]/g, (c) => c.toLowerCase()),
@@ -11697,6 +11721,18 @@ window.LOCAL_EXAMPLES=[
         ({ key }) =>
           s.startsWith(key, i) && !(plain.test(key.at(-1)) && /[a-z\u00c0-\u024f]/i.test(s[i + key.length] || '')),
       );
+      // Keep noun readings in "drinking water", "a book" and "I like you".
+      // Only intervene when a local grammatical cue identifies a different sense.
+      if (target === 'asl' && hit) {
+        if (hit.key === 'drinking water' && /(?:\b(?:i|you|we|they|he|she)(?: (?:am|is|are|was|were)|'(?:m|s|re))(?: not)?|\b(?:have|has|had) been) $/.test(s.slice(0, i))) {
+          hit = { key: 'drinking', ids: ['drink'] };
+        } else if (hit.key === 'book' && /^book (?:a |the )?(?:table|flight|room|hotel|ticket|appointment)\b/.test(s.slice(i))) {
+          hit = { key: 'book', gloss: 'reserve' };
+        } else if (hit.key === 'like' && /(?:\b(?:am|is|are|was|were)|'(?:m|s|re))(?: not)? $/.test(s.slice(0, i))
+                   && /^like (?:me|you|him|her|them|us|my|your|his|our|their|a|an|the)\b/.test(s.slice(i))) {
+          hit = { key: 'like', gloss: 'similar' };
+        }
+      }
       if (hit) {
         const raw = value.slice(i, i + hit.key.length);
         i += hit.key.length;
@@ -12063,7 +12099,7 @@ window.LOCAL_EXAMPLES=[
       } else if (!question && (parts = introduction(s, target, ctx))) {
         addFlag(flags, 'intro');
       } else {
-        const input = tokenise(s, target, ctx);
+        const input = (target === 'asl' && aslWeather(s, flags)) || tokenise(s, target, ctx);
         let { v: words, question: q } = arrange(input, target, flags, question);
         parts = words.map((x) => makeUnit(x, target, ctx));
         if (q && parts.length) parts[parts.length - 1].question = q;
@@ -12360,7 +12396,9 @@ window.LOCAL_EXAMPLES=[
       .map((x, i) => {
         const sep =
           i && x.clause !== plan.units[i - 1].clause ? '<span class="pauseMark" aria-hidden="true">/</span>' : '';
-        const text = x.kind === 'sign' ? named(x.item) : x.raw;
+        const showGloss = target === 'asl' && x.how === 'english' &&
+          (plan.flags.includes('weatherGloss') || /^(book|like)$/i.test(x.raw));
+        const text = x.kind === 'sign' ? named(x.item) : showGloss ? T(x.raw, x.text) : x.raw;
         const note = x.kind === 'spell' ? T('指拼', 'spell') : x.kind === 'symbol' ? T('原文', 'literal') : '';
         return (
           sep +
@@ -12381,6 +12419,10 @@ window.LOCAL_EXAMPLES=[
       .join('');
     const a = [],
       has = (k) => plan.flags.includes(k);
+    if (has('weatherGloss')) a.push(T(
+      '2D 版用英文指拼表示缺少的天气和愿望词，语气仅作近似处理',
+      'The 2D studio spells missing weather and wish terms in English. Tone is approximate.',
+    ));
     if (has('time')) a.push(T('时间词前置', 'Time moved to the front'));
     if (has('whEnd')) a.push(T('疑问词后置', 'Question word moved to the end'));
     if (has('yet'))
