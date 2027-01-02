@@ -40,6 +40,6 @@ Use **Give feedback** in the player to respond privately, or leave a public comm
 
 ## Rebuilding the web player
 
-The standalone 3D page includes the lesson planner and additional hand movements from [the iOS project at 1eb0880](https://github.com/Neutralizer-0618/Signloom-Offline/tree/1eb0880ce75571e7f5cd6332b8d034a89447aa30/Signloom-iOS). It keeps the web controls and marks unmatched terms for review. The native app separately supports pronunciation lookup. A phrase may use multiple signs or English fingerspelling when an exact movement is unavailable.
+The standalone 3D page includes the lesson planner and additional hand movements from [the iOS project at f7e8adf](https://github.com/Neutralizer-0618/Signloom-Offline/tree/f7e8adfcef54144cf26629ef978c076e5aeaf5c0/Signloom-iOS). It keeps the web controls and marks unmatched terms for review. The native app separately supports pronunciation lookup. A phrase may use multiple signs or English fingerspelling when an exact movement is unavailable.
 
 From the repository root, run `python3 tools/build-hands.py /path/to/Signloom-iOS` with that checkout. Run `python3 face-cues/sync.py --check`, `node tests/studio-asl.cjs` and `node tests/hands-asl.cjs`. The last test needs Playwright and local Chrome. The generated page works offline without any of these tools.

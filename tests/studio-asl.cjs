@@ -19,6 +19,8 @@ for (const name of bundles) {
 }
 const plan = text => context.Engine.analyze(text, 'asl');
 const seq = text => Array.from(plan(text).units, u => u.id || u.text).join(' ');
+assert.equal(seq('我想订一张桌子。'), 'me want RESERVE digit1 TABLE');
+assert.equal(seq('我不想预订两张餐桌。'), 'me not want RESERVE digit2 TABLE');
 const weather = '真希望雨能一直下啊';
 assert.equal(seq(weather), 'HOPE can RAIN CONTINUE');
 assert.ok(plan(weather).flags.includes('weatherGloss'));

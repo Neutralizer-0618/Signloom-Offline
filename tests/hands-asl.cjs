@@ -5,6 +5,7 @@ const {pathToFileURL} = require('node:url');
 const path = require('node:path');
 
 const cases = [
+  ['我想订一张桌子。','me want @R @E @S @E @R @V @E digit1 table'],
   ['真希望雨能一直下啊','hope can rain continue'],
   ['我真希望这场雨能一直下呀！','me hope can rain continue'],
   ['真希望雨能一直下啊！明天再见。','hope can rain continue tomorrow goodbye'],

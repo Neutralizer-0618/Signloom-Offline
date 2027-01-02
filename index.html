@@ -11704,6 +11704,11 @@ window.LOCAL_EXAMPLES=[
     return words;
   }
   function tokenise(value, target, ctx) {
+    // A table reservation uses a counter, not the separate word 张.
+    if (target === 'asl') value = value.replace(
+      /(?:[预預]?[订訂]|[预預]定|\breserve\s*)(?:([一二两兩三四五六七八九十0-9]+)[张張])?(?:餐桌|桌子)/gu,
+      (_, count) => ' reserve ' + (count ? count.replace('兩', '两') + ' ' : '') + 'table ',
+    );
     const { buckets, english, by } = ctx,
       s = value.replace(/[A-Z]/g, (c) => c.toLowerCase()),
       all = [];

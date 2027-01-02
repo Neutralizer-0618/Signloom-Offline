@@ -2163,13 +2163,23 @@ window.installSignloomSearch = function (items, forms, phrases, catalog) {
   const gaps=out=>out.ids.filter(x=>!x).length;
   const spelled=out=>out.ids.filter(x=>x?.includes('@')).length;
   const usable=out=>out.ids.length && !gaps(out) && !spelled(out);
-  function englishReading(text){
+  function aslReading(text){
+    // Interpret 订 + table as a reservation. 张 is a counter here. Keep
+    // the actual quantity and any outer negation in the original clause.
+    text=text.replace(/(?:[预預]?[订訂]|[预預]定|\breserve\s*)(?:([一二两兩三四五六七八九十0-9]+)[张張])?(?:餐桌|桌子)/gu,
+      (_,count)=>' reserve '+(count?count.replace('兩','两')+' ':'')+'桌子 ');
     // Keep "drinking water" as the noun by default (e.g. "I need drinking water").
     // Keep LIKE for preference. The copula distinguishes "I'm like you" from "I like you".
     const be=/\b(?:am|is|are|was|were|been|isn't|aren't|wasn't|weren't|i'm|you're|we're|they're|he's|she's) (?:i |you |we |they |he |she )?(?:not )?(?:still |now |just |exactly )?$/u;
     return text
       .replace(/\b(?:drinking water|(?:like|similar to)(?= (?:me|you|him|her|them|us|my|your|our|his|their)\b))\b/gu,
-        (word,at)=>be.test(text.slice(0,at)) ? (word==='drinking water'?'drink water':'same') : word)
+        (word,at)=>{
+          const lead=text.slice(0,at);
+          if(!be.test(lead))return word;
+          if(word!=='drinking water')return 'same';
+          if(/\b(?:this|that|there|it|here) (?:is|was|isn't|wasn't) (?:not )?$/u.test(lead))return word;
+          return 'drink water';
+        })
       .replace(/\b(?:glasses|cups) of (?=(?:(?:hot|cold|iced|red|white|orange|apple) )?(?:water|tea|coffee|milk|juice|beer|wine|lemonade)\b)/gu,'cups ')
       .replace(/\b(?:book|booked|booking|books) (?=(?:me |us )?(?:(?:a|an|the|our|my|your|two|three|\d+) )?(?:tables?|rooms?|flights?|hotels?|tickets?|seats?|appointments?|(?:train|plane|bus) tickets?)\b)/gu,'reserve ')
       .replace(/\b(?:gave|giving|gives) (me|you)\b/gu,'give $1')
@@ -2234,11 +2244,11 @@ window.installSignloomSearch = function (items, forms, phrases, catalog) {
     if(intro && !/^(?:a |an |the )/.test(intro[1]))return parse('我叫 '+intro[1].toUpperCase(),lang);
     // Names, quoted material, disjunctions and unfamiliar words must remain visible.
     if(!key || normalized.length>400 || /(?:我叫|名字叫|名字是|姓名|my name(?:'s| is)|call me |named |[“”「」"])/u.test(normalized))return base;
-    // Resolve English senses before the general lookup. A fully signed literal
+    // Resolve context-sensitive word senses before the general lookup. A fully signed literal
     // reading can still be wrong (e.g. eyewear, affection, or a printed book).
     // Reparse the whole clause to keep negation, quantity and time in context.
-    if(lang==='asl' && /[a-z]/.test(normalized)){
-      const reading=englishReading(normalized);
+    if(lang==='asl'){
+      const reading=aslReading(normalized).trim();
       if(reading!==normalized){
         const parsed=parse(reading,lang);
         if(valid(parsed.ids)){
