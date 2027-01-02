@@ -20,6 +20,16 @@ for(const lang of ['asl','csl']){
       tested++;
     }
   };
+  check(['真希望雨能一直下啊','真希望雨能一直下啊！','好希望雨能一直下呀～','希望雨能一直下',
+    '真希望这场雨能一直下下去哇','真希望這場雨能繼續下啊'],['hope','can','rain','continue'],'wish');
+  check(['我真希望雨能一直下啊','我真的很希望雨能一直下呀'],['me','hope','can','rain','continue'],'wish');
+  check(['我真希望雨别停啊','I really hope it keeps raining.'],['me','hope','rain','continue'],'wish');
+  check(['真希望雪能一直下啊'],['hope','can','snow','continue'],'wish');
+  check(['我真不希望雨一直下啊'],['me','not','hope','rain','continue'],'negative');
+  check(['我真希望雨停下来啊'],['me','hope','rain','stop'],'wish');
+  check(['真希望雨能一直下吗？'],['hope','can','rain','continue'],'polar');
+  assert.equal(window.signloomSentence('真希望雨能一直下啊明天见',lang),undefined);
+  tested++;
   check(['我希望雨可以不停地下来','我希望雨可以不停的下来','我希望雨可以不停地下來'],['me','hope','can','rain','continue'],'wish');
   check(['我希望妳可以不停地下來','我希望你可以不停滴下来'],['me','hope','you','can','descend','come','continue'],'wish');
   check(['我希望你可以不停地说','I hope you can keep speaking.'],['me','hope','you','can','speak','continue'],'wish');

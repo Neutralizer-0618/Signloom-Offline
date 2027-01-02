@@ -177,7 +177,10 @@
     if (['view','face','pair'].includes(config.camera)) click($(config.camera));
     if (config.speed) rate(config.speed);
     if (document.documentElement.classList.contains('blind') && on($('loop'))) click($('loop'));
-    if (config.autoplay===false) pause();
+    // Romanization can be useful for names. Never start playing pinyin
+    // automatically as though it were an English gloss or an ASL phrase.
+    const checkPinyin = config.lang === 'asl' && window.signloomSupport.some(item=>item.mode==='pinyin');
+    if (config.autoplay===false || checkPinyin) pause();
   }
   function practiceSpan(type,index) {
     if (type==='spell') {

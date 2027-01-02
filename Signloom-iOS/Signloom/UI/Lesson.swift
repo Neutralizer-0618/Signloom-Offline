@@ -588,8 +588,13 @@ struct SpellingLab: View {
         HStack(spacing:10) {
             Image(systemName:"textformat.abc").font(.title3)
             VStack(alignment:.leading,spacing:2) {
-                Text(l("含指拼","Includes spelling")).font(.subheadline.bold())
-                Text(l("选一段半速循环","Loop a word at ½ speed")).font(.caption)
+                if p.info.lang == .asl, let item = p.info.rescue.first(where: { $0.mode == "pinyin" }) {
+                    Text(l == .es ? "Solo pinyin · comprueba el significado" : l("含拼音，请先核对词义","Includes pinyin · check meaning")).font(.subheadline.bold())
+                    Text(item.source + " → " + item.value).font(.caption)
+                } else {
+                    Text(l("含指拼","Includes spelling")).font(.subheadline.bold())
+                    Text(l("选一段半速循环","Loop a word at ½ speed")).font(.caption)
+                }
             }
             Spacer()
             if p.info.transition {

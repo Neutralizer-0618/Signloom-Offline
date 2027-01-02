@@ -158,6 +158,9 @@ window.signloomSentence = (() => {
   const weatherNames=lookup({rain:'雨|the rain|rain',snow:'雪|the snow|snow',wind:'风|風|the wind|wind'});
   const weatherSubjects=[...weatherNames.keys()].sort((a,b)=>b.length-a.length);
   function weatherClause(text,time) {
+    // Only a complete weather predicate may absorb a final speech particle.
+    // Keep the original input for display and leave other predicates untouched.
+    text=text.replace(/[啊呀哇啦哦喔吧嘛]+[~…]*$/u,'').trim();
     text=text.replace(/^(?:这个|這個|这场|這場)(?=[雨雪])/u,'');
     const subject=start(text,weatherSubjects), topic=weatherNames.get(subject);
     if(subject)text=text.slice(subject.length).trim();
@@ -214,7 +217,7 @@ window.signloomSentence = (() => {
   }
   function meaning(text) {
     let [time,rest]=eatTime(text), question=/[?？]\s*$/.test(rest);
-    rest=rest.replace(/[.!?。！？，]+$/u,'').trim();
+    rest=rest.replace(/[.!?。！？，~…]+$/u,'').trim();
     if(!time)[time,rest]=eatTime(rest);
     if(/(?:吗|嗎|呢)$/.test(rest)){question=true;rest=rest.slice(0,-1);}
     if(!rest || /[?!;。]/.test(rest))return;
@@ -227,7 +230,9 @@ window.signloomSentence = (() => {
     const who=person.get(sub);
     if(sub)rest=rest.slice(sub.length).trim();
     if(!time)[time,rest]=eatTime(rest);
-    const wish=/^(?:(?:并不|並不|不)?(?:希望|期盼|期望|盼望[着著]?|盼[着著]|但愿|但願)|(?:hopes?|am hoping|are hoping|is hoping|do not hope|don't hope|am not hoping)(?: that| for)? )/.exec(rest);
+    // 真希望 / 真的很希望 / 好希望 express emphasis on a wish. These
+    // do not add a lexical TRUE sign or a name to fingerspell.
+    const wish=/^(?:(?:(?:真(?:的)?(?:很)?|很|好|多[么麼]|特[别別])?(?:并不|並不|不)?(?:希望|期盼|期望|盼望[着著]?|盼[着著]|但愿|但願))|(?:really )?(?:hopes?|am hoping|are hoping|is hoping|do not hope|don't hope|am not hoping)(?: that| for)? )/.exec(rest);
     if(wish) {
       rest=rest.slice(wish[0].length).trim().replace(/^(i|you|we|they|he|she|it)'ll /,'$1 will ');
       if(!time)[time,rest]=eatTime(rest);

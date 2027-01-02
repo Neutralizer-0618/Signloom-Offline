@@ -95,6 +95,9 @@ window.installSignloomSearch = function (items, forms, phrases, catalog) {
     register('睡得好|sleep well|slept well','sleep good',2);
     // Use the surrounding verb or noun to disambiguate short informal fragments.
     if(lang==='asl'){
+      // Explicit interval keeps RESERVE and a following unknown word (e.g. FLIGHT)
+      // in separate practice loops. The library's BOOK sign is for a printed book.
+      register('reserve','@R @E @S @E @R @V @E');
       register('这家店的面条|这家店的面|这家店里的面','this store noodles',5);
       register('店的面|店的面条|店里的面|店里的面条','store noodles');
       register('在看什么剧|看什么电视剧|在追什么剧','see @S @E @R @I @E @S what');
@@ -147,6 +150,19 @@ window.installSignloomSearch = function (items, forms, phrases, catalog) {
   const gaps=out=>out.ids.filter(x=>!x).length;
   const spelled=out=>out.ids.filter(x=>x?.includes('@')).length;
   const usable=out=>out.ids.length && !gaps(out) && !spelled(out);
+  function englishReading(text){
+    // Keep "drinking water" as the noun by default (e.g. "I need drinking water").
+    // Keep LIKE for preference. The copula distinguishes "I'm like you" from "I like you".
+    const be=/\b(?:am|is|are|was|were|been|isn't|aren't|wasn't|weren't|i'm|you're|we're|they're|he's|she's) (?:i |you |we |they |he |she )?(?:not )?(?:still |now |just |exactly )?$/u;
+    return text
+      .replace(/\b(?:drinking water|(?:like|similar to)(?= (?:me|you|him|her|them|us|my|your|our|his|their)\b))\b/gu,
+        (word,at)=>be.test(text.slice(0,at)) ? (word==='drinking water'?'drink water':'same') : word)
+      .replace(/\b(?:glasses|cups) of (?=(?:(?:hot|cold|iced|red|white|orange|apple) )?(?:water|tea|coffee|milk|juice|beer|wine|lemonade)\b)/gu,'cups ')
+      .replace(/\b(?:book|booked|booking|books) (?=(?:me |us )?(?:(?:a|an|the|our|my|your|two|three|\d+) )?(?:tables?|rooms?|flights?|hotels?|tickets?|seats?|appointments?|(?:train|plane|bus) tickets?)\b)/gu,'reserve ')
+      .replace(/\b(?:gave|giving|gives) (me|you)\b/gu,'give $1')
+      .replace(/\b(he|she)'s (?=(?:not )?(?:still |now |just |exactly )?(?:drink water|same|give (?:me|you))\b)/gu,'$1 is ')
+      .replace(/\b(we|they)'re (?=(?:not )?(?:still |now |just |exactly )?(?:drink water|same|give (?:me|you))\b)/gu,'$1 are ');
+  }
   window.signloomPlan=(raw,lang,base,parse,table,dialogue)=>{
     window.signloomChanges=[];
     const chosen=selected.get(window.signloomEntry);
@@ -205,6 +221,20 @@ window.installSignloomSearch = function (items, forms, phrases, catalog) {
     if(intro && !/^(?:a |an |the )/.test(intro[1]))return parse('我叫 '+intro[1].toUpperCase(),lang);
     // Names, quoted material, disjunctions and unfamiliar words must remain visible.
     if(!key || normalized.length>400 || /(?:我叫|名字叫|名字是|姓名|my name(?:'s| is)|call me |named |[“”「」"])/u.test(normalized))return base;
+    // Resolve English senses before the general lookup. A fully signed literal
+    // reading can still be wrong (e.g. eyewear, affection, or a printed book).
+    // Reparse the whole clause to keep negation, quantity and time in context.
+    if(lang==='asl' && /[a-z]/.test(normalized)){
+      const reading=englishReading(normalized);
+      if(reading!==normalized){
+        const parsed=parse(reading,lang);
+        if(valid(parsed.ids)){
+          base=parsed;
+          normalized=reading;
+          window.signloomChanges=[explain(raw,parsed.ids)];
+        }
+      }
+    }
     // Only fold classifiers in context. Never remove a number, negation or a name.
     const original=normalized;
     // Keep proper nouns in store names and personal messages as letters.

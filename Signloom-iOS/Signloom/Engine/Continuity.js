@@ -154,11 +154,12 @@ window.installWordSupport = function(data,common,entries,additions) {
     // The clock marker separates time from a string of digits and keeps
     // 一点半 out of the "a little" path. Use actual digits for minute precision.
     if(analyzed&&!chunks&&input.length<=360){
-      const pattern=/(?<![0-9:])([01]?\d|2[0-3]):([0-5]\d)(?![:\d])|(?<![一二两三四五六七八九十\d])([一二两三四五六七八九十]|十一|十二|[01]?\d|2[0-3])[点點](半|[钟鐘])/gu;
+      const pattern=/(?<![0-9:])([01]?\d|2[0-3]):([0-5]\d)(?![:\d])|(?<![一二两三四五六七八九十\d])([一二两三四五六七八九十]|十一|十二|[01]?\d|2[0-3])[点點](半|[钟鐘]|(?=在|去|[见見]面?|到|[开開]始|出[发發]))/gu;
       let last=0;
       const parts=[];
       for(const m of input.matchAll(pattern)){
         const h=m[1]||m[3], value=({'两':'2','十':'10','十一':'11','十二':'12'})[h]||(/^\d+$/.test(h)?h:String('零一二三四五六七八九'.indexOf(h)));
+        if(m[4]==='' && !/(?:[上下]午|早上|早晨|晚上|傍晚|今晚|明天|今天|昨天)$/.test(input.slice(0,m.index)))continue;
         const minutes=m[2]||(m[4]==='半'?'30':'00');
         const ids=[pre+'time',...[...value,...minutes].map(d=>pre+'digit'+d)];
         if(!ids.every(valid))continue;
@@ -176,7 +177,7 @@ window.installWordSupport = function(data,common,entries,additions) {
     // In a reduplicated verb 一 is not a count. The sentence planner has
     // already handled social readings. Preserve words on both sides and only
     // use 'rotate' when a physical object explicitly licenses that reading.
-    if(analyzed&&!chunks&&input.length<=360&&output.ids.includes(pre+'digit1')){
+    if(data&&analyzed&&!chunks&&input.length<=360&&output.ids.includes(pre+'digit1')){
       const verbs={看:'see',问:'ask',想:'think',聊:'chat',等:'wait',读:'read',写:'write',喝:'drink',
         吃:'eat',学:'learn',走:'walk',练:'practice',停:'stop',坐:'sit',};
       const parts=[];
@@ -236,6 +237,9 @@ window.installWordSupport = function(data,common,entries,additions) {
       [window.signloomChanges,window.signloomGrammar,window.signloomSpelling]=previous;
       window.signloomSupport=[];
     }
+    // The standalone web player shares clause boundaries and time handling,
+    // but has no reading dictionary. Preserve explicit gaps for review.
+    if (!data) return output;
     const full=simple(input);
     if(analyzed&&/^(?:一整天|整天|一整晚)$/u.test(full)){
       const unit=full.endsWith('晚')?(cn?'evening':'night'):'day';
